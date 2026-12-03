@@ -1,0 +1,185 @@
+# Inventory of the Garmi 1.1 apartment: the furniture and fixtures that permanently belong to it.
+#
+# Robots, bags, laptops and other things that come and go are not listed. Where each item stands
+# now, and how the model carries it, is layout/apartment.yaml; how accurate its model is,
+# docs/discrepancies.md; what still needs measuring, survey/measurements.yaml.
+#
+# Fields:
+#   class   fixed   — part of the static scene; moves only when the apartment is refurnished
+#           movable — a free body in the model, re-placed by editing the layout (later: by the
+#                     robot's perception)
+#   model   the Coohom asset that stands for it (usd/world.usda, /Root/Meshes/Assets/...), a
+#           placeholder (layout/apartment.yaml `add`), or none
+#   status  modelled     — a model of this item (Coohom's or close to it)
+#           stock        — a stand-in model of a similar item
+#           placeholder  — boxes at the scanned position and size
+#           missing      — not in the model yet
+#   photos  IMG_20261201_<time>.jpg of the photo set of 2026-12-01 (kept outside the repository)
+#   notes   anything a modeller should know
+
+living:
+  - id: sofa
+    what: corner sofa with chaise, dark blue woven fabric
+    class: fixed
+    model: sofa/Actor_0000
+    status: stock
+    photos: [164053, 164058, 164101, 164108, 171747, 172113]
+    notes: footprint matches the scan; seat 17 cm too low in the model
+  - id: side_table
+    what: small black table, rounded-square top, four-star foot
+    class: movable
+    model: placeholder side_table
+    status: placeholder
+    photos: [164053, 164101, 171747, 172022, 172055, 172113]
+    notes: stands in front of the sofa; target of the pick-and-place demos
+  - id: dining_table
+    what: oak table, rectangular, about 1.36 x 0.86 m
+    class: movable
+    model: DiningTable/Actor_0000
+    status: modelled
+    photos: [164011, 164026, 164033]
+    notes: on the east wall in the scan; moved around for demos
+  - id: floor_lamp
+    what: black floor lamp with a large shade
+    class: movable
+    model: FloorLamp/Actor_0000
+    status: stock
+    photos: [164026, 164033, 164118]
+    notes: usual place by the sofa
+  - id: kallax_living
+    what: white open shelf, 4 x 4 cells (IKEA Kallax), with boxes, binders and a basket
+    class: fixed
+    model: placeholder kallax_living
+    status: placeholder
+    photos: [163811, 163841, 164043]
+    notes: east wall
+  - id: kitchen
+    what: kitchen run under the outside window — drawer unit, sink unit, tall cabinet; white
+      shaker fronts, black bar handles, oak-look worktop, steel sink, small cube shelf on top
+    class: fixed
+    model: cabinet/Actor_0000
+    status: stock
+    photos: [163820, 163827, 163841, 164011, 164043]
+    notes: articulated (4 doors, 4 drawers); element widths and positions differ from the real ones
+  - id: dishwasher
+    what: under-counter dishwasher, white front with a horizontal handle at the top
+    class: fixed
+    model: none
+    status: missing
+    photos: [163827, 163841]
+    notes: between the drawer unit and the sink unit (scan x -0.12..0.38); needed articulated for
+      future tasks (door, racks)
+  - id: radiator_living
+    what: panel radiator under the outside window
+    class: fixed
+    model: radiator/Actor_0000
+    status: stock
+    photos: [163841, 164011]
+  - id: duct
+    what: insulated ventilation duct along the top of the outside wall and down the corner
+    class: fixed
+    model: pipe/Actor_0000
+    status: stock
+    photos: [163849, 163854, 164011]
+  - id: waste_bins
+    what: grey triple waste-separation bin
+    class: movable
+    model: placeholder waste_bins
+    status: placeholder
+    photos: [163811]
+    notes: may leave the apartment
+
+bedroom:
+  - id: care_bed
+    what: height-adjustable care bed, beech frame, single (about 2.1 x 0.95 m)
+    class: fixed
+    model: placeholder care_bed
+    status: placeholder
+    photos: [163602, 163612, 163712]
+  - id: nightstand
+    what: beech care nightstand on castors, drawer and door
+    class: movable
+    model: Nightstand/Actor_0000
+    status: stock
+    photos: [163602, 163612]
+  - id: chair
+    what: beech chair with grey upholstered seat — the apartment's only chair
+    class: movable
+    model: chair/Actor_0000
+    status: stock
+    photos: [163602, 163612, 163745, 172103]
+  - id: wardrobe
+    what: two-door wardrobe, cream white
+    class: fixed
+    model: placeholder wardrobe
+    status: placeholder
+    photos: [163702, 163712, 172103]
+    notes: west wall, doors facing east, in front of an observation window
+  - id: kallax_bedroom
+    what: white shelf, 4 x 4 cells (IKEA Kallax) with drawer and door inserts, books
+    class: fixed
+    model: placeholder kallax_bedroom
+    status: placeholder
+    photos: [163655, 163702, 163712]
+    notes: north wall
+  - id: standing_desk
+    what: white electric standing desk (with a work station on it)
+    class: movable
+    model: placeholder standing_desk
+    status: placeholder
+    photos: [163644, 163745, 163754]
+    notes: a work place, used besides the observation room
+
+bathroom:
+  - id: toilet
+    what: wall-hung toilet with two fold-up grab bars and a flush plate
+    class: fixed
+    model: toilet/Actor_0000, Handrail/Actor_0000, Handrail/Actor_0001
+    status: stock
+    photos: [163925]
+  - id: basin
+    what: wall basin with lever tap, paper-towel dispenser, soap dispenser
+    class: fixed
+    model: Basin/Actor_0000, HandSanitizer/Actor_0000
+    status: stock
+    photos: [163938, 163943]
+  - id: overbed_table
+    what: black height-adjustable table on castors (overbed table)
+    class: movable
+    model: none
+    status: missing
+    photos: [163934, 163943]
+  - id: waste_basket
+    what: white wire basket under the basin
+    class: movable
+    model: TrashCan/Actor_0000
+    status: stock
+    photos: [163938]
+  - id: toilet_paper_holder
+    what: toilet paper holder
+    class: fixed
+    model: ToiletPaperHolder/Actor_0000
+    status: stock
+    photos: [163925]
+
+doors_windows:
+  - id: room_doors
+    what: front door and bedroom door — white leaves with a glass panel in anthracite steel
+      frames; bathroom door plain white with a wheelchair sign
+    class: fixed
+    model: door/Actor_0000 (bedroom), door/Actor_0001 (front), door/Actor_0002 (bathroom)
+    status: stock
+    photos: [163745, 163905, 164026, 164033, 164112, 164118, 172031, 172103]
+    notes: openings match the scan; leaves are stock and hinged joints in the model
+  - id: observation_windows
+    what: fixed glazing to the observation room, posters and newspapers pinned on the inside
+    class: fixed
+    model: window/Actor_0000..0012
+    status: stock
+    photos: [163602, 163612, 163712, 164053, 164108]
+  - id: outside_windows
+    what: outside windows (north wall, living room and bathroom) with anthracite frames
+    class: fixed
+    model: window/Actor_0013, window/Actor_0014, BayWindowPlatform (sills)
+    status: stock
+    photos: [163820, 163827, 163841, 163948]

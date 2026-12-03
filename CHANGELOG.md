@@ -1,0 +1,27 @@
+# Changelog
+
+All notable changes to this project are documented here. The format is based on
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project
+adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+### Added
+- **The apartment for Isaac Sim** — `usd/apartment.usda`: Coohom's delivered scene
+  (`usd/world.usda`, untouched) under a furnishing layer generated from `layout/apartment.yaml`
+  by `tools/build_layer.py`. The layer brings the model to the real apartment as scanned:
+  furniture removed, moved and freed as rigid bodies, the missing pieces (care bed, wardrobe, two
+  Kallax shelves, standing desk, side table, bins) as box placeholders with colliders, surface
+  colours from photos, a sofa collider that does not fill its corner; and to the hall it stands
+  in: no ceiling, the hall's lights above, a neutral environment. Physically stable at rest, with
+  a floor collider, gravity and metric units.
+- **A photoreal background** — `usd/apartment_splat.usda` shows a Gaussian-splat reconstruction
+  of the scan's frames (USD ParticleField, 750k Gaussians, colour in half precision) in the model frame, with the
+  model kept for collisions; `splat/` documents how it was made (COLMAP, NVIDIA 3DGRUT).
+- **Isaac Sim launchers** — `docker compose up isaac` / `isaac-model` open the stages in the GUI;
+  `docker compose run --rm isaac-check` simulates the stage at rest and reports what moves;
+  `isaac/` also renders views and fly-through videos headless.
+- **Inventory, discrepancies, survey** — `layout/inventory.yaml` lists what permanently belongs
+  to the apartment and how it is modelled; `docs/discrepancies.md` what the model gets right and
+  wrong, with the evidence; `survey/measurements.yaml` what to measure by hand, to be filled in
+  piece by piece (`tools/survey_status.py` shows progress).

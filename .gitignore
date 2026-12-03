@@ -1,0 +1,13 @@
+.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+# local working data: scans, photos, frames, renders, training runs
+.cache/
+# work not in this release yet (the MuJoCo port)
+wip/
+# raw data kept next to the repository
+*.zip
+*.ply
+/*.usdz
+MUJOCO_LOG.TXT

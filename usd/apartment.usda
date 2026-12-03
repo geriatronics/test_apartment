@@ -1,0 +1,13 @@
+#usda 1.0
+(
+    "The apartment as it stands: the furnishing layer over Coohom's scene."
+    defaultPrim = "Root"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./furnishing.usda@,
+        @./world.usda@
+    ]
+    upAxis = "Z"
+)
+

@@ -1,0 +1,16 @@
+Test Apartment
+Copyright 2026 Technical University of Munich
+
+The apartment model is an asset of the Technical University of Munich (TUM),
+Geriatronics. Its USD scene (usd/) was produced by Coohom on behalf of TUM
+from a point-cloud scan of the apartment made by TUM; all rights to it belong
+to TUM.
+
+------------------------------------------------------------------------
+Third-party components
+------------------------------------------------------------------------
+
+1. Environment map
+   File: usd/limpopo_golf_course_4k.hdr
+   "Limpopo Golf Course" from Poly Haven (https://polyhaven.com).
+   Released under CC0 1.0 (public domain).

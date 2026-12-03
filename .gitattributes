@@ -1,0 +1,9 @@
+# Plain git, no LFS: every file stays below GitHub's 100 MiB limit (the Gaussian splat stores its
+# colours in half precision for that; a larger one would be split into several files). Binary formats are marked so git does not try to diff or merge them.
+*.usd   binary
+*.usdc  binary
+*.usdz  binary
+*.jpg   binary
+*.jpeg  binary
+*.png   binary
+*.hdr   binary

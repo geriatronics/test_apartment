@@ -1,0 +1,40 @@
+#usda 1.0
+(
+    "The apartment as a photoreal background: the Gaussian-splat reconstruction of the scan frames (daylight) in view, the apartment model kept for collisions only."
+    defaultPrim = "Root"
+    metersPerUnit = 1
+    subLayers = [
+        @./apartment.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "Root"
+{
+    def Xform "Background" (
+        prepend references = @./background/living_daylight.usdz@
+    )
+    {
+    }
+
+    over "Meshes"
+    {
+        token visibility = "invisible"
+    }
+
+    over "Light"
+    {
+        over "Dome_Light" (
+            active = false
+        )
+        {
+        }
+
+        over "Hall" (
+            active = false
+        )
+        {
+        }
+    }
+}
+

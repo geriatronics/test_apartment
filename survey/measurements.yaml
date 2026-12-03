@@ -1,0 +1,354 @@
+# Hand measurements of the real apartment — fill in as you find the time.
+#
+# How to add one: open this file on GitHub, click the pencil, fill in `value`, `by` and `date`
+# for what you measured (`note` if something is odd), and commit to a new branch with a pull
+# request. Several people can work on different sections at once. `uv run tools/survey_status.py`
+# lists what is still open.
+#
+# Conventions:
+# - metres, to the nearest 5 mm (0.005), unless the entry says otherwise
+# - "x" runs east (towards the observation windows), "y" north (towards the outside windows),
+#   as in the model; the living room's south-west corner is near the front door
+# - heights from the finished floor (the yellow linoleum)
+# - `model` is what the model has today — a large difference is the interesting part
+# - leave `value: null` until it is measured; a guess goes into `note`, never into `value`
+#
+# What the model's numbers rest on today: docs/discrepancies.md.
+
+rooms:
+  - id: living.width
+    what: living room, inside width west to east — partition (bedroom side) to the observation-window wall, at 1 m height, near the sofa
+    model: 3.87
+    value: null
+    by: null
+    date: null
+  - id: living.length
+    what: living room, inside length south to north — front-door wall to the outside-window wall, at 1 m height
+    model: 6.98
+    value: null
+    by: null
+    date: null
+  - id: bedroom.width
+    what: bedroom, inside width west to east, at 1 m height
+    model: 3.54
+    value: null
+    by: null
+    date: null
+  - id: bedroom.length
+    what: bedroom, inside length south to north, at 1 m height
+    model: 4.13
+    value: null
+    by: null
+    date: null
+  - id: bathroom.width
+    what: bathroom, inside width west to east, at 1 m height
+    model: 2.13
+    value: null
+    by: null
+    date: null
+  - id: bathroom.length
+    what: bathroom, inside length south to north, at 1 m height
+    model: 2.69
+    value: null
+    by: null
+    date: null
+  - id: walls.height
+    what: height of the apartment's walls (top edge), measured in the living room
+    model: 3.00
+    value: null
+    by: null
+    date: null
+  - id: walls.thickness_partition
+    what: thickness of the partition between living room and bedroom, at the bedroom door frame
+    model: 0.14
+    value: null
+    by: null
+    date: null
+  - id: hall.light_height
+    what: height of the hall's ceiling lights above the apartment floor (laser or estimate from the beams)
+    model: 8.0
+    value: null
+    by: null
+    date: null
+
+doors:
+  - id: front_door.clear
+    what: front door (south wall, living room) — clear opening width × height, frame to frame
+    unit: "m, as width x height"
+    model: "1.45 x 2.07 (outer frame)"
+    value: null
+    by: null
+    date: null
+  - id: front_door.position
+    what: front door — distance from the living room's south-east corner to the near edge of the frame
+    model: null
+    value: null
+    by: null
+    date: null
+  - id: front_door.leaf
+    what: front door leaf — width, thickness, hinge side (left/right seen from the living room), opens into the room or out
+    unit: text
+    model: null
+    value: null
+    by: null
+    date: null
+  - id: bedroom_door.clear
+    what: bedroom door — clear opening width × height
+    unit: "m, as width x height"
+    model: "1.45 x 2.07 (outer frame)"
+    value: null
+    by: null
+    date: null
+  - id: bedroom_door.leaf
+    what: bedroom door leaf — width, thickness, glass panel size, hinge side, opening direction
+    unit: text
+    model: null
+    value: null
+    by: null
+    date: null
+  - id: bathroom_door.clear
+    what: bathroom door — clear opening width × height
+    unit: "m, as width x height"
+    model: "1.05 x 2.07 (outer frame)"
+    value: null
+    by: null
+    date: null
+  - id: bathroom_door.leaf
+    what: bathroom door leaf — width, thickness, hinge side, opening direction, sliding or swinging
+    unit: text
+    model: null
+    value: null
+    by: null
+    date: null
+  - id: doors.handle_height
+    what: height of the door handles (centre)
+    model: null
+    value: null
+    by: null
+    date: null
+  - id: doors.threshold
+    what: threshold height at each door (0 if flush) — front / bedroom / bathroom
+    unit: text
+    model: "0 / 0 / 0"
+    value: null
+    by: null
+    date: null
+
+windows:
+  - id: observation.sill_top
+    what: windows to the observation room (east wall and others) — sill height and top height
+    unit: "m, as sill / top"
+    model: "1.07 / 2.07"
+    value: null
+    by: null
+    date: null
+  - id: observation.widths
+    what: east-wall observation windows — width of each opening, south to north, and the wall pieces between
+    unit: text
+    model: "5 x 1.21, 0.13 between"
+    value: null
+    by: null
+    date: null
+  - id: outside_living.size
+    what: outside window (north wall, living room) — sill height, top height, total width, number and widths of panes
+    unit: text
+    model: "sill 1.00, top 2.80, width 5.00"
+    value: null
+    by: null
+    date: null
+  - id: outside_bathroom.size
+    what: outside window (north wall, bathroom) — sill height, top height, width, panes
+    unit: text
+    model: "sill 1.00, top 2.80, width 2.05"
+    value: null
+    by: null
+    date: null
+  - id: windowsill.depth
+    what: depth of the inner window sill (ledge) under the outside windows, and its height
+    unit: "m, as depth / height"
+    model: null
+    value: null
+    by: null
+    date: null
+
+kitchen:
+  - id: kitchen.run
+    what: kitchen run along the outside window — x of its west end and east end (distance from the east wall), worktop depth
+    unit: text
+    model: "west end 2.61 from east wall, east end at the wall, depth 0.62"
+    value: null
+    by: null
+    date: null
+  - id: kitchen.worktop
+    what: worktop — height of the top surface, thickness, overhang at the front
+    unit: "m, as height / thickness / overhang"
+    model: "0.895 / ? / ?"
+    value: null
+    by: null
+    date: null
+  - id: kitchen.toe_kick
+    what: plinth / toe-kick height under the fronts (or leg height if the units stand on legs)
+    model: 0.10
+    value: null
+    by: null
+    date: null
+  - id: kitchen.drawer_unit
+    what: drawer unit (west end) — front width, front heights of the three drawers top to bottom, gaps
+    unit: text
+    model: "width 0.45; 0.20 / 0.20 / 0.40"
+    value: null
+    by: null
+    date: null
+  - id: kitchen.drawer_depth
+    what: drawers — inner depth, inner width, inner height of each drawer, and how far each pulls out
+    unit: text
+    model: "depth 0.56"
+    value: null
+    by: null
+    date: null
+  - id: kitchen.dishwasher
+    what: dishwasher — front width × height, depth, handle position, door opening (drops down to horizontal?), rack heights
+    unit: text
+    model: "not modelled (empty bay 0.51 wide)"
+    value: null
+    by: null
+    date: null
+  - id: kitchen.sink_unit
+    what: sink unit — number of doors, width of each door front, hinge sides, any drawer above the doors
+    unit: text
+    model: "2 fronts, 0.45 and 0.43; drawer 0.20 high above the east door"
+    value: null
+    by: null
+    date: null
+  - id: kitchen.sink
+    what: sink — bowl outer size, inner size, depth; distance of the bowl centre from the worktop's west end and from its front edge; tap position
+    unit: text
+    model: null
+    value: null
+    by: null
+    date: null
+  - id: kitchen.tall_cabinet
+    what: tall cabinet (east end) — width, height, depth; the two doors' heights; hinge side; what is inside (fridge?)
+    unit: text
+    model: "0.60 wide, 2.00 high, doors 0.95 / 0.95"
+    value: null
+    by: null
+    date: null
+  - id: kitchen.handles
+    what: handle type and length (bar handles), mounting position on doors and drawers (top/middle, horizontal/vertical)
+    unit: text
+    model: null
+    value: null
+    by: null
+    date: null
+  - id: kitchen.gaps
+    what: open gaps between the units (west to east), if any
+    unit: text
+    model: null
+    value: null
+    by: null
+    date: null
+
+furniture:
+  - id: dining_table.size
+    what: dining table — top length × width × height (top surface), top thickness
+    unit: text
+    model: "1.36 x 0.86, top at 0.745"
+    value: null
+    by: null
+    date: null
+  - id: side_table.size
+    what: black side table by the sofa — top size, top height, foot (star) span, column diameter
+    unit: text
+    model: "0.75 x 0.75, top at 0.70 (guess)"
+    value: null
+    by: null
+    date: null
+  - id: standing_desk.size
+    what: white standing desk — top size, height at its usual setting, height range
+    unit: text
+    model: "1.40 x 0.70, top at 0.75 (guess)"
+    value: null
+    by: null
+    date: null
+  - id: nightstand.size
+    what: nightstand — width × depth × height, drawer and door
+    unit: text
+    model: "0.40 x 0.43 x 0.755"
+    value: null
+    by: null
+    date: null
+  - id: bed.size
+    what: care bed — outer length × width, mattress top height at its lowest and usual setting, head/foot board heights
+    unit: text
+    model: "2.10 x 0.95, mattress top at 0.55 (guess)"
+    value: null
+    by: null
+    date: null
+  - id: chair.size
+    what: chair — seat height, seat width × depth, back height
+    unit: text
+    model: null
+    value: null
+    by: null
+    date: null
+  - id: sofa.size
+    what: sofa — overall size, seat height (on the cushion), seat depth, back top height, arm height, chaise length
+    unit: text
+    model: "seat 0.255, back 0.735 (scan: 0.425 / 0.695)"
+    value: null
+    by: null
+    date: null
+  - id: wardrobe.size
+    what: wardrobe — width × depth × height, door count, hinge sides
+    unit: text
+    model: "1.20 x 0.63 x 2.00 (guess)"
+    value: null
+    by: null
+    date: null
+  - id: kallax.confirm
+    what: both Kallax shelves — confirm 4 x 4 cells (147 x 147 x 39 cm) and which cells have inserts (doors, drawers)
+    unit: text
+    model: "4 x 4, no inserts"
+    value: null
+    by: null
+    date: null
+
+bathroom:
+  - id: toilet.heights
+    what: toilet — seat height, distance from the wall, grab bar heights and lengths (both sides)
+    unit: text
+    model: null
+    value: null
+    by: null
+    date: null
+  - id: basin.heights
+    what: basin — rim height, width × depth, distance from the nearest wall
+    unit: text
+    model: null
+    value: null
+    by: null
+    date: null
+  - id: overbed_table.size
+    what: mobile overbed table — top size, height range
+    unit: text
+    model: "not modelled"
+    value: null
+    by: null
+    date: null
+
+photos:
+  - id: photos.bathroom
+    what: photos of the bathroom from both doorways and of the outside window (not covered by the scan)
+    unit: text
+    model: null
+    value: null
+    by: null
+    date: null
+  - id: photos.colour_card
+    what: one photo per room with a grey card or colour chart in view, under the usual lights (for the materials)
+    unit: text
+    model: null
+    value: null
+    by: null
+    date: null

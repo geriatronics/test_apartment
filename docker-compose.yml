@@ -1,0 +1,53 @@
+# Copyright 2026 Technical University of Munich
+# SPDX-License-Identifier: Apache-2.0
+
+# The apartment in Isaac Sim 6.1. Run on the host, from this directory:
+#   docker compose up isaac               # GUI: the apartment with its photoreal (splat) background
+#   docker compose up isaac-model         # GUI: the apartment model
+#   docker compose run --rm isaac-check   # headless: simulate the stage at rest, report what moves
+#
+# NVIDIA's image (~32 GB on first pull); ACCEPT_EULA accepts NVIDIA's licence. Caches live in
+# named volumes, so shaders compile once. The GUI runs as root so it can read the host's X
+# authority file.
+x-isaac-base: &isaac-base
+  image: nvcr.io/nvidia/isaac-sim:6.1.0
+  user: root
+  entrypoint: ["./isaac-sim.sh"]
+  volumes:
+    - .:/apartment:ro
+    - /tmp/.X11-unix:/tmp/.X11-unix:rw
+    - ${XAUTHORITY:-$HOME/.Xauthority}:/root/.Xauthority:ro
+    - isaac-cache:/isaac-sim/.cache
+    - isaac-nv:/isaac-sim/.nv
+    - isaac-ovdata:/isaac-sim/.local/share/ov
+    - isaac-logs:/isaac-sim/.nvidia-omniverse
+  environment:
+    - ACCEPT_EULA=Y
+    - PRIVACY_CONSENT=N
+    - OMNI_KIT_ALLOW_ROOT=1
+    - DISPLAY=${DISPLAY}
+    - XAUTHORITY=/root/.Xauthority
+  gpus: all
+  network_mode: host
+
+services:
+  # Fly through the viewport: hold the right mouse button, then W A S D (Q/E down/up, scroll for
+  # speed). Video: Window > Movie Capture.
+  isaac:
+    <<: *isaac-base
+    command: ["--exec", "/apartment/isaac/open_stage.py /apartment/usd/apartment_splat.usda"]
+
+  isaac-model:
+    <<: *isaac-base
+    command: ["--exec", "/apartment/isaac/open_stage.py /apartment/usd/apartment.usda"]
+
+  isaac-check:
+    <<: *isaac-base
+    entrypoint: ["./python.sh", "/apartment/isaac/physics_check.py"]
+    command: ["--stage", "/apartment/usd/apartment.usda", "--seconds", "10"]
+
+volumes:
+  isaac-cache:
+  isaac-nv:
+  isaac-ovdata:
+  isaac-logs:

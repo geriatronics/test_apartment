@@ -1,0 +1,126 @@
+# The apartment's current furnishing, applied on top of Coohom's USD by tools/usd_to_mjcf.py.
+#
+# Coohom's scene is the delivered design; the real apartment differs and changes. This file holds
+# the difference, so the USD stays untouched and a re-arrangement is an edit here plus a
+# converter run. Positions are in the model frame (metres, x east, y north, z up). Sources: the
+# iPhone scan of 2026-11-27 (registered with tools/compare_scan.py) and the photos of
+# 2026-12-01; inventory.yaml lists what each item is.
+#
+# remove  — Coohom actors (paths below /Root/Meshes) left out of the model.
+# place   — Coohom actors moved and/or made movable. `xy` is the new centre of the actor's
+#           footprint, `yaw` a rotation (degrees, counter-clockwise from above) relative to
+#           Coohom's placement; `movable` gives the body a free joint and this mass (kg).
+# add     — furniture Coohom does not have, as primitive placeholders until it has a mesh.
+#           `xy` is the footprint centre, `yaw` its absolute heading (degrees), size is
+#           [width along the local x, depth along the local y, height]. Shapes:
+#             box     — one solid block
+#             kallax  — open cube shelf of cells [columns, rows] (IKEA Kallax dimensions)
+#             table   — top of `size`, on a central column (`foot: star`) or two side legs
+#             bed     — frame, mattress and head/foot boards
+#           `movable` as above.
+# collision — collider approximations that replace Coohom's, per actor: a convex hull fills an
+#           L-shaped sofa's inside corner, where a side table then cannot stand.
+# paint   — real surface colours over Coohom's: per actor (path prefix), optionally only one of
+#           its materials (`material`). `rgb` replaces the colour and texture, `like` takes another
+#           Coohom material (its texture) instead, `roughness` overrides.
+#
+# Colours are sRGB albedo picks from the photos of 2026-12-01: hue from white-balanced patches,
+# lightness judged per material (the hall's light makes one photo's floor and walls incomparable),
+# then checked against renders from the photos' viewpoints.
+
+remove:
+  - Assets/bed/Actor_0000         # a double bed; the real one is a single care bed (added below)
+  - Assets/CoffeeTable/Actor_0000 # the real side table is a black star-foot table (added below)
+  - Assets/chair/Actor_0001       # one chair in the apartment, in front of the bed
+  - Assets/bookshelf/Actor_0000   # not there; the bedroom has a Kallax on the north wall instead
+  - Assets/book                   # stood on that bookshelf
+  - Assets/flowers                # likewise
+
+place:
+  Assets/chair/Actor_0000:
+    xy: [-4.05, 2.15]
+    yaw: 0
+  Assets/Nightstand/Actor_0000:   # where Coohom has it; on castors in reality
+    movable: 20
+  Assets/DiningTable/Actor_0000:  # as in the iPhone scan: on the east wall, long side along it
+    xy: [1.85, 3.98]              # (scan: top centre (1.88, 4.00); top height 0.745 m as in the model)
+    yaw: 0
+    movable: 25
+  Assets/FloorLamp/Actor_0000:    # currently by the dining table; its usual place is by the sofa
+    xy: [-2.75, 7.3]
+    movable: 6
+
+add:
+  care_bed:
+    shape: bed
+    xy: [-4.72, 2.45]
+    yaw: 90                       # head end at the south wall
+    size: [2.1, 0.95, 0.55]
+    frame_rgba: [0.76, 0.58, 0.4, 1]        # beech
+    mattress_rgba: [0.58, 0.66, 0.56, 1]   # the sage-green duvet
+  wardrobe:
+    shape: box
+    xy: [-4.73, 4.3]
+    yaw: 90                       # doors face east
+    size: [1.2, 0.63, 2.0]
+    rgba: [0.88, 0.87, 0.83, 1]
+  kallax_bedroom:
+    shape: kallax
+    cells: [4, 4]
+    xy: [-4.2, 5.3]
+    yaw: 0
+    rgba: [0.93, 0.93, 0.91, 1]
+  kallax_living:
+    shape: kallax
+    cells: [4, 4]
+    xy: [2.05, 5.83]
+    yaw: 90
+    rgba: [0.93, 0.93, 0.91, 1]
+  waste_bins:                     # probably leaves the apartment
+    shape: box
+    xy: [2.0, 4.9]
+    yaw: 90
+    size: [0.4, 0.45, 0.55]
+    rgba: [0.35, 0.35, 0.33, 1]
+    movable: 8
+  standing_desk:
+    shape: table
+    xy: [-2.22, 2.85]
+    yaw: 90
+    size: [1.4, 0.7, 0.75]
+    rgba: [0.93, 0.93, 0.92, 1]
+    movable: 35
+  side_table:
+    shape: table
+    foot: star
+    xy: [0.7, 3.05]
+    size: [0.75, 0.75, 0.7]
+    rgba: [0.1, 0.1, 0.1, 1]
+    movable: 12
+
+paint:
+  Base/Floor:                     # yellow linoleum, slight sheen
+    rgb: [0.78, 0.64, 0.33]
+    roughness: 0.45
+  Base/Wall:                      # white wall paint
+    material: MI_64b4f7c94e902400013f663d
+    rgb: [0.87, 0.86, 0.83]
+  Assets/sofa:                    # dark-blue woven fabric
+    material: MI_6123a2596199ee0001bf7406
+    rgb: [0.13, 0.34, 0.47]
+  Assets/Nightstand:              # beech
+    rgb: [0.78, 0.64, 0.5]
+    roughness: 0.5
+  Assets/cabinet:                 # oak worktop, not black marble
+    material: MI_6545ced8a7a1dd0001750c62
+    rgb: [0.5, 0.39, 0.3]
+    roughness: 0.5
+  Assets/DiningTable:             # light oak
+    like: MI_64464fcbd7c7aa0001b0787a
+  Assets/chair:                   # beech frame (Coohom's darker wood texture)
+    material: MI_627336a9a7755a0001f24681
+    rgb: [0.78, 0.64, 0.5]
+    roughness: 0.5
+
+collision:
+  Assets/sofa: convexDecomposition
