@@ -24,7 +24,7 @@ living:
     model: sofa/Actor_0000
     status: stock
     photos: [164053, 164058, 164101, 164108, 171747, 172113]
-    notes: footprint matches the scan; seat 17 cm too low in the model
+    notes: footprint and seat height match the scan; back 13 cm too high in the model
   - id: side_table
     what: small black table, rounded-square top, four-star foot
     class: movable

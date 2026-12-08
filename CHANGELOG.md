@@ -25,3 +25,10 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   to the apartment and how it is modelled; `docs/discrepancies.md` what the model gets right and
   wrong, with the evidence; `survey/measurements.yaml` what to measure by hand, to be filled in
   piece by piece (`tools/survey_status.py` shows progress).
+
+### Fixed
+- **Heights in the discrepancy list** — surfaces are now measured by casting rays straight down
+  onto scan and model; the earlier histogram also counted undersides. The worktop is 3 cm too
+  high (not 2 cm too low), the sofa's seat matches (not 17 cm too low) while its back is 13 cm too
+  high, the dining table is 1.4 cm and the nightstand 7 cm too high; the care bed's mattress
+  placeholder is raised to the scanned 0.65 m.

@@ -55,7 +55,7 @@ add:
     shape: bed
     xy: [-4.72, 2.45]
     yaw: 90                       # head end at the south wall
-    size: [2.1, 0.95, 0.55]
+    size: [2.1, 0.95, 0.65]                # mattress top from the scan
     frame_rgba: [0.76, 0.58, 0.4, 1]        # beech
     mattress_rgba: [0.58, 0.66, 0.56, 1]   # the sage-green duvet
   wardrobe:

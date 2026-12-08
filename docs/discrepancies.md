@@ -5,7 +5,8 @@ on. Nothing here is tape-measured yet: the evidence is an iPhone LiDAR scan (Sca
 2026-11-27, registered to the model with about 2 cm RMS on the walls), the 706 frames of that
 scan (structure-from-motion, 1.9 cm RMS against the scan) and photos of 2026-12-01. The scan
 smooths edges and fills small gaps, so its numbers hold to about ±3–5 cm; heights of horizontal
-surfaces are better (±1–2 cm). The hand survey in [`survey/measurements.yaml`](../survey/measurements.yaml)
+surfaces are better (±1–2 cm); they are measured by casting rays straight down onto both the scan and
+the model. The hand survey in [`survey/measurements.yaml`](../survey/measurements.yaml)
 replaces these numbers as it fills up.
 
 Legend: ✅ matches the scan · ⚠️ differs (by how much) · ❓ not checkable with what we have ·
@@ -44,7 +45,7 @@ the model frame (east is +x):
 | Gap | ≈ 0.15 m | — |
 | Sink unit, 2 doors | x 0.55 … 1.55 (≈ 1.00 m) | x 0.64 … 1.53 (0.89 m) ⚠️ |
 | Tall cabinet | x 1.55 … 2.28, to the wall (≈ 0.73 m) | x 1.54 … 2.13 (0.60 m) ⚠️ |
-| Worktop | x −0.78 … 1.55, top at 0.915 m | x −0.33 … 1.53, top at 0.895 m ⚠️ 2 cm low |
+| Worktop | x −0.78 … 1.55, top at 0.912 m | x −0.33 … 1.53, top at 0.945 m ⚠️ 3 cm high |
 | Sink, handles, fronts | ⚠️ stock parts | photos |
 | Doors and drawers | articulated (4 doors, 4 drawers), stable at rest | joint ranges and pull-out depths unchecked |
 
@@ -54,16 +55,16 @@ the model frame (east is +x):
 
 | Item | Status | Evidence / note |
 | --- | --- | --- |
-| Sofa | ✅ footprint · ⚠️ seat 17 cm low (0.255 vs 0.425 m), back 4 cm high | scan heights |
-| Dining table | ✅ top at 0.745 m · position from the scan | scan; Coohom's model, top size unchecked |
+| Sofa | ✅ footprint, seat height (0.44 m) · ⚠️ back 13 cm high (0.875 vs 0.744 m), seat ~10 cm shallow | scan heights |
+| Dining table | ⚠️ top 1.4 cm high (0.760 vs 0.746 m) · position from the scan | scan; Coohom's model, top size unchecked |
 | Side table (black, star foot) | 📦 height guessed (0.70 m) | not captured by the scan; photos |
-| Nightstand | ⚠️ 2 cm high (0.755 vs 0.735 m) · stock shape | scan heights |
-| Chair | ⚠️ stock model, real chair differs | photos |
+| Nightstand | ⚠️ 7 cm high (0.800 vs 0.729 m) · stock shape | scan heights |
+| Chair | ⚠️ stock model, real chair differs; seat 3 cm low (0.455 vs 0.484 m) | photos, scan heights |
 | Floor lamp | ⚠️ stock model of a similar lamp | photos |
-| Care bed | 📦 footprint from the scan, heights guessed | real bed is height-adjustable |
+| Care bed | 📦 footprint and mattress height (0.65 m) from the scan | real bed is height-adjustable |
 | Wardrobe | 📦 footprint from the scan, height guessed | |
 | Kallax shelves (bedroom, living room) | 📦 exact 4 × 4 dimensions, no inserts | IKEA dimensions; positions from the scan |
-| Standing desk | 📦 footprint from the scan, height guessed | |
+| Standing desk | 📦 footprint and top height (0.75 m) from the scan | |
 | Waste bins | 📦 | likely to leave the apartment |
 | Toilet, basin, grab bars | ❓ stock, positions unchecked | bathroom not scanned |
 | Overbed table (bathroom) | ❌ | photos |
