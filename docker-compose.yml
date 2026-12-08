@@ -5,6 +5,7 @@
 #   docker compose up isaac               # GUI: the apartment with its photoreal (splat) background
 #   docker compose up isaac-model         # GUI: the apartment model
 #   docker compose run --rm isaac-check   # headless: simulate the stage at rest, report what moves
+#   docker compose run --rm isaac-survey  # headless: render the survey's figures (survey/renders/)
 #
 # NVIDIA's image (~32 GB on first pull); ACCEPT_EULA accepts NVIDIA's licence. Caches live in
 # named volumes, so shaders compile once. The GUI runs as root so it can read the host's X
@@ -41,10 +42,28 @@ services:
     <<: *isaac-base
     command: ["--exec", "/apartment/isaac/open_stage.py /apartment/usd/apartment.usda"]
 
+  # Headless services run their script as the image's own user (see isaac/run_headless.sh).
   isaac-check:
     <<: *isaac-base
-    entrypoint: ["./python.sh", "/apartment/isaac/physics_check.py"]
+    entrypoint: ["/apartment/isaac/run_headless.sh", "/apartment/isaac/physics_check.py"]
     command: ["--stage", "/apartment/usd/apartment.usda", "--seconds", "10"]
+
+  isaac-survey:
+    <<: *isaac-base
+    entrypoint: ["/apartment/isaac/run_headless.sh", "/apartment/isaac/render_views.py"]
+    command: ["--stage", "/apartment/usd/apartment.usda", "--views-file", "/apartment/survey/figures.yaml",
+              "--out", "/renders", "--size", "1280x720", "--jpg"]
+    environment:
+      - ACCEPT_EULA=Y
+      - PRIVACY_CONSENT=N
+      - OUT_DIR=/renders
+    volumes:
+      - .:/apartment:ro
+      - ./survey/renders:/renders
+      - isaac-cache:/isaac-sim/.cache
+      - isaac-nv:/isaac-sim/.nv
+      - isaac-ovdata:/isaac-sim/.local/share/ov
+      - isaac-logs:/isaac-sim/.nvidia-omniverse
 
 volumes:
   isaac-cache:

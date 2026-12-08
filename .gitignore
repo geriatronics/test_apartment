@@ -11,3 +11,5 @@ wip/
 *.ply
 /*.usdz
 MUJOCO_LOG.TXT
+# intermediate figures of the survey (survey.pdf contains them)
+survey/figures/

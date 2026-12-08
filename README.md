@@ -20,6 +20,7 @@ display. From this directory:
 docker compose up isaac         # with the photoreal background (Gaussian splat of the scan)
 docker compose up isaac-model   # the apartment model alone
 docker compose run --rm isaac-check   # headless: is the stage physically stable?
+docker compose run --rm isaac-survey  # headless: render the survey's figures
 ```
 
 The first start pulls Isaac Sim 6.1 (~32 GB). **Starting takes about four minutes:** the window
@@ -52,11 +53,11 @@ services).
 - [`layout/`](layout/): the real apartment over Coohom's design. `apartment.yaml` removes, moves
   and frees Coohom's furniture, adds what is missing as box placeholders, sets surface colours
   and colliders; `inventory.yaml` lists everything that permanently belongs to the apartment.
-- [`survey/`](survey/): hand measurements, filled in piece by piece.
+- [`survey/`](survey/): hand measurements, filled in piece by piece, and the printable survey.
 - [`docs/discrepancies.md`](docs/discrepancies.md): what the model gets right and wrong, with the
   evidence.
 - [`tools/`](tools/): `build_layer.py` writes `usd/furnishing.usda` from the layout;
-  `survey_status.py` reports the survey's progress.
+  `survey_status.py` reports the survey's progress; `survey_sheet.py` builds the printable survey.
 - [`isaac/`](isaac/): scripts for the Isaac Sim container — open a stage in the GUI, check
   physical stability, render views and fly-through videos.
 - [`splat/`](splat/): how the background was made (structure-from-motion of the scan frames,
@@ -74,11 +75,17 @@ docker compose run --rm isaac-check
 
 ## Measuring the apartment
 
-The model's dimensions come from a phone scan; a tape measure does better. The list of what to
-measure — rooms, doors, windows, every kitchen front and drawer, table and seat heights — is
-[`survey/measurements.yaml`](survey/measurements.yaml). Whoever is in Garmisch with a few minutes:
-open it on GitHub, click the pencil, fill in `value`, `by` and `date` for what you measured, and
-open a pull request. `uv run tools/survey_status.py` lists what is still open.
+The model's dimensions come from a phone scan; a tape measure does better. **Print
+[`survey/survey.pdf`](survey/survey.pdf)** and take it to the apartment: every measurement has a
+rendering of the model with arrows on what to measure, the model's current value, and lines to
+write on. Measure what you have time for — any single item helps.
+
+Then enter the values in [`survey/measurements.yaml`](survey/measurements.yaml): open it on
+GitHub, click the pencil, fill in `value`, `by` and `date`, and open a pull request.
+`uv run tools/survey_status.py` lists what is still open; `uv run tools/survey_sheet.py` reprints
+the PDF with the values entered so far (after changing a view in
+[`survey/figures.yaml`](survey/figures.yaml), `docker compose run --rm isaac-survey` renders the
+figures first).
 
 ## License
 

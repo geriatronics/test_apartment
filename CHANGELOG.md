@@ -7,6 +7,13 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 ### Added
+- **A printable survey** — `survey/survey.pdf`: every measurement with renderings of the model,
+  dimension arrows placed on the model's surfaces (opening vs frame, top edge vs floor), the
+  model's value and a line to write on per arrow; built by `tools/survey_sheet.py` from
+  `survey/figures.yaml` and renders made with `docker compose run --rm isaac-survey`. A view can
+  hide furniture in the way or open a door or pull out a drawer for that render only, so the doors'
+  clear openings and leaves and a drawer's inside are shown as they are measured. Values entered
+  in the YAML file print filled in.
 - **The apartment for Isaac Sim** — `usd/apartment.usda`: Coohom's delivered scene
   (`usd/world.usda`, untouched) under a furnishing layer generated from `layout/apartment.yaml`
   by `tools/build_layer.py`. The layer brings the model to the real apartment as scanned:
@@ -32,3 +39,5 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   high (not 2 cm too low), the sofa's seat matches (not 17 cm too low) while its back is 13 cm too
   high, the dining table is 1.4 cm and the nightstand 7 cm too high; the care bed's mattress
   placeholder is raised to the scanned 0.65 m.
+- **Headless renders came back empty** when the Isaac Sim container ran as root;
+  `isaac/run_headless.sh` runs the headless services as the image's own user.
