@@ -273,7 +273,9 @@ def block(st, number: int, item: dict, figures: list[Path], labels: list[str]):
     rows.append([Paragraph("note", st["cell"]), Paragraph(esc(item.get("note") or ""), st["cell"])])
     figure_w = 9.4 * cm
     fields_w = 17 * cm - figure_w - 0.4 * cm if figures else 17 * cm
-    table = Table(rows, colWidths=[3.3 * cm, fields_w - 3.3 * cm], rowHeights=[0.72 * cm] * len(rows))
+    label_w = 3.3 * cm  # a row is one writing line high, taller where its label wraps (padding 2 + 6, 3 + 3)
+    heights = [max(0.72 * cm, r[0].wrap(label_w - 8, 1000)[1] + 8) for r in rows]
+    table = Table(rows, colWidths=[label_w, fields_w - label_w], rowHeights=heights)
     table.setStyle(TableStyle([
         ("LINEBELOW", (1, 0), (1, -1), 0.6, colors.HexColor("#888888")),
         ("VALIGN", (0, 0), (-1, -1), "BOTTOM"),
