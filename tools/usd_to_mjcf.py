@@ -7,7 +7,7 @@
 #     "coacd>=1.0.5",
 #     "pillow>=11",
 #     "pymeshlab>=2023.12",
-#     "mujoco==4.1.0",
+#     "mujoco==4.2.0",
 #     "pyyaml>=6",
 #     "scipy>=1.13",
 # ]

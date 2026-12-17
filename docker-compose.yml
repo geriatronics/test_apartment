@@ -1,7 +1,7 @@
 # Copyright 2026 Technical University of Munich
 # SPDX-License-Identifier: Apache-2.0
 
-# The apartment in Isaac Sim 6.1 and MuJoCo 4.1. Run on the host, from this directory:
+# The apartment in Isaac Sim 6.1 and MuJoCo 4.2. Run on the host, from this directory:
 #   docker compose up isaac               # GUI: the apartment with its photoreal (splat) background
 #   docker compose up isaac-model         # GUI: the apartment model
 #   docker compose run --rm isaac-check   # headless: simulate the stage at rest, report what moves

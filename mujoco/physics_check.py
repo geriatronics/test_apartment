@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.12,<3.14"
-# dependencies = ["mujoco==4.1.0", "numpy>=2"]
+# dependencies = ["mujoco==4.2.0", "numpy>=2"]
 # ///
 # Copyright 2026 Technical University of Munich
 # SPDX-License-Identifier: Apache-2.0

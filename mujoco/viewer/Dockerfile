@@ -21,7 +21,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 # Pinned: Studio and the model's material layers are MuJoCo 4 features
-RUN pip install --no-cache-dir mujoco==4.1.0
+RUN pip install --no-cache-dir mujoco==4.2.0
 
 COPY entrypoint.sh /usr/local/bin/entrypoint.sh
 WORKDIR /model

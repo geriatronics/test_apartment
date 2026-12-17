@@ -11,7 +11,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   `layout/apartment.yaml` by `tools/usd_to_mjcf.py`, with no edits by hand: the same rooms,
   furniture, doors and drawers, colliders that follow each object's shape, and the hall's lights
   for MuJoCo 4.1's Filament renderer. `docker compose up mujoco` opens it in MuJoCo Studio;
-  `mujoco/physics_check.py` and `mujoco/render_views.py` check and render it headless.
+  `mujoco/physics_check.py` and `mujoco/render_views.py` check and render it headless. The
+  tools and the viewer run on MuJoCo 4.2; the model also loads in 4.1.
 - **A printable survey** — `survey/survey.pdf`: every measurement with renderings of the model,
   dimension arrows placed on the model's surfaces (opening vs frame, top edge vs floor), the
   model's value and a line to write on per arrow; built by `tools/survey_sheet.py` from

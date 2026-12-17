@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.12,<3.14"
-# dependencies = ["mujoco==4.1.0", "pillow>=11", "numpy>=2"]
+# dependencies = ["mujoco==4.2.0", "pillow>=11", "numpy>=2"]
 # ///
 # Copyright 2026 Technical University of Munich
 # SPDX-License-Identifier: Apache-2.0
@@ -18,7 +18,7 @@ import mujoco
 import numpy as np
 from mujoco import mjrf
 from mujoco.rendering.filament import renderer
-from mujoco.studio import native_viewer_cc as _viewer
+from mujoco.studio._studio import native_viewer_cc as _viewer
 from mujoco.studio import window
 from PIL import Image
 
@@ -79,7 +79,7 @@ def main():
     win = window.Window("render", w, h, "opengl_headless")
     ctx = mjrf.Context(mjrf.ContextConfig(graphics_api=mjrf.GraphicsApi.GRAPHICS_API_OPENGL))
     rend = renderer.Renderer(ctx)
-    scene = _viewer.ModelScene(rend.context, rend.scene("scn"), model)
+    scene = _viewer.BatchedModelScene(rend.context, rend.scene("scn"), model)
     opt = mujoco.MjvOption()
     for g in a.hide_group:
         opt.geomgroup[g] = 0
