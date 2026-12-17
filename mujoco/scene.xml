@@ -1,0 +1,19 @@
+<!-- Copyright 2026 Technical University of Munich -->
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- The apartment on its own, for the viewer: viewer camera and markers around apartment.xml. -->
+<mujoco model="test_apartment scene">
+  <include file="apartment.xml"/>
+
+  <!-- meansize and meanmass scale the interaction markers (selection point, drag line, force
+       arrows); left to the compiler they follow the walls and floor and come out metres wide -->
+  <statistic center="-1.5 4.8 1.0" extent="6" meansize="0.05" meanmass="2"/>
+
+  <visual>
+    <!-- the headlight serves the classic viewer only: the apartment's lights are photometric,
+         which switches Filament (Studio) to them alone -->
+    <headlight diffuse="0.5 0.5 0.5" ambient="0.35 0.35 0.35" specular="0 0 0"/>
+    <global azimuth="-120" elevation="-35" offwidth="1920" offheight="1200"/>
+    <quality shadowsize="8192"/>
+  </visual>
+
+</mujoco>

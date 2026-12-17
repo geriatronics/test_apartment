@@ -4,7 +4,7 @@ __pycache__/
 .venv/
 # local working data: scans, photos, frames, renders, training runs
 .cache/
-# work not in this release yet (the MuJoCo port)
+# work in progress, not part of a release
 wip/
 # raw data kept next to the repository
 *.zip

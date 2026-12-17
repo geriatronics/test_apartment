@@ -9,6 +9,8 @@ surfaces are better (±1–2 cm); they are measured by casting rays straight dow
 the model. The hand survey in [`survey/measurements.yaml`](../survey/measurements.yaml)
 replaces these numbers as it fills up.
 
+The MuJoCo version is generated from the USD version, so everything below applies to both.
+
 Legend: ✅ matches the scan · ⚠️ differs (by how much) · ❓ not checkable with what we have ·
 📦 placeholder box at the scanned position · ❌ missing from the model
 

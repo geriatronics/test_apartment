@@ -1,11 +1,12 @@
 # Copyright 2026 Technical University of Munich
 # SPDX-License-Identifier: Apache-2.0
 
-# The apartment in Isaac Sim 6.1. Run on the host, from this directory:
+# The apartment in Isaac Sim 6.1 and MuJoCo 4.1. Run on the host, from this directory:
 #   docker compose up isaac               # GUI: the apartment with its photoreal (splat) background
 #   docker compose up isaac-model         # GUI: the apartment model
 #   docker compose run --rm isaac-check   # headless: simulate the stage at rest, report what moves
 #   docker compose run --rm isaac-survey  # headless: render the survey's figures (survey/renders/)
+#   docker compose up mujoco              # GUI: the apartment in MuJoCo Studio
 #
 # NVIDIA's image (~32 GB on first pull); ACCEPT_EULA accepts NVIDIA's licence. Caches live in
 # named volumes, so shaders compile once. The GUI runs as root so it can read the host's X
@@ -64,6 +65,21 @@ services:
       - isaac-nv:/isaac-sim/.nv
       - isaac-ovdata:/isaac-sim/.local/share/ov
       - isaac-logs:/isaac-sim/.nvidia-omniverse
+
+  # MuJoCo Studio, as the desktop's X client. Select a body with a double click; Ctrl and a drag
+  # with the right mouse button pulls it.
+  mujoco:
+    build: mujoco/viewer
+    image: test-apartment-mujoco
+    volumes:
+      - ./mujoco:/model:ro
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - ${XAUTHORITY:-$HOME/.Xauthority}:/root/.Xauthority:ro
+    environment:
+      - DISPLAY=${DISPLAY}
+      - XAUTHORITY=/root/.Xauthority
+    gpus: all
+    network_mode: host
 
 volumes:
   isaac-cache:
