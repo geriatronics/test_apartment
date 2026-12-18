@@ -3121,7 +3121,7 @@
       <geom name="care_bed_3" class="visual" type="box" size="0.02 0.475 0.45" rgba="0.76 0.58 0.4 1" pos="1.03 0 0.45" />
       <geom name="care_bed_3_collision" class="collision" type="box" size="0.02 0.475 0.45" pos="1.03 0 0.45" />
     </body>
-    <body name="wardrobe" pos="-4.73 4.3 0" euler="0 0 1.570796">
+    <body name="wardrobe" pos="-4.87 4.3 0" euler="0 0 1.570796">
       <geom name="wardrobe_0" class="visual" type="box" size="0.6 0.315 1" rgba="0.88 0.87 0.83 1" pos="0 0 1" />
       <geom name="wardrobe_0_collision" class="collision" type="box" size="0.6 0.315 1" pos="0 0 1" />
     </body>

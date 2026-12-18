@@ -6,6 +6,10 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Fixed
+- **Wardrobe 14 cm further west** — its front now stands where both iPhone scans put it
+  (x −4.555); it stood 14 cm into the bedroom.
+
 ### Added
 - **The apartment for MuJoCo** — `mujoco/apartment.xml`, generated from the USD scene and
   `layout/apartment.yaml` by `tools/usd_to_mjcf.py`, with no edits by hand: the same rooms,

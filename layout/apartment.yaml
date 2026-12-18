@@ -60,7 +60,7 @@ add:
     mattress_rgba: [0.58, 0.66, 0.56, 1]   # the sage-green duvet
   wardrobe:
     shape: box
-    xy: [-4.73, 4.3]
+    xy: [-4.87, 4.3]                # front at x -4.555, both scans
     yaw: 90                       # doors face east
     size: [1.2, 0.63, 2.0]
     rgba: [0.88, 0.87, 0.83, 1]

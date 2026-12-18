@@ -64,7 +64,7 @@ the model frame (east is +x):
 | Chair | ⚠️ stock model, real chair differs; seat 3 cm low (0.455 vs 0.484 m) | photos, scan heights |
 | Floor lamp | ⚠️ stock model of a similar lamp | photos |
 | Care bed | 📦 footprint and mattress height (0.65 m) from the scan | real bed is height-adjustable |
-| Wardrobe | 📦 footprint from the scan, height guessed | |
+| Wardrobe | 📦 footprint from the scans, height guessed | front face at x −4.555 in both iPhone scans (2026-11-27, 2026-12-16), within 2 cm |
 | Kallax shelves (bedroom, living room) | 📦 exact 4 × 4 dimensions, no inserts | IKEA dimensions; positions from the scan |
 | Standing desk | 📦 footprint and top height (0.75 m) from the scan | |
 | Waste bins | 📦 | likely to leave the apartment |
