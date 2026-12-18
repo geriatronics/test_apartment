@@ -16,6 +16,9 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   doors move on joints in both versions, lightly damped. `tools/layout_shapes.py` builds the
   placeholders for both tools, so the versions cannot drift apart; the layout gains `finishes`,
   `z`, a `lift` for moved actors and `double_sided`.
+- **The survey follows the new kitchen** — its kitchen pages show the rebuilt run, with arrows on
+  its units and the model's values in `survey/measurements.yaml`; the tall cabinet's page asks
+  whether its lower front is one piece, the sink unit's whether the east unit pulls out.
 
 ### Fixed
 - **The sofa's middle seat cushion shows in MuJoCo** — Coohom's mirrored half of the sofa is

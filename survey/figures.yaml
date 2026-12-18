@@ -39,13 +39,13 @@ views:
   kitchen:         {eye: [-0.9, 4.7, 2.0], look: [0.9, 7.4, 0.8], fov: 70}
   worktop:         {eye: [-1.3, 5.95, 1.35], look: [-0.15, 7.15, 0.5], fov: 66}
   toe_kick:        {eye: [0.86, 6.3, 0.45], look: [0.86, 7.2, 0.12], fov: 60}
-  drawers:         {eye: [-0.09, 5.9, 1.2], look: [-0.09, 7.14, 0.5], fov: 55}
-  drawer_open:     {eye: [0.45, 6.2, 1.75], look: [-0.09, 7.0, 0.7], fov: 55, pose: {/Root/Meshes/Assets/cabinet/Actor_0000/drawer_1: {move: [0, -0.46, 0]}}}
-  dishwasher:      {eye: [0.39, 5.95, 1.1], look: [0.39, 7.3, 0.45], fov: 65}
-  sink_unit:       {eye: [1.08, 5.9, 1.15], look: [1.08, 7.2, 0.5], fov: 62}
-  sink:            {eye: [0.86, 7.44, 2.0], look: [0.86, 7.441, 0.9], fov: 62}
-  sink_worktop:    {eye: [0.3, 7.42, 2.7], look: [0.3, 7.421, 0.9], fov: 62}
-  tall_cabinet:    {eye: [0.9, 4.2, 1.4], look: [1.84, 7.2, 1.05], fov: 68, hide: [/Root/Meshes/Layout/kallax_living, /Root/Meshes/Layout/waste_bins]}
+  drawers:         {eye: [-0.515, 5.8, 1.25], look: [-0.515, 7.16, 0.5], fov: 58}
+  drawer_open:     {eye: [0.0, 6.1, 1.75], look: [-0.55, 7.0, 0.55], fov: 58, pose: {/Root/Meshes/Layout/kitchen/kitchen_drawer_2: {move: [0, -0.42, 0]}}}
+  dishwasher:      {eye: [0.13, 5.95, 1.1], look: [0.13, 7.3, 0.45], fov: 65}
+  sink_unit:       {eye: [1.05, 5.75, 1.15], look: [1.05, 7.2, 0.5], fov: 66}
+  sink:            {eye: [0.78, 7.46, 2.0], look: [0.78, 7.461, 0.9], fov: 62}
+  sink_worktop:    {eye: [0.0, 7.46, 2.9], look: [0.0, 7.461, 0.9], fov: 62}
+  tall_cabinet:    {eye: [1.45, 3.1, 1.25], look: [1.9, 7.2, 1.2], fov: 64, hide: [/Root/Meshes/Layout/kallax_living, /Root/Meshes/Layout/waste_bins, /Root/Meshes/Assets/DiningTable]}
   dining_table:    {eye: [0.2, 2.35, 1.75], look: [1.85, 3.98, 0.3], fov: 68, hide: [/Root/Meshes/Layout/side_table]}
   side_table:      {eye: [0.75, 4.75, 1.3], look: [0.7, 3.05, 0.3], fov: 58}
   desk:            {eye: [-3.9, 4.5, 1.7], look: [-2.2, 2.85, 0.45], fov: 65}
@@ -172,80 +172,83 @@ figures:
       - {from: [-1.8, 8.071, 1.0], to: [-1.8, 8.323, 1.0], label: depth}
       - {from: [-2.3, 8.071, 0.0], to: [-2.3, 8.071, 1.0], label: height}
 
-  # Kitchen: fronts are at y = 7.142, the worktop's front edge at 7.122; units stand on legs.
+  # Kitchen (layout `kitchen`): fronts at y = 7.165, the worktop's front edge at 7.15; units on legs.
   kitchen.run:
     view: kitchen
     arrows:
-      - {from: [-0.335, 7.122, 0.97], to: [2.283, 7.122, 0.97], label: west end to east wall}
-      - {from: [2.134, 7.13, 1.5], to: [2.283, 7.13, 1.5], label: east end to east wall}
-      - {from: [-0.335, 7.122, 0.96], to: [-0.335, 7.742, 0.96], label: worktop depth}
-      - {from: [-0.335, 7.742, 0.96], to: [-0.335, 8.071, 0.96], label: gap behind}
+      - {from: [-0.78, 7.15, 0.93], to: [2.283, 7.15, 0.93], label: west end to east wall}
+      - {from: [-0.78, 7.15, 0.92], to: [-0.78, 7.80, 0.92], label: worktop depth}
+      - {from: [-0.78, 7.80, 0.92], to: [-0.78, 8.071, 0.92], label: gap behind}
+    fields: [gap between the tall cabinet and the east wall]
   kitchen.worktop:
     view: worktop
     arrows:
-      - {from: [-0.30, 7.122, 0.0], to: [-0.30, 7.122, 0.945], label: height}
-      - {from: [0.12, 7.122, 0.90], to: [0.12, 7.122, 0.945], label: thickness}
-      - {from: [-0.20, 7.122, 0.895], to: [-0.20, 7.142, 0.895], label: overhang}
+      - {from: [-0.75, 7.15, 0.0], to: [-0.75, 7.15, 0.91], label: height}
+      - {from: [-0.40, 7.15, 0.872], to: [-0.40, 7.15, 0.91], label: thickness}
+      - {from: [-0.60, 7.15, 0.865], to: [-0.60, 7.165, 0.865], label: overhang}
   kitchen.toe_kick:
     view: toe_kick
-    arrows: [{from: [0.70, 7.142, 0.0], to: [0.70, 7.142, 0.102], label: under the fronts}]
+    arrows: [{from: [0.70, 7.165, 0.0], to: [0.70, 7.165, 0.043], label: under the fronts}]
     fields: [legs or plinth, set back from the fronts by]
   kitchen.drawer_unit:
     view: drawers
     arrows:
-      - {from: [-0.313, 7.142, 0.86], to: [0.134, 7.142, 0.86], label: width}
-      - {from: [-0.29, 7.142, 0.702], to: [-0.29, 7.142, 0.898], label: "1"}
-      - {from: [-0.29, 7.142, 0.502], to: [-0.29, 7.142, 0.698], label: "2"}
-      - {from: [-0.29, 7.142, 0.102], to: [-0.29, 7.142, 0.498], label: "3"}
+      - {from: [-0.777, 7.165, 0.80], to: [-0.253, 7.165, 0.80], label: width}
+      - {from: [-0.74, 7.165, 0.709], to: [-0.74, 7.165, 0.869], label: "1"}
+      - {from: [-0.74, 7.165, 0.373], to: [-0.74, 7.165, 0.703], label: "2"}
+      - {from: [-0.74, 7.165, 0.043], to: [-0.74, 7.165, 0.367], label: "3"}
     fields: [gaps between the fronts]
   kitchen.drawer_depth:
     view: drawer_open
     arrows:
-      - {from: [-0.09, 6.72, 0.85], to: [-0.09, 7.184, 0.85], label: depth, label_offset: [-55, 62]}
-      - {from: [-0.265, 6.95, 0.85], to: [0.085, 6.95, 0.85], label: width, label_offset: [75, 25]}
-      - {from: [-0.26, 6.80, 0.725], to: [-0.26, 6.80, 0.85], label: height}
-      - {from: [0.16, 6.684, 0.80], to: [0.16, 7.142, 0.80], label: pull-out}
+      - {from: [-0.515, 6.764, 0.67], to: [-0.515, 7.234, 0.67], label: depth}
+      - {from: [-0.75, 6.90, 0.67], to: [-0.28, 6.90, 0.67], label: width}
+      - {from: [-0.74, 6.80, 0.39], to: [-0.74, 6.80, 0.666], label: height}
+      - {from: [-0.20, 6.745, 0.60], to: [-0.20, 7.165, 0.60], label: pull-out}
     rows: [inner depth, inner width, inner height (drawers 1 / 2 / 3), pulls out by (1 / 2 / 3)]
   kitchen.dishwasher:
     view: dishwasher
     arrows:
-      - {from: [0.135, 7.142, 0.45], to: [0.635, 7.142, 0.45], label: bay width}
-      - {from: [0.385, 7.142, 0.0], to: [0.385, 7.142, 0.90], label: bay height}
+      - {from: [-0.12, 7.165, 0.45], to: [0.38, 7.165, 0.45], label: bay width}
+      - {from: [0.36, 7.165, 0.0], to: [0.36, 7.165, 0.872], label: bay height}
     fields: [dishwasher front width x height, depth, handle position, "door opens down to horizontal?", rack heights]
   kitchen.sink_unit:
     view: sink_unit
     arrows:
-      - {from: [0.637, 7.142, 0.40], to: [1.084, 7.142, 0.40], label: door 1}
-      - {from: [1.095, 7.142, 0.40], to: [1.525, 7.142, 0.40], label: door 2}
-      - {from: [1.49, 7.142, 0.702], to: [1.49, 7.142, 0.898], label: drawer}
-    fields: [hinge sides]
+      - {from: [0.553, 7.165, 0.40], to: [1.047, 7.165, 0.40], label: door}
+      - {from: [1.053, 7.165, 0.50], to: [1.547, 7.165, 0.50], label: east unit}
+      - {from: [1.50, 7.165, 0.153], to: [1.50, 7.165, 0.869], label: pull-out}
+      - {from: [1.50, 7.165, 0.043], to: [1.50, 7.165, 0.147], label: low drawer}
+    fields: [hinge side, "east unit: pull-out or door?"]
   kitchen.sink:
     - view: sink
       arrows:
-        - {from: [0.659, 7.70, 0.956], to: [1.061, 7.70, 0.956], label: outer width}
-        - {from: [1.10, 7.211, 0.956], to: [1.10, 7.671, 0.956], label: outer depth}
-        - {from: [0.676, 7.30, 0.956], to: [1.044, 7.30, 0.956], label: inner width}
-        - {from: [0.95, 7.239, 0.956], to: [0.95, 7.594, 0.956], label: inner depth}
+        - {from: [0.56, 7.66, 0.912], to: [1.00, 7.66, 0.912], label: outer width}
+        - {from: [1.02, 7.27, 0.912], to: [1.02, 7.65, 0.912], label: outer depth}
+        - {from: [0.58, 7.33, 0.912], to: [0.98, 7.33, 0.912], label: inner width}
+        - {from: [0.90, 7.29, 0.912], to: [0.90, 7.63, 0.912], label: inner depth}
       fields: [bowl depth, tap position]
     - view: sink_worktop
       arrows:
-        - {from: [-0.335, 7.416, 0.956], to: [0.86, 7.416, 0.956], label: west end to centre}
-        - {from: [0.86, 7.122, 0.956], to: [0.86, 7.416, 0.956], label: front to centre}
+        - {from: [-0.78, 7.46, 0.912], to: [0.78, 7.46, 0.912], label: west end to centre}
+        - {from: [0.78, 7.15, 0.912], to: [0.78, 7.46, 0.912], label: front to centre}
   kitchen.tall_cabinet:
     view: tall_cabinet
     arrows:
-      - {from: [1.537, 7.142, 1.85], to: [2.134, 7.142, 1.85], label: width}
-      - {from: [2.10, 7.142, 0.0], to: [2.10, 7.142, 2.0], label: height}
-      - {from: [1.65, 7.142, 0.102], to: [1.65, 7.142, 1.048], label: lower door}
-      - {from: [1.65, 7.142, 1.052], to: [1.65, 7.142, 1.998], label: upper door}
-    fields: [depth, hinge side, "inside (fridge?)"]
+      - {from: [1.553, 7.165, 2.10], to: [2.277, 7.165, 2.10], label: width}
+      - {from: [2.25, 7.165, 0.0], to: [2.25, 7.165, 2.28], label: height}
+      - {from: [1.62, 7.165, 0.043], to: [1.62, 7.165, 1.517], label: lower door}
+      - {from: [1.62, 7.165, 1.523], to: [1.62, 7.165, 2.277], label: upper door}
+    fields: [depth, hinge side, "lower front: one piece or two?", "inside (fridge?)"]
   kitchen.handles:
     view: sink_unit
-    arrows: [{from: [0.92, 6.95, 0.35], to: [0.672, 7.10, 0.776], kind: point, label: handle}]
+    arrows: [{from: [0.85, 6.95, 0.35], to: [0.595, 7.135, 0.75], kind: point, label: handle}]
     rows: [type, length, position on the doors, position on the drawers]
   kitchen.gaps:
     view: kitchen
-    arrows: []
+    arrows:
+      - {from: [-0.25, 7.165, 0.45], to: [-0.12, 7.165, 0.45], label: gap 1}
+      - {from: [0.38, 7.165, 0.45], to: [0.55, 7.165, 0.45], label: gap 2}
 
   dining_table.size:
     view: dining_table

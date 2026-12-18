@@ -52,8 +52,7 @@ and the scan video of 2026-12-16. x from the model frame (east is +x); scan valu
 | Fronts, handles, worktop | shaker fronts, black T-bars, oak butcher block | photo 163827 (daylight), renders compared from the photos' viewpoints |
 | Doors and drawers | articulated (3 doors, 5 drawers), stable at rest | the tall doors open to 56° (lower, against the Kallax) and 87° (upper, the wall) |
 
-Unit depths, drawer depths and the tall cabinet's height wait for the survey; the survey's printed
-pages still show the stock kitchen the model had before (`survey/`), as printed.
+Unit depths, drawer depths and the tall cabinet's height wait for the survey (`survey/`).
 
 ![Kitchen: scan points in front of the fronts, SfM points, plan view; the stock kitchen outlined](images/kitchen_vs_scan.png)
 
