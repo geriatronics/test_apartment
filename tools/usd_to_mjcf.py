@@ -61,6 +61,7 @@ from xml.etree import ElementTree as ET
 
 import coacd
 import numpy as np
+from layout_shapes import box_mesh, kitchen_parts, placeholder_boxes
 from pxr import Gf, Usd, UsdGeom, UsdPhysics, UsdShade
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -183,6 +184,7 @@ class Converter:
         (self.assets / "textures").mkdir(exist_ok=True)
         self.xc = UsdGeom.XformCache(Usd.TimeCode.Default())
         self.materials: dict[str, dict] = {}
+        self.finishes: dict[str, str] = {}  # placeholder finish -> its material
         self.textures: dict[str, str] = {}
         self.meshes: dict[str, str] = {}  # mesh name -> file
         self.names: set[str] = set()
@@ -364,17 +366,35 @@ class Converter:
             self.materials[name] = spec
         return name, scale, offset
 
-    def outward(self, v, t, tuv, n, tn):
-        """Turn around the connected parts of a mesh that are inside out (negative volume)."""
+    @staticmethod
+    def parts(v, t):
+        """The connected parts of a mesh, per triangle, and whether each part is open.
+
+        Parts are triangles joined across edges that exactly two triangles share (positions
+        welded): shells that only touch, at a vertex or along a seam, stay apart. Coohom mirrors
+        copies of a part, so touching neighbours can be oriented oppositely, and measured as one
+        their volumes cancel (the sofa's middle and right seat cushions). A part with an edge of
+        only one triangle is open: a sheet, or a shell like a bin's."""
         from scipy.sparse import coo_matrix
         from scipy.sparse.csgraph import connected_components
 
         _, weld = np.unique(np.round(v, 5), axis=0, return_inverse=True)
         w = weld.ravel()[t]
-        edges = np.concatenate([w[:, [0, 1]], w[:, [1, 2]]])
-        k = w.max() + 1
-        _, comp_v = connected_components(coo_matrix((np.ones(len(edges)), (edges[:, 0], edges[:, 1])), shape=(k, k)), directed=False)
-        comp = comp_v[w[:, 0]]
+        e = np.sort(np.concatenate([w[:, [0, 1]], w[:, [1, 2]], w[:, [2, 0]]]), axis=1)
+        tri = np.tile(np.arange(len(t)), 3)
+        _, key, count = np.unique(e, axis=0, return_inverse=True, return_counts=True)
+        key = key.ravel()
+        order = np.argsort(key, kind="stable")
+        pair = count[key[order]] == 2
+        first, second = order[pair][0::2], order[pair][1::2]
+        n_parts, comp = connected_components(coo_matrix((np.ones(len(first)), (tri[first], tri[second])), shape=(len(t), len(t))), directed=False)
+        is_open = np.zeros(n_parts, bool)
+        is_open[comp[tri[count[key] == 1]]] = True
+        return comp, is_open
+
+    def outward(self, v, t, tuv, n, tn):
+        """Turn around the connected parts of a mesh that are inside out (negative volume)."""
+        comp, _ = self.parts(v, t)
         # Measured about each part's own centre: about the origin, a wall's single face would have the
         # volume of the pyramid between the two, and be turned by where it stands.
         a, b, c = v[t[:, 0]], v[t[:, 1]], v[t[:, 2]]
@@ -401,6 +421,29 @@ class Converter:
             n[np.unique(tn[flip])] *= -1
         self.count("visual parts turned outward", int(flip_part.sum()))
         return t, tuv, n, tn
+
+    def double_sided(self, v, t, uv, tuv, n, tn):
+        """Open parts get their faces a second time, turned around, on vertices of their own.
+
+        MuJoCo draws a triangle from its front only and has no double-sided material, so the
+        inside of a bin or the back of a leaf would be missing. Closed shells need no back. Only
+        for the actors of the layout's `double_sided`: for all open parts it would cost 29 % more
+        triangles, for backs that are rarely in view."""
+        comp, is_open = self.parts(v, t)
+        back = is_open[comp]
+        if not back.any():
+            return v, t, uv, tuv, n, tn
+        used, inv = np.unique(t[back], return_inverse=True)
+        t2 = (inv.reshape(-1, 3) + len(v))[:, [0, 2, 1]]
+        v = np.concatenate([v, v[used]])
+        t = np.concatenate([t, t2])
+        if tuv is not None:
+            tuv = np.concatenate([tuv, tuv[back][:, [0, 2, 1]]])
+        if tn is not None:
+            tn = np.concatenate([tn, tn[back][:, [0, 2, 1]] + len(n)])
+            n = np.concatenate([n, -n])
+        self.count("visual triangles given a back", int(back.sum()))
+        return v, t, uv, tuv, n, tn
 
     def decimate(self, v, tris, uv, tuv):
         """Quadric edge collapse keeping the UVs, as far as the shape allows; None keeps the mesh.
@@ -577,6 +620,9 @@ class Converter:
                 if reduced is not None:
                     v, t, uv, tuv = reduced
                     n = tn = None  # MuJoCo recomputes them, keeping hard edges
+            actor = self.actor(body.prim)
+            if any(actor.startswith(f"/Root/Meshes/{k}") for k in self.layout.get("double_sided", [])):
+                v, t, uv, tuv, n, tn = self.double_sided(v, t, uv, tuv, n, tn)
             name = self.unique(slug(f"{body.name}_{mat or 'default'}"))
             self.write_obj(name, v, uv, n, t, tuv, tn)
             self.count("visual triangles written", len(t))
@@ -823,6 +869,7 @@ class Converter:
         dcol = ET.SubElement(default, "default", {"class": "collision"})
         ET.SubElement(dcol, "geom", group="3", rgba="0.5 0.6 0.7 0.4")
         asset = ET.SubElement(model, "asset")
+        self.asset = asset  # placeholders add their finishes and textured boxes to it
         for name, spec in sorted(self.materials.items()):
             self.write_material(asset, name, spec)
         for name, file in sorted(self.meshes.items()):
@@ -949,17 +996,20 @@ class Converter:
             return prim
 
         for path in self.layout.get("remove", []):
-            actor(path).SetActive(False)
+            # everything but the materials, which `paint: like:` may still borrow
+            for child in actor(path).GetChildren():
+                if child.GetName() != "Materials":
+                    child.SetActive(False)
         xc = UsdGeom.XformCache(Usd.TimeCode.Default())
         for path, spec in self.layout.get("place", {}).items():
             prim = actor(path)
-            if "xy" in spec or "yaw" in spec:
+            if "xy" in spec or "yaw" in spec or "lift" in spec:
                 lo, hi = self.bounds(prim)
                 c = (lo + hi) / 2
                 x, y = spec.get("xy", c[:2])
                 a = math.radians(spec.get("yaw", 0))
                 to, rot, back = np.eye(4), np.eye(4), np.eye(4)
-                to[:2, 3], back[:2, 3] = (x, y), -c[:2]
+                to[:3, 3], back[:2, 3] = (x, y, spec.get("lift", 0.0)), -c[:2]
                 rot[:2, :2] = [[math.cos(a), -math.sin(a)], [math.sin(a), math.cos(a)]]
                 local = np.linalg.inv(to_np(xc.GetLocalToWorldTransform(prim.GetParent()))) @ to @ rot @ back @ to_np(xc.GetLocalToWorldTransform(prim))
                 xf = UsdGeom.Xformable(prim)
@@ -1015,64 +1065,65 @@ class Converter:
         return frame
 
     def write_placeholder(self, world: ET.Element, name: str, item: dict) -> None:
-        """Furniture Coohom lacks, as boxes: each one drawn in the item's colour and colliding."""
-        shape = item["shape"]
-        rgba = item.get("rgba", [0.8, 0.8, 0.8, 1])
-        boxes = []  # (centre, half size, rgba, yaw)
-
-        def box(c, half, color=rgba, yaw=0.0):
-            boxes.append((c, half, color, yaw))
-
-        if shape == "box":
-            w, d, h = item["size"]
-            box([0, 0, h / 2], [w / 2, d / 2, h / 2])
-        elif shape == "kallax":  # IKEA Kallax: 33.5 cm cells, 39 mm outer and 16 mm inner boards, 39 cm deep
-            cols, rows = item.get("cells", [4, 4])
-            cell, outer, inner, d = 0.335, 0.039, 0.016, 0.39
-            w = cols * cell + (cols - 1) * inner + 2 * outer
-            h = rows * cell + (rows - 1) * inner + 2 * outer
-            for sx in (-1, 1):
-                box([sx * (w - outer) / 2, 0, h / 2], [outer / 2, d / 2, h / 2])
-            for z in (outer / 2, h - outer / 2):
-                box([0, 0, z], [w / 2 - outer, d / 2, outer / 2])
-            for i in range(1, cols):
-                box([-w / 2 + outer + i * cell + (i - 0.5) * inner, 0, h / 2], [inner / 2, d / 2, h / 2 - outer])
-            for i in range(1, rows):
-                box([0, 0, outer + i * cell + (i - 0.5) * inner], [w / 2 - outer, d / 2, inner / 2])
-        elif shape == "table":
-            w, d, h = item["size"]
-            top = 0.025
-            box([0, 0, h - top / 2], [w / 2, d / 2, top / 2])
-            if item.get("foot") == "star":
-                box([0, 0, (h - top) / 2], [0.03, 0.03, (h - top) / 2])
-                for yaw in (45, 135):
-                    box([0, 0, 0.015], [0.35 * min(w, d), 0.025, 0.015], yaw=yaw)
-            else:  # two side legs on floor bars, as a standing desk's frame
-                for sx in (-1, 1):
-                    x = sx * (w / 2 - 0.12)
-                    box([x, 0, (h - top) / 2], [0.035, 0.035, (h - top) / 2])
-                    box([x, 0, 0.015], [0.035, d * 0.45, 0.015])
-        elif shape == "bed":
-            length, width, h = item["size"]
-            frame, mattress = item.get("frame_rgba", rgba), item.get("mattress_rgba", [0.9, 0.9, 0.9, 1])
-            base = h - 0.14
-            box([0, 0, base / 2 + 0.05], [length / 2 - 0.05, width / 2 - 0.03, base / 2 - 0.05], frame)
-            box([0, 0, base + 0.07], [length / 2 - 0.06, width / 2 - 0.04, 0.07], mattress)
-            for sx in (-1, 1):
-                box([sx * (length / 2 - 0.02), 0, 0.45], [0.02, width / 2, 0.45], frame)
-        else:
-            raise SystemExit(f"layout: {name}: unknown shape {shape!r}")
-
+        """Furniture Coohom lacks, as boxes (tools/layout_shapes.py): each one drawn in the item's
+        colour and colliding. A kitchen run is a static carcass with its drawers and doors on joints."""
         x, y = item["xy"]
-        el = ET.SubElement(world, "body", name=name, pos=fmt([x, y, 0.0]), euler=fmt([0, 0, math.radians(item.get("yaw", 0))]))
+        el = ET.SubElement(world, "body", name=name, pos=fmt([x, y, item.get("z", 0.0)]), euler=fmt([0, 0, math.radians(item.get("yaw", 0))]))
+        if item["shape"] == "kitchen":
+            parts = kitchen_parts(item, name)
+            self.write_boxes(el, name, parts[0]["boxes"])
+            for part in parts[1:]:
+                j = part["joint"]
+                child = ET.SubElement(el, "body", name=part["name"])
+                axis = {"X": [1, 0, 0], "Y": [0, 1, 0], "Z": [0, 0, 1]}[j["axis"]]
+                hinge = j["type"] == "hinge"
+                rng = [math.radians(v) for v in j["range"]] if hinge else list(j["range"])
+                damping = j["damping"] * 180 / math.pi if hinge else j["damping"]  # PhysX angular gains are per degree
+                ET.SubElement(child, "joint", name=f"{part['name']}_{j['type']}", type=j["type"], pos=fmt(j["anchor"]),
+                              axis=fmt(axis), range=fmt(rng), damping=fmt([damping], 4))
+                child.set("_mass", str(float(part["mass"])))
+                self.write_boxes(child, part["name"], part["boxes"])
+                self.pairs.append((name, part["name"]))
+            names = [p["name"] for p in parts[1:]]
+            self.pairs += [(a, c) for i, a in enumerate(names) for c in names[i + 1:]]
+            self.count("layout: placeholders added")
+            return
         if "movable" in item:
             ET.SubElement(el, "freejoint", name=f"{name}_free")
             el.set("_mass", str(float(item["movable"])))
+        self.write_boxes(el, name, placeholder_boxes(item))
+        self.count("layout: placeholders added")
+
+    def write_boxes(self, el: ET.Element, name: str, boxes) -> None:
         for i, (c, half, color, yaw) in enumerate(boxes):
             pose = {"pos": fmt(c), **({"euler": fmt([0, 0, math.radians(yaw)])} if yaw else {})}
-            ET.SubElement(el, "geom", {"name": f"{name}_{i}", "class": "visual", "type": "box", "size": fmt(half), "rgba": fmt(color, 3), **pose})
+            if isinstance(color, dict):
+                look = {"material": self.finish(color)}
+                if "texture" in color:  # a mesh, for its UVs (tools/layout_shapes.py box_mesh)
+                    verts, uvs, tris = box_mesh(c, half, color.get("texsize", 1.0))
+                    ET.SubElement(self.asset, "mesh", name=f"{name}_{i}", vertex=fmt([v for p in verts for v in p], 5),
+                                  texcoord=fmt([v for uv in uvs for v in uv], 5), face=" ".join(str(k) for t in tris for k in t))
+                    look.update(type="mesh", mesh=f"{name}_{i}")
+                else:
+                    look.update(type="box", size=fmt(half))
+            else:
+                look = {"type": "box", "size": fmt(half), "rgba": fmt(color, 3)}
+            ET.SubElement(el, "geom", {"name": f"{name}_{i}", "class": "visual", **look, **pose})
             ET.SubElement(el, "geom", {"name": f"{name}_{i}_collision", "class": "collision", "type": "box", "size": fmt(half), **pose})
-        self.count("layout: placeholders added")
+
+    def finish(self, color: dict) -> str:
+        """The MuJoCo material of a placeholder finish (sRGB rgba, roughness, metallic, texture)."""
+        key = repr(sorted(color.items()))
+        if key not in self.finishes:
+            name = f"finish_{len(self.finishes)}"
+            c = np.clip(np.asarray(color["rgba"][:3], dtype=float), 0, 1)  # stored linear, like OmniPBR's
+            spec = {"kind": "pbr", "rgb": tuple(np.where(c <= 0.04045, c / 12.92, ((c + 0.055) / 1.055) ** 2.4)),
+                    "rgb_tex": str(ROOT / color["texture"]) if "texture" in color else None,
+                    "roughness": color.get("roughness", 0.6), "rough_tex": None, "metallic": color.get("metallic", 0.0),
+                    "metal_tex": None, "normal_tex": None, "specular": 0.5, "opacity": 1.0}
+            self.write_material(self.asset, name, spec)
+            self.finishes[key] = name
+        return self.finishes[key]
 
     def write_body(self, parent: ET.Element, b: Body, parent_world: np.ndarray) -> None:
         rel = np.linalg.inv(parent_world) @ b.world

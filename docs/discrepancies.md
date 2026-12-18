@@ -36,22 +36,26 @@ Legend: ✅ matches the scan · ⚠️ differs (by how much) · ❓ not checkabl
 
 ## Kitchen
 
-The run's place and overall shape are right; its elements are not. Scan values ±3–5 cm, x from
-the model frame (east is +x):
+Rebuilt from the evidence as boxes (`kitchen` in `layout/apartment.yaml`, shapes in
+`tools/layout_shapes.py`): unit widths and the worktop from the scans, the look from the photos
+and the scan video of 2026-12-16. x from the model frame (east is +x); scan values ±3–5 cm:
 
-| Element | Real (scan) | Model |
+| Element | Model | Evidence |
 | --- | --- | --- |
-| Drawer unit, 3 drawers | x −0.78 … −0.25 (≈ 0.53 m) | x −0.31 … 0.13 (0.45 m) ⚠️ 0.47 m too far east |
-| Gap | ≈ 0.13 m | — |
-| Dishwasher | x −0.12 … 0.38 (≈ 0.50 m) | ❌ not modelled; the model's empty bay is 0.25 m further east |
-| Gap | ≈ 0.15 m | — |
-| Sink unit, 2 doors | x 0.55 … 1.55 (≈ 1.00 m) | x 0.64 … 1.53 (0.89 m) ⚠️ |
-| Tall cabinet | x 1.55 … 2.28, to the wall (≈ 0.73 m) | x 1.54 … 2.13 (0.60 m) ⚠️ |
-| Worktop | x −0.78 … 1.55, top at 0.912 m | x −0.33 … 1.53, top at 0.945 m ⚠️ 3 cm high |
-| Sink, handles, fronts | ⚠️ stock parts | photos |
-| Doors and drawers | articulated (4 doors, 4 drawers), stable at rest | joint ranges and pull-out depths unchecked |
+| Worktop | x −0.78 … 1.55, front edge y 7.15, top 0.91 m | both iPhone scans (top 0.905 / 0.909 m above the local floor) |
+| Drawer unit, 3 drawers | x −0.78 … −0.25 | scan; drawer split and handles from photos |
+| Gap · dishwasher · gap | 0.13 m · x −0.12 … 0.38 · 0.17 m | scan; the dishwasher is a static front |
+| Sink unit, 1 door | x 0.55 … 1.05 | scan, photos |
+| Right unit: pull-out and low drawer | x 1.05 … 1.55 | photos; pull-out or door ❓ |
+| Tall cabinet, 2 doors | x 1.55 … 2.28; door split at 1.52 m; top 2.28 m ⚠️ | split from a photo with its camera solved from the run's corners; top 2.24–2.5 m by two methods; the lower front may be two fronts ❓ |
+| Sink | 0.40 × 0.34 m bowl, square corners | scan; the real one has rounded corners and a wider rim |
+| Fronts, handles, worktop | shaker fronts, black T-bars, oak butcher block | photo 163827 (daylight), renders compared from the photos' viewpoints |
+| Doors and drawers | articulated (3 doors, 5 drawers), stable at rest | the tall doors open to 56° (lower, against the Kallax) and 87° (upper, the wall) |
 
-![Kitchen: scan points in front of the fronts, SfM points, plan view; model parts outlined](images/kitchen_vs_scan.png)
+Unit depths, drawer depths and the tall cabinet's height wait for the survey; the survey's printed
+pages still show the stock kitchen the model had before (`survey/`), as printed.
+
+![Kitchen: scan points in front of the fronts, SfM points, plan view; the stock kitchen outlined](images/kitchen_vs_scan.png)
 
 ## Furniture
 
@@ -70,7 +74,7 @@ the model frame (east is +x):
 | Waste bins | 📦 | likely to leave the apartment |
 | Toilet, basin, grab bars | ❓ stock, positions unchecked | bathroom not scanned |
 | Overbed table (bathroom) | ❌ | photos |
-| Dishwasher | ❌ | see Kitchen |
+| Dishwasher | 📦 static front | see Kitchen |
 | Radiators, ventilation duct | ❓ | seen in photos, not checked |
 
 ![Furniture in the scan (red) and in Coohom's original model (blue), floor plan](images/furniture_vs_scan.png)
@@ -82,6 +86,9 @@ added furniture to match the scan.
 
 - Colours come from the photos (hue from white-balanced patches, lightness judged per material,
   checked in renders from the photos' viewpoints) — approximate, no colour chart was in view.
+- The kitchen's surfaces (fronts, handles, steel, worktop) were matched against photo 163827 in
+  renders from its solved camera; the worktop's oak staves are a texture made by
+  `tools/oak_staves.py` from the model's own oak grain.
 - Lighting: the hall's lights are a grid of four disk lights 8 m up (height and brightness
   estimated); the environment is a neutral grey hall, not the real one.
 

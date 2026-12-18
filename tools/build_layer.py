@@ -20,10 +20,12 @@ Coohom's ceiling lights, a neutral environment instead of the stock golf-course 
 
 import argparse
 import math
+import os
 from pathlib import Path
 
 import numpy as np
 import yaml
+from layout_shapes import box_mesh, kitchen_parts, placeholder_boxes
 from pxr import Gf, Sdf, Usd, UsdGeom, UsdLux, UsdPhysics, UsdShade
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -39,59 +41,6 @@ SKY_SIZE = (1024, 512)
 def linear(rgb):
     c = np.clip(np.asarray(rgb, dtype=float), 0, 1)
     return Gf.Vec3f(*np.where(c <= 0.04045, c / 12.92, ((c + 0.055) / 1.055) ** 2.4))
-
-
-def placeholder_boxes(item: dict):
-    """The boxes (centre, half size, rgba, yaw in degrees) of a placeholder, in its own frame.
-
-    Shapes as documented in layout/apartment.yaml; tools/usd_to_mjcf.py builds the same ones.
-    """
-    shape, rgba = item["shape"], item.get("rgba", [0.8, 0.8, 0.8, 1])
-    out = []
-
-    def box(c, half, color=rgba, yaw=0.0):
-        out.append((c, half, color, yaw))
-
-    if shape == "box":
-        w, d, h = item["size"]
-        box([0, 0, h / 2], [w / 2, d / 2, h / 2])
-    elif shape == "kallax":
-        cols, rows = item.get("cells", [4, 4])
-        cell, outer, inner, d = 0.335, 0.039, 0.016, 0.39
-        w = cols * cell + (cols - 1) * inner + 2 * outer
-        h = rows * cell + (rows - 1) * inner + 2 * outer
-        for sx in (-1, 1):
-            box([sx * (w - outer) / 2, 0, h / 2], [outer / 2, d / 2, h / 2])
-        for z in (outer / 2, h - outer / 2):
-            box([0, 0, z], [w / 2 - outer, d / 2, outer / 2])
-        for i in range(1, cols):
-            box([-w / 2 + outer + i * cell + (i - 0.5) * inner, 0, h / 2], [inner / 2, d / 2, h / 2 - outer])
-        for i in range(1, rows):
-            box([0, 0, outer + i * cell + (i - 0.5) * inner], [w / 2 - outer, d / 2, inner / 2])
-    elif shape == "table":
-        w, d, h = item["size"]
-        top = 0.025
-        box([0, 0, h - top / 2], [w / 2, d / 2, top / 2])
-        if item.get("foot") == "star":
-            box([0, 0, (h - top) / 2], [0.03, 0.03, (h - top) / 2])
-            for yaw in (45, 135):
-                box([0, 0, 0.015], [0.35 * min(w, d), 0.025, 0.015], yaw=yaw)
-        else:
-            for sx in (-1, 1):
-                x = sx * (w / 2 - 0.12)
-                box([x, 0, (h - top) / 2], [0.035, 0.035, (h - top) / 2])
-                box([x, 0, 0.015], [0.035, d * 0.45, 0.015])
-    elif shape == "bed":
-        length, width, h = item["size"]
-        frame, mattress = item.get("frame_rgba", rgba), item.get("mattress_rgba", [0.9, 0.9, 0.9, 1])
-        base = h - 0.14
-        box([0, 0, base / 2 + 0.05], [length / 2 - 0.05, width / 2 - 0.03, base / 2 - 0.05], frame)
-        box([0, 0, base + 0.07], [length / 2 - 0.06, width / 2 - 0.04, 0.07], mattress)
-        for sx in (-1, 1):
-            box([sx * (length / 2 - 0.02), 0, 0.45], [0.02, width / 2, 0.45], frame)
-    else:
-        raise SystemExit(f"layout: unknown shape {shape!r}")
-    return out
 
 
 class Builder:
@@ -188,16 +137,19 @@ class Builder:
     # --------------------------------------------------------------------------------------------
     def furniture(self):
         for path in self.layout.get("remove", []):
-            self.actor(path).SetActive(False)
+            # everything but the materials, which `paint: like:` may still borrow
+            for child in self.actor(path).GetChildren():
+                if child.GetName() != "Materials":
+                    child.SetActive(False)
         for path, spec in self.layout.get("place", {}).items():
             prim = self.actor(path)
-            if "xy" in spec or "yaw" in spec:
+            if "xy" in spec or "yaw" in spec or "lift" in spec:
                 r = self.bbox.ComputeWorldBound(prim).ComputeAlignedRange()
                 c = (np.array(r.GetMin()) + np.array(r.GetMax())) / 2
                 x, y = spec.get("xy", c[:2])
                 a = math.radians(spec.get("yaw", 0))
                 to, rot, back = np.eye(4), np.eye(4), np.eye(4)
-                to[:2, 3], back[:2, 3] = (x, y), -c[:2]
+                to[:3, 3], back[:2, 3] = (x, y, spec.get("lift", 0.0)), -c[:2]
                 rot[:2, :2] = [[math.cos(a), -math.sin(a)], [math.sin(a), math.cos(a)]]
                 local = np.linalg.inv(self.world(prim.GetParent())) @ to @ rot @ back @ self.world(prim)
                 xf = UsdGeom.Xformable(prim)
@@ -213,36 +165,110 @@ class Builder:
 
     def placeholders(self):
         UsdGeom.Scope.Define(self.stage, "/Root/Meshes/Layout")
-        looks = UsdGeom.Scope.Define(self.stage, "/Root/Looks").GetPath()
-        mats = {}
+        self.looks = UsdGeom.Scope.Define(self.stage, "/Root/Looks").GetPath()
+        self.mats = {}
         for name, item in self.layout.get("add", {}).items():
             x, y = item["xy"]
             node = UsdGeom.Xform.Define(self.stage, f"/Root/Meshes/Layout/{name}")
             api = UsdGeom.XformCommonAPI(node)
-            api.SetTranslate(Gf.Vec3d(x, y, 0))
+            api.SetTranslate(Gf.Vec3d(x, y, item.get("z", 0.0)))
             api.SetRotate(Gf.Vec3f(0, 0, item.get("yaw", 0)))
+            if item["shape"] == "kitchen":
+                self.kitchen(node, name, item)
+                continue
             if "movable" in item:
                 UsdPhysics.RigidBodyAPI.Apply(node.GetPrim())
                 UsdPhysics.MassAPI.Apply(node.GetPrim()).CreateMassAttr(float(item["movable"]))
-            for i, (c, half, rgba, yaw) in enumerate(placeholder_boxes(item)):
-                cube = UsdGeom.Cube.Define(self.stage, node.GetPath().AppendChild(f"box_{i}"))
-                cube.CreateSizeAttr(1.0)
-                capi = UsdGeom.XformCommonAPI(cube)
+            self.boxes(node, placeholder_boxes(item))
+
+    def boxes(self, node, boxes):
+        for i, (c, half, color, yaw) in enumerate(boxes):
+            path = node.GetPath().AppendChild(f"box_{i}")
+            if isinstance(color, dict) and "texture" in color:  # a mesh, for its UVs
+                verts, uvs, tris = box_mesh(c, half, color.get("texsize", 1.0))
+                geom = UsdGeom.Mesh.Define(self.stage, path)
+                geom.CreatePointsAttr([Gf.Vec3f(*v) for v in verts])
+                geom.CreateFaceVertexCountsAttr([3] * len(tris))
+                geom.CreateFaceVertexIndicesAttr([i for t in tris for i in t])
+                geom.CreateSubdivisionSchemeAttr("none")
+                st = UsdGeom.PrimvarsAPI(geom).CreatePrimvar("st", Sdf.ValueTypeNames.TexCoord2fArray, UsdGeom.Tokens.vertex)
+                st.Set([Gf.Vec2f(*uv) for uv in uvs])
+                capi = UsdGeom.XformCommonAPI(geom)
+                capi.SetTranslate(Gf.Vec3d(*c))
+                capi.SetRotate(Gf.Vec3f(0, 0, yaw))
+                UsdPhysics.CollisionAPI.Apply(geom.GetPrim())
+                UsdPhysics.MeshCollisionAPI.Apply(geom.GetPrim()).CreateApproximationAttr("convexHull")
+            else:
+                geom = UsdGeom.Cube.Define(self.stage, path)
+                geom.CreateSizeAttr(1.0)
+                capi = UsdGeom.XformCommonAPI(geom)
                 capi.SetTranslate(Gf.Vec3d(*c))
                 capi.SetRotate(Gf.Vec3f(0, 0, yaw))
                 capi.SetScale(Gf.Vec3f(*(2 * np.asarray(half))))
-                UsdPhysics.CollisionAPI.Apply(cube.GetPrim())
-                key = tuple(round(v, 3) for v in rgba[:3])
-                if key not in mats:
-                    mats[key] = self.preview_material(looks.AppendChild(f"layout_{len(mats)}"), key, 0.6)
-                UsdShade.MaterialBindingAPI.Apply(cube.GetPrim()).Bind(mats[key])
+                UsdPhysics.CollisionAPI.Apply(geom.GetPrim())
+            key = repr(sorted(color.items())) if isinstance(color, dict) else tuple(round(v, 3) for v in color[:3])
+            if key not in self.mats:
+                spec = color if isinstance(color, dict) else {"rgba": color}
+                self.mats[key] = self.preview_material(self.looks.AppendChild(f"layout_{len(self.mats)}"), spec["rgba"][:3],
+                                                       spec.get("roughness", 0.6), spec.get("metallic", 0.0), spec.get("texture"))
+            UsdShade.MaterialBindingAPI.Apply(geom.GetPrim()).Bind(self.mats[key])
 
-    def preview_material(self, path, rgb, roughness):
+    def kitchen(self, node, name, item):
+        """A kitchen run: a kinematic carcass and its drawers and doors on joints, all in the
+        run's frame (the parts' frames coincide with it, so a joint's anchor is the same in both)."""
+        parts = kitchen_parts(item, name)
+        bodies = {}
+        for part in parts:
+            body = UsdGeom.Xform.Define(self.stage, node.GetPath().AppendChild(part["name"]))
+            rb = UsdPhysics.RigidBodyAPI.Apply(body.GetPrim())
+            if part["joint"] is None:
+                rb.CreateKinematicEnabledAttr(True)
+            else:
+                UsdPhysics.MassAPI.Apply(body.GetPrim()).CreateMassAttr(float(part["mass"]))
+            self.boxes(body, part["boxes"])
+            bodies[part["name"]] = body
+        carcass = bodies[parts[0]["name"]].GetPath()
+        for part in parts[1:]:
+            j = part["joint"]
+            path = node.GetPath().AppendChild(f"{part['name']}_{j['type']}")
+            if j["type"] == "slide":
+                joint = UsdPhysics.PrismaticJoint.Define(self.stage, path)
+                kind = "linear"
+            else:
+                joint = UsdPhysics.RevoluteJoint.Define(self.stage, path)
+                kind = "angular"
+            joint.CreateAxisAttr(j["axis"])
+            joint.CreateLowerLimitAttr(float(j["range"][0]))
+            joint.CreateUpperLimitAttr(float(j["range"][1]))
+            joint.CreateBody0Rel().SetTargets([carcass])
+            joint.CreateBody1Rel().SetTargets([bodies[part["name"]].GetPath()])
+            joint.CreateLocalPos0Attr(Gf.Vec3f(*j["anchor"]))
+            joint.CreateLocalPos1Attr(Gf.Vec3f(*j["anchor"]))
+            drive = UsdPhysics.DriveAPI.Apply(joint.GetPrim(), kind)
+            drive.CreateTypeAttr("acceleration")
+            drive.CreateStiffnessAttr(0.0)
+            drive.CreateDampingAttr(float(j["damping"]))
+
+    def preview_material(self, path, rgb, roughness, metallic=0.0, texture=None):
         mat = UsdShade.Material.Define(self.stage, path)
         sh = UsdShade.Shader.Define(self.stage, path.AppendChild("Shader"))
         sh.CreateIdAttr("UsdPreviewSurface")
-        sh.CreateInput("diffuseColor", Sdf.ValueTypeNames.Color3f).Set(linear(rgb))
-        sh.CreateInput("roughness", Sdf.ValueTypeNames.Float).Set(roughness)
+        color = sh.CreateInput("diffuseColor", Sdf.ValueTypeNames.Color3f)
+        color.Set(linear(rgb))
+        sh.CreateInput("roughness", Sdf.ValueTypeNames.Float).Set(float(roughness))
+        sh.CreateInput("metallic", Sdf.ValueTypeNames.Float).Set(float(metallic))
+        if texture:  # an image from the repository root, read through the mesh's st primvar
+            reader = UsdShade.Shader.Define(self.stage, path.AppendChild("st"))
+            reader.CreateIdAttr("UsdPrimvarReader_float2")
+            reader.CreateInput("varname", Sdf.ValueTypeNames.Token).Set("st")
+            tex = UsdShade.Shader.Define(self.stage, path.AppendChild("Texture"))
+            tex.CreateIdAttr("UsdUVTexture")
+            tex.CreateInput("file", Sdf.ValueTypeNames.Asset).Set(Sdf.AssetPath("./" + os.path.relpath(ROOT / texture, USD)))
+            tex.CreateInput("sourceColorSpace", Sdf.ValueTypeNames.Token).Set("sRGB")
+            tex.CreateInput("wrapS", Sdf.ValueTypeNames.Token).Set("repeat")
+            tex.CreateInput("wrapT", Sdf.ValueTypeNames.Token).Set("repeat")
+            tex.CreateInput("st", Sdf.ValueTypeNames.Float2).ConnectToSource(reader.ConnectableAPI(), "result")
+            color.ConnectToSource(tex.ConnectableAPI(), "rgb")
         mat.CreateSurfaceOutput().ConnectToSource(sh.ConnectableAPI(), "surface")
         return mat
 
@@ -273,7 +299,6 @@ class Builder:
 
         Texture paths are relative to the asset's own file; the copy re-anchors them to usd/.
         """
-        import os
 
         mat = UsdShade.Material.Define(self.stage, path)
         shader_src = next(c for c in src.GetChildren() if c.IsA(UsdShade.Shader))

@@ -6,7 +6,24 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+- **The kitchen, rebuilt from the scans and photos** — Coohom's stock kitchen gave way to a run
+  of boxes with the real units: drawer unit, dishwasher between two open gaps, sink unit, a
+  pull-out with a low drawer and the tall cabinet, at the widths both iPhone scans show, under an
+  oak worktop at 0.91 m with an inset sink. Shaker fronts, black T-bar handles where the photos
+  have them, and the surfaces' colour, gloss and metal matched to a photo in renders from its own
+  camera; the worktop's staves are a texture made by `tools/oak_staves.py`. Its 5 drawers and 3
+  doors move on joints in both versions, lightly damped. `tools/layout_shapes.py` builds the
+  placeholders for both tools, so the versions cannot drift apart; the layout gains `finishes`,
+  `z`, a `lift` for moved actors and `double_sided`.
+
 ### Fixed
+- **The sofa's middle seat cushion shows in MuJoCo** — Coohom's mirrored half of the sofa is
+  inside out, and touching cushions were judged as one part, so the converter left one inside
+  out; parts are now told apart by shared edges.
+- **The bin is seen from inside in MuJoCo** — MuJoCo draws a face from its front only; the
+  layout's `double_sided` gives an open shell's faces a back (only the bin's, 0.6 % more
+  triangles, not every open part's 29 %).
 - **Wardrobe 14 cm further west** — its front now stands where both iPhone scans put it
   (x −4.555); it stood 14 cm into the bedroom.
 

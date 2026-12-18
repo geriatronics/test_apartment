@@ -8,8 +8,8 @@ whose doors and drawers open. It comes in two versions of the same apartment:
 - **MuJoCo** (MJCF), generated from the USD version, for MuJoCo 4.1 or newer.
 
 > **Status: first working version, far from exact.** The rooms and their openings match a scan
-> of the real apartment to a few centimetres; much of the furniture is stock models or boxes, and
-> the kitchen's elements are off. What is accurate and what is not:
+> of the real apartment to a few centimetres; much of the furniture is stock models or boxes, the
+> kitchen is boxes built from the scans and photos. What is accurate and what is not:
 > [docs/discrepancies.md](docs/discrepancies.md). Help measuring: [survey](#measuring-the-apartment).
 
 ![The apartment model in Isaac Sim](docs/images/isaac_model.jpg)
@@ -67,7 +67,7 @@ Reference or sublayer one of the entry stages (Z up, metres, kilograms):
 | [`usd/apartment_splat.usda`](usd/apartment_splat.usda) | the same model for collisions, hidden, behind the photoreal background — e.g. a robot and one table in front of the real apartment |
 
 Movable furniture (dining table, side table, chair, floor lamp, nightstand, desk, bins) consists
-of free rigid bodies; the room doors and the kitchen's 4 doors and 4 drawers are joints.
+of free rigid bodies; the room doors and the kitchen's 3 doors and 5 drawers are joints.
 
 The background is the Gaussian-splat reconstruction of the scan of 2026-11-27 in daylight: it
 shows that day's furniture (and GARMI, who stood in the living room) and covers mainly the
@@ -86,7 +86,10 @@ the same coordinates as the USD version.
 - What is seen is in geom group 2, what is touched in group 3.
 - The lights are physical ones for MuJoCo's Filament renderer (Studio); the classic renderer
   needs a headlight or lights of your own, as `scene.xml` has.
-- The room doors swing without friction, as in the USD version.
+- The room doors swing without friction, as in the USD version; the kitchen's doors and drawers
+  are lightly damped.
+- MuJoCo shows a face from its front only: open shells (a bin's walls, a leaf) are invisible
+  from behind unless the layout lists them under `double_sided`.
 - The photoreal background exists in the USD version only.
 
 ## Contents
@@ -103,7 +106,9 @@ the same coordinates as the USD version.
 - [`docs/discrepancies.md`](docs/discrepancies.md): what the model gets right and wrong, with the
   evidence.
 - [`tools/`](tools/): `build_layer.py` writes `usd/furnishing.usda` from the layout;
-  `usd_to_mjcf.py` writes the MuJoCo version from `usd/world.usda` and the layout;
+  `usd_to_mjcf.py` writes the MuJoCo version from `usd/world.usda` and the layout; both build
+  the placeholders and the kitchen from `layout_shapes.py`; `oak_staves.py` makes the worktop's
+  texture;
   `survey_status.py` reports the survey's progress; `survey_sheet.py` builds the printable survey.
 - [`isaac/`](isaac/): scripts for the Isaac Sim container — open a stage in the GUI, check
   physical stability, render views and fly-through videos.

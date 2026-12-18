@@ -9,7 +9,6 @@
     </default>
   </default>
   <asset>
-    <material name="MI_5941f12764ba5c3d8f8b4933" roughness="0" metallic="0.737" specular="0.737" rgba="0.8356 0.8356 0.8356 1" />
     <material name="MI_5b14afd6295a435b84dcd65f" roughness="0" metallic="0" specular="0.171" rgba="1 1 1 1" />
     <material name="MI_5d004ae60e49522efe609fc6" roughness="0.07" metallic="0" specular="0.079" rgba="0.979 0.979 0.979 1" />
     <material name="MI_5d004ae60e49522efe609fc7" roughness="0.03" metallic="1" specular="0.97" rgba="0.9738 0.9738 0.9738 1" />
@@ -33,7 +32,6 @@
     <material name="MI_627336a9a7755a0001f24681" roughness="0.14" metallic="0" specular="0.43" rgba="1 1 1 1">
       <layer texture="T_627336a9a7755a0001f24681_color_sRGB" role="rgb" />
     </material>
-    <material name="MI_628d91af1ab3ee0001ed70ac" roughness="0.05" metallic="0.62" specular="0.62" rgba="0.7377 0.7377 0.7377 1" />
     <material name="MI_62b927503c8e01000196f5fd" roughness="0.15" metallic="1" specular="0.78" rgba="0.8265 0.7191 0.6609 1" />
     <texture name="T_62b9275058b9620001e2964e_color_sRGB" type="2d" file="T_62b9275058b9620001e2964e_color.png" colorspace="sRGB" />
     <material name="MI_62b9275058b9620001e2964e" roughness="1" metallic="0" specular="0" rgba="1 1 1 1">
@@ -54,11 +52,6 @@
     <material name="MI_63c44ac79f257e0001af061a" roughness="1" metallic="0" specular="0" rgba="1 1 1 1">
       <layer texture="T_63c44ac79f257e0001af061a_color_sRGB" role="rgb" />
     </material>
-    <material name="MI_64464f31d7c7aa0001b073db" roughness="0.28" metallic="1" specular="0.702" rgba="0.7306 0.6728 0.6191 1">
-      <layer texture="T_64464f31d7c7aa0001b073db_normal_linear" role="normal" />
-    </material>
-    <texture name="T_64464f31d7c7aa0001b073db_normal_linear" type="2d" file="T_64464f31d7c7aa0001b073db_normal.png" colorspace="linear" />
-    <material name="MI_64464f6ad7c7aa0001b075f3" roughness="0.2" metallic="0.157" specular="0.5" rgba="0.1712 0.1705 0.1708 1" />
     <texture name="T_64464fcbd7c7aa0001b0787a_color_front_sRGB" type="2d" file="T_64464fcbd7c7aa0001b0787a_color_front.png" colorspace="sRGB" />
     <material name="MI_64464fcbd7c7aa0001b0787a" roughness="0.3" metallic="0" specular="0.5" rgba="1 1 1 1">
       <layer texture="T_64464fcbd7c7aa0001b0787a_color_front_sRGB" role="rgb" />
@@ -82,10 +75,6 @@
     </material>
     <texture name="T_648b112fe5538f0001f54457_normal_linear" type="2d" file="T_648b112fe5538f0001f54457_normal.png" colorspace="linear" />
     <material name="MI_64b4f7c94e902400013f663d" roughness="0.92" metallic="0" specular="0.114" rgba="0.943 0.943 0.943 1" />
-    <texture name="T_6545ced8a7a1dd0001750c62_color_sRGB" type="2d" file="T_6545ced8a7a1dd0001750c62_color.png" colorspace="sRGB" />
-    <material name="MI_6545ced8a7a1dd0001750c62" roughness="0.4" metallic="0" specular="0.46" rgba="1 1 1 1">
-      <layer texture="T_6545ced8a7a1dd0001750c62_color_sRGB" role="rgb" />
-    </material>
     <material name="MI_66bc224f3d07d20001b00f34" roughness="0.5" metallic="0" specular="0.5" rgba="0.0846 0.0846 0.0846 1">
       <layer texture="T_66bc224f3d07d20001b00f34_normal_linear" role="normal" />
       <layer texture="T_66bc224f3d07d20001b00f34_roughness_linear" role="roughness" />
@@ -143,7 +132,6 @@
     <texture name="T_69a981fec6416e6f76edd7c3_roughness_linear" type="2d" file="T_69a981fec6416e6f76edd7c3_roughness.png" colorspace="linear" />
     <material name="MI_69a981fecf67ca1d1dbdacbf" roughness="0.25" metallic="0.351" specular="0.5" rgba="0.1215 0.1215 0.1215 1" />
     <material name="MI_69a981fef743a551dfda181d" rgba="1 1 1 0.25" roughness="0.02" metallic="0" />
-    <material name="MI_69ae32f98addd433aebf0490" roughness="0.2" metallic="0.156" specular="0.5" rgba="0.3204 0.3204 0.3204 1" />
     <material name="paint_Assets_DiningTable_MI_627336a9a7755a0001f24681" roughness="0.3" metallic="0" specular="0.5" rgba="1 1 1 1">
       <layer texture="T_64464fcbd7c7aa0001b0787a_color_front_sRGB" role="rgb" />
       <layer texture="T_64464fcbd7c7aa0001b0787a_normal_linear" role="normal" />
@@ -151,7 +139,6 @@
     <material name="paint_Assets_Nightstand_MI_69a97bbbeac1cc195cdac43d" roughness="0.5" metallic="0" specular="0.5" rgba="0.78 0.64 0.5 1">
       <layer texture="T_69a97bbbeac1cc195cdac43d_normal_linear" role="normal" />
     </material>
-    <material name="paint_Assets_cabinet_MI_6545ced8a7a1dd0001750c62" roughness="0.5" metallic="0" specular="0.5" rgba="0.5 0.39 0.3 1" />
     <material name="paint_Assets_chair_MI_627336a9a7755a0001f24681" roughness="0.5" metallic="0" specular="0.5" rgba="0.78 0.64 0.5 1" />
     <material name="paint_Assets_sofa_MI_6123a2596199ee0001bf7406" roughness="1" metallic="0" specular="0" rgba="0.13 0.34 0.47 1">
       <layer texture="T_6123a2596199ee0001bf7406_normal_linear" role="normal" />
@@ -233,334 +220,6 @@
     <mesh name="baywindowplatform_1_MI_5b14afd6295a435b84dcd65f" file="baywindowplatform_1_MI_5b14afd6295a435b84dcd65f.obj" inertia="shell" />
     <mesh name="baywindowplatform_1_MI_69a94c44b2d62e39cc4fb332" file="baywindowplatform_1_MI_69a94c44b2d62e39cc4fb332.obj" inertia="shell" />
     <mesh name="baywindowplatform_1_body_hull" file="baywindowplatform_1_body_hull.obj" inertia="shell" />
-    <mesh name="cabinet_0_Static_MI_5941f12764ba5c3d8f8b4933" file="cabinet_0_Static_MI_5941f12764ba5c3d8f8b4933.obj" inertia="shell" />
-    <mesh name="cabinet_0_Static_MI_628d91af1ab3ee0001ed70ac" file="cabinet_0_Static_MI_628d91af1ab3ee0001ed70ac.obj" inertia="shell" />
-    <mesh name="cabinet_0_Static_MI_64464f6ad7c7aa0001b075f3" file="cabinet_0_Static_MI_64464f6ad7c7aa0001b075f3.obj" inertia="shell" />
-    <mesh name="cabinet_0_Static_MI_64464fcbd7c7aa0001b0787a" file="cabinet_0_Static_MI_64464fcbd7c7aa0001b0787a.obj" inertia="shell" />
-    <mesh name="cabinet_0_Static_MI_6446510cd7c7aa0001b081b1" file="cabinet_0_Static_MI_6446510cd7c7aa0001b081b1.obj" inertia="shell" />
-    <mesh name="cabinet_0_Static_MI_6545ced8a7a1dd0001750c62" file="cabinet_0_Static_MI_6545ced8a7a1dd0001750c62.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_MI_64464f6ad7c7aa0001b075f3" file="cabinet_0_door_1_MI_64464f6ad7c7aa0001b075f3.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_MI_6446510cd7c7aa0001b081b1" file="cabinet_0_door_1_MI_6446510cd7c7aa0001b081b1.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_MI_69ae32f98addd433aebf0490" file="cabinet_0_door_1_MI_69ae32f98addd433aebf0490.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part0" file="cabinet_0_door_1_geom_part0.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part0_2" file="cabinet_0_door_1_geom_part0_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part1" file="cabinet_0_door_1_geom_part1.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part10" file="cabinet_0_door_1_geom_part10.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part10_2" file="cabinet_0_door_1_geom_part10_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part1_2" file="cabinet_0_door_1_geom_part1_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part2" file="cabinet_0_door_1_geom_part2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part2_2" file="cabinet_0_door_1_geom_part2_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part3" file="cabinet_0_door_1_geom_part3.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part3_2" file="cabinet_0_door_1_geom_part3_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part4" file="cabinet_0_door_1_geom_part4.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part4_2" file="cabinet_0_door_1_geom_part4_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part5" file="cabinet_0_door_1_geom_part5.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part5_2" file="cabinet_0_door_1_geom_part5_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part6" file="cabinet_0_door_1_geom_part6.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part6_2" file="cabinet_0_door_1_geom_part6_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part7" file="cabinet_0_door_1_geom_part7.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part7_2" file="cabinet_0_door_1_geom_part7_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part8" file="cabinet_0_door_1_geom_part8.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part8_2" file="cabinet_0_door_1_geom_part8_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part9" file="cabinet_0_door_1_geom_part9.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_1_geom_part9_2" file="cabinet_0_door_1_geom_part9_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_MI_64464f6ad7c7aa0001b075f3" file="cabinet_0_door_2_MI_64464f6ad7c7aa0001b075f3.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_MI_6446510cd7c7aa0001b081b1" file="cabinet_0_door_2_MI_6446510cd7c7aa0001b081b1.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_MI_69ae32f98addd433aebf0490" file="cabinet_0_door_2_MI_69ae32f98addd433aebf0490.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part0" file="cabinet_0_door_2_geom_part0.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part0_2" file="cabinet_0_door_2_geom_part0_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part1" file="cabinet_0_door_2_geom_part1.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part10" file="cabinet_0_door_2_geom_part10.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part11" file="cabinet_0_door_2_geom_part11.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part12" file="cabinet_0_door_2_geom_part12.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part13" file="cabinet_0_door_2_geom_part13.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part1_2" file="cabinet_0_door_2_geom_part1_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part2" file="cabinet_0_door_2_geom_part2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part2_2" file="cabinet_0_door_2_geom_part2_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part3" file="cabinet_0_door_2_geom_part3.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part3_2" file="cabinet_0_door_2_geom_part3_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part4" file="cabinet_0_door_2_geom_part4.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part4_2" file="cabinet_0_door_2_geom_part4_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part5" file="cabinet_0_door_2_geom_part5.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part5_2" file="cabinet_0_door_2_geom_part5_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part6" file="cabinet_0_door_2_geom_part6.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part6_2" file="cabinet_0_door_2_geom_part6_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part7" file="cabinet_0_door_2_geom_part7.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part7_2" file="cabinet_0_door_2_geom_part7_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part8" file="cabinet_0_door_2_geom_part8.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part8_2" file="cabinet_0_door_2_geom_part8_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part9" file="cabinet_0_door_2_geom_part9.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_2_geom_part9_2" file="cabinet_0_door_2_geom_part9_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_MI_64464f6ad7c7aa0001b075f3" file="cabinet_0_door_3_MI_64464f6ad7c7aa0001b075f3.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_MI_6446510cd7c7aa0001b081b1" file="cabinet_0_door_3_MI_6446510cd7c7aa0001b081b1.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_MI_69ae32f98addd433aebf0490" file="cabinet_0_door_3_MI_69ae32f98addd433aebf0490.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part0" file="cabinet_0_door_3_geom_part0.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part0_2" file="cabinet_0_door_3_geom_part0_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part1" file="cabinet_0_door_3_geom_part1.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part10" file="cabinet_0_door_3_geom_part10.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part1_2" file="cabinet_0_door_3_geom_part1_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part2" file="cabinet_0_door_3_geom_part2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part2_2" file="cabinet_0_door_3_geom_part2_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part3" file="cabinet_0_door_3_geom_part3.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part3_2" file="cabinet_0_door_3_geom_part3_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part4" file="cabinet_0_door_3_geom_part4.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part4_2" file="cabinet_0_door_3_geom_part4_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part5" file="cabinet_0_door_3_geom_part5.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part5_2" file="cabinet_0_door_3_geom_part5_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part6" file="cabinet_0_door_3_geom_part6.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part6_2" file="cabinet_0_door_3_geom_part6_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part7" file="cabinet_0_door_3_geom_part7.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part7_2" file="cabinet_0_door_3_geom_part7_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part8" file="cabinet_0_door_3_geom_part8.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part8_2" file="cabinet_0_door_3_geom_part8_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part9" file="cabinet_0_door_3_geom_part9.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_3_geom_part9_2" file="cabinet_0_door_3_geom_part9_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_MI_64464f6ad7c7aa0001b075f3" file="cabinet_0_door_4_MI_64464f6ad7c7aa0001b075f3.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_MI_6446510cd7c7aa0001b081b1" file="cabinet_0_door_4_MI_6446510cd7c7aa0001b081b1.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_MI_69ae32f98addd433aebf0490" file="cabinet_0_door_4_MI_69ae32f98addd433aebf0490.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part0" file="cabinet_0_door_4_geom_part0.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part0_2" file="cabinet_0_door_4_geom_part0_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part1" file="cabinet_0_door_4_geom_part1.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part10" file="cabinet_0_door_4_geom_part10.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part1_2" file="cabinet_0_door_4_geom_part1_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part2" file="cabinet_0_door_4_geom_part2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part2_2" file="cabinet_0_door_4_geom_part2_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part3" file="cabinet_0_door_4_geom_part3.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part3_2" file="cabinet_0_door_4_geom_part3_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part4" file="cabinet_0_door_4_geom_part4.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part4_2" file="cabinet_0_door_4_geom_part4_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part5" file="cabinet_0_door_4_geom_part5.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part5_2" file="cabinet_0_door_4_geom_part5_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part6" file="cabinet_0_door_4_geom_part6.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part6_2" file="cabinet_0_door_4_geom_part6_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part7" file="cabinet_0_door_4_geom_part7.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part7_2" file="cabinet_0_door_4_geom_part7_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part8" file="cabinet_0_door_4_geom_part8.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part8_2" file="cabinet_0_door_4_geom_part8_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part9" file="cabinet_0_door_4_geom_part9.obj" inertia="shell" />
-    <mesh name="cabinet_0_door_4_geom_part9_2" file="cabinet_0_door_4_geom_part9_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_MI_6446510cd7c7aa0001b081b1" file="cabinet_0_drawer_1_MI_6446510cd7c7aa0001b081b1.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_MI_69ae32f98addd433aebf0490" file="cabinet_0_drawer_1_MI_69ae32f98addd433aebf0490.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part0" file="cabinet_0_drawer_1_geom_part0.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part0_2" file="cabinet_0_drawer_1_geom_part0_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part1" file="cabinet_0_drawer_1_geom_part1.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part10" file="cabinet_0_drawer_1_geom_part10.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part11" file="cabinet_0_drawer_1_geom_part11.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part12" file="cabinet_0_drawer_1_geom_part12.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part13" file="cabinet_0_drawer_1_geom_part13.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part14" file="cabinet_0_drawer_1_geom_part14.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part15" file="cabinet_0_drawer_1_geom_part15.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part16" file="cabinet_0_drawer_1_geom_part16.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part17" file="cabinet_0_drawer_1_geom_part17.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part18" file="cabinet_0_drawer_1_geom_part18.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part19" file="cabinet_0_drawer_1_geom_part19.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part1_2" file="cabinet_0_drawer_1_geom_part1_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part2" file="cabinet_0_drawer_1_geom_part2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part20" file="cabinet_0_drawer_1_geom_part20.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part21" file="cabinet_0_drawer_1_geom_part21.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part22" file="cabinet_0_drawer_1_geom_part22.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part23" file="cabinet_0_drawer_1_geom_part23.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part24" file="cabinet_0_drawer_1_geom_part24.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part25" file="cabinet_0_drawer_1_geom_part25.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part26" file="cabinet_0_drawer_1_geom_part26.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part27" file="cabinet_0_drawer_1_geom_part27.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part28" file="cabinet_0_drawer_1_geom_part28.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part29" file="cabinet_0_drawer_1_geom_part29.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part2_2" file="cabinet_0_drawer_1_geom_part2_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part3" file="cabinet_0_drawer_1_geom_part3.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part30" file="cabinet_0_drawer_1_geom_part30.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part31" file="cabinet_0_drawer_1_geom_part31.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part32" file="cabinet_0_drawer_1_geom_part32.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part33" file="cabinet_0_drawer_1_geom_part33.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part34" file="cabinet_0_drawer_1_geom_part34.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part35" file="cabinet_0_drawer_1_geom_part35.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part36" file="cabinet_0_drawer_1_geom_part36.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part37" file="cabinet_0_drawer_1_geom_part37.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part38" file="cabinet_0_drawer_1_geom_part38.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part39" file="cabinet_0_drawer_1_geom_part39.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part3_2" file="cabinet_0_drawer_1_geom_part3_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part4" file="cabinet_0_drawer_1_geom_part4.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part4_2" file="cabinet_0_drawer_1_geom_part4_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part5" file="cabinet_0_drawer_1_geom_part5.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part5_2" file="cabinet_0_drawer_1_geom_part5_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part6" file="cabinet_0_drawer_1_geom_part6.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part6_2" file="cabinet_0_drawer_1_geom_part6_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part7" file="cabinet_0_drawer_1_geom_part7.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part7_2" file="cabinet_0_drawer_1_geom_part7_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part8" file="cabinet_0_drawer_1_geom_part8.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part8_2" file="cabinet_0_drawer_1_geom_part8_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_1_geom_part9" file="cabinet_0_drawer_1_geom_part9.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_MI_6446510cd7c7aa0001b081b1" file="cabinet_0_drawer_2_MI_6446510cd7c7aa0001b081b1.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_MI_69ae32f98addd433aebf0490" file="cabinet_0_drawer_2_MI_69ae32f98addd433aebf0490.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part0" file="cabinet_0_drawer_2_geom_part0.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part0_2" file="cabinet_0_drawer_2_geom_part0_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part1" file="cabinet_0_drawer_2_geom_part1.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part10" file="cabinet_0_drawer_2_geom_part10.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part11" file="cabinet_0_drawer_2_geom_part11.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part12" file="cabinet_0_drawer_2_geom_part12.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part13" file="cabinet_0_drawer_2_geom_part13.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part14" file="cabinet_0_drawer_2_geom_part14.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part15" file="cabinet_0_drawer_2_geom_part15.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part16" file="cabinet_0_drawer_2_geom_part16.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part17" file="cabinet_0_drawer_2_geom_part17.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part18" file="cabinet_0_drawer_2_geom_part18.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part19" file="cabinet_0_drawer_2_geom_part19.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part1_2" file="cabinet_0_drawer_2_geom_part1_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part2" file="cabinet_0_drawer_2_geom_part2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part20" file="cabinet_0_drawer_2_geom_part20.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part21" file="cabinet_0_drawer_2_geom_part21.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part22" file="cabinet_0_drawer_2_geom_part22.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part23" file="cabinet_0_drawer_2_geom_part23.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part24" file="cabinet_0_drawer_2_geom_part24.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part25" file="cabinet_0_drawer_2_geom_part25.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part26" file="cabinet_0_drawer_2_geom_part26.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part27" file="cabinet_0_drawer_2_geom_part27.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part28" file="cabinet_0_drawer_2_geom_part28.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part29" file="cabinet_0_drawer_2_geom_part29.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part2_2" file="cabinet_0_drawer_2_geom_part2_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part3" file="cabinet_0_drawer_2_geom_part3.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part30" file="cabinet_0_drawer_2_geom_part30.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part31" file="cabinet_0_drawer_2_geom_part31.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part32" file="cabinet_0_drawer_2_geom_part32.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part33" file="cabinet_0_drawer_2_geom_part33.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part34" file="cabinet_0_drawer_2_geom_part34.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part35" file="cabinet_0_drawer_2_geom_part35.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part36" file="cabinet_0_drawer_2_geom_part36.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part37" file="cabinet_0_drawer_2_geom_part37.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part38" file="cabinet_0_drawer_2_geom_part38.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part39" file="cabinet_0_drawer_2_geom_part39.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part3_2" file="cabinet_0_drawer_2_geom_part3_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part4" file="cabinet_0_drawer_2_geom_part4.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part40" file="cabinet_0_drawer_2_geom_part40.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part4_2" file="cabinet_0_drawer_2_geom_part4_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part5" file="cabinet_0_drawer_2_geom_part5.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part5_2" file="cabinet_0_drawer_2_geom_part5_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part6" file="cabinet_0_drawer_2_geom_part6.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part6_2" file="cabinet_0_drawer_2_geom_part6_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part7" file="cabinet_0_drawer_2_geom_part7.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part7_2" file="cabinet_0_drawer_2_geom_part7_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part8" file="cabinet_0_drawer_2_geom_part8.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part8_2" file="cabinet_0_drawer_2_geom_part8_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part9" file="cabinet_0_drawer_2_geom_part9.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_2_geom_part9_2" file="cabinet_0_drawer_2_geom_part9_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_MI_6446510cd7c7aa0001b081b1" file="cabinet_0_drawer_3_MI_6446510cd7c7aa0001b081b1.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_MI_69ae32f98addd433aebf0490" file="cabinet_0_drawer_3_MI_69ae32f98addd433aebf0490.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part0" file="cabinet_0_drawer_3_geom_part0.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part0_2" file="cabinet_0_drawer_3_geom_part0_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part1" file="cabinet_0_drawer_3_geom_part1.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part10" file="cabinet_0_drawer_3_geom_part10.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part11" file="cabinet_0_drawer_3_geom_part11.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part12" file="cabinet_0_drawer_3_geom_part12.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part13" file="cabinet_0_drawer_3_geom_part13.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part14" file="cabinet_0_drawer_3_geom_part14.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part15" file="cabinet_0_drawer_3_geom_part15.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part16" file="cabinet_0_drawer_3_geom_part16.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part17" file="cabinet_0_drawer_3_geom_part17.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part18" file="cabinet_0_drawer_3_geom_part18.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part19" file="cabinet_0_drawer_3_geom_part19.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part1_2" file="cabinet_0_drawer_3_geom_part1_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part2" file="cabinet_0_drawer_3_geom_part2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part20" file="cabinet_0_drawer_3_geom_part20.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part21" file="cabinet_0_drawer_3_geom_part21.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part22" file="cabinet_0_drawer_3_geom_part22.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part23" file="cabinet_0_drawer_3_geom_part23.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part24" file="cabinet_0_drawer_3_geom_part24.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part25" file="cabinet_0_drawer_3_geom_part25.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part26" file="cabinet_0_drawer_3_geom_part26.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part27" file="cabinet_0_drawer_3_geom_part27.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part28" file="cabinet_0_drawer_3_geom_part28.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part29" file="cabinet_0_drawer_3_geom_part29.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part2_2" file="cabinet_0_drawer_3_geom_part2_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part3" file="cabinet_0_drawer_3_geom_part3.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part30" file="cabinet_0_drawer_3_geom_part30.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part31" file="cabinet_0_drawer_3_geom_part31.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part32" file="cabinet_0_drawer_3_geom_part32.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part33" file="cabinet_0_drawer_3_geom_part33.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part34" file="cabinet_0_drawer_3_geom_part34.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part35" file="cabinet_0_drawer_3_geom_part35.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part36" file="cabinet_0_drawer_3_geom_part36.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part37" file="cabinet_0_drawer_3_geom_part37.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part38" file="cabinet_0_drawer_3_geom_part38.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part39" file="cabinet_0_drawer_3_geom_part39.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part3_2" file="cabinet_0_drawer_3_geom_part3_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part4" file="cabinet_0_drawer_3_geom_part4.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part40" file="cabinet_0_drawer_3_geom_part40.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part41" file="cabinet_0_drawer_3_geom_part41.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part42" file="cabinet_0_drawer_3_geom_part42.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part43" file="cabinet_0_drawer_3_geom_part43.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part44" file="cabinet_0_drawer_3_geom_part44.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part45" file="cabinet_0_drawer_3_geom_part45.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part46" file="cabinet_0_drawer_3_geom_part46.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part47" file="cabinet_0_drawer_3_geom_part47.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part48" file="cabinet_0_drawer_3_geom_part48.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part49" file="cabinet_0_drawer_3_geom_part49.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part4_2" file="cabinet_0_drawer_3_geom_part4_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part5" file="cabinet_0_drawer_3_geom_part5.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part50" file="cabinet_0_drawer_3_geom_part50.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part5_2" file="cabinet_0_drawer_3_geom_part5_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part6" file="cabinet_0_drawer_3_geom_part6.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part6_2" file="cabinet_0_drawer_3_geom_part6_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part7" file="cabinet_0_drawer_3_geom_part7.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part7_2" file="cabinet_0_drawer_3_geom_part7_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part8" file="cabinet_0_drawer_3_geom_part8.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part8_2" file="cabinet_0_drawer_3_geom_part8_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part9" file="cabinet_0_drawer_3_geom_part9.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_3_geom_part9_2" file="cabinet_0_drawer_3_geom_part9_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_MI_64464f31d7c7aa0001b073db" file="cabinet_0_drawer_4_MI_64464f31d7c7aa0001b073db.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_MI_6446510cd7c7aa0001b081b1" file="cabinet_0_drawer_4_MI_6446510cd7c7aa0001b081b1.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part0" file="cabinet_0_drawer_4_geom_part0.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part0_2" file="cabinet_0_drawer_4_geom_part0_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part1" file="cabinet_0_drawer_4_geom_part1.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part10" file="cabinet_0_drawer_4_geom_part10.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part11" file="cabinet_0_drawer_4_geom_part11.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part12" file="cabinet_0_drawer_4_geom_part12.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part13" file="cabinet_0_drawer_4_geom_part13.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part14" file="cabinet_0_drawer_4_geom_part14.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part15" file="cabinet_0_drawer_4_geom_part15.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part16" file="cabinet_0_drawer_4_geom_part16.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part17" file="cabinet_0_drawer_4_geom_part17.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part18" file="cabinet_0_drawer_4_geom_part18.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part19" file="cabinet_0_drawer_4_geom_part19.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part1_2" file="cabinet_0_drawer_4_geom_part1_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part2" file="cabinet_0_drawer_4_geom_part2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part20" file="cabinet_0_drawer_4_geom_part20.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part21" file="cabinet_0_drawer_4_geom_part21.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part22" file="cabinet_0_drawer_4_geom_part22.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part23" file="cabinet_0_drawer_4_geom_part23.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part24" file="cabinet_0_drawer_4_geom_part24.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part25" file="cabinet_0_drawer_4_geom_part25.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part26" file="cabinet_0_drawer_4_geom_part26.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part27" file="cabinet_0_drawer_4_geom_part27.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part28" file="cabinet_0_drawer_4_geom_part28.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part29" file="cabinet_0_drawer_4_geom_part29.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part2_2" file="cabinet_0_drawer_4_geom_part2_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part3" file="cabinet_0_drawer_4_geom_part3.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part30" file="cabinet_0_drawer_4_geom_part30.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part31" file="cabinet_0_drawer_4_geom_part31.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part32" file="cabinet_0_drawer_4_geom_part32.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part33" file="cabinet_0_drawer_4_geom_part33.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part34" file="cabinet_0_drawer_4_geom_part34.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part35" file="cabinet_0_drawer_4_geom_part35.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part36" file="cabinet_0_drawer_4_geom_part36.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part37" file="cabinet_0_drawer_4_geom_part37.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part38" file="cabinet_0_drawer_4_geom_part38.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part39" file="cabinet_0_drawer_4_geom_part39.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part3_2" file="cabinet_0_drawer_4_geom_part3_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part4" file="cabinet_0_drawer_4_geom_part4.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part40" file="cabinet_0_drawer_4_geom_part40.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part41" file="cabinet_0_drawer_4_geom_part41.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part42" file="cabinet_0_drawer_4_geom_part42.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part43" file="cabinet_0_drawer_4_geom_part43.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part4_2" file="cabinet_0_drawer_4_geom_part4_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part5" file="cabinet_0_drawer_4_geom_part5.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part5_2" file="cabinet_0_drawer_4_geom_part5_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part6" file="cabinet_0_drawer_4_geom_part6.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part6_2" file="cabinet_0_drawer_4_geom_part6_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part7" file="cabinet_0_drawer_4_geom_part7.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part7_2" file="cabinet_0_drawer_4_geom_part7_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part8" file="cabinet_0_drawer_4_geom_part8.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part8_2" file="cabinet_0_drawer_4_geom_part8_2.obj" inertia="shell" />
-    <mesh name="cabinet_0_drawer_4_geom_part9" file="cabinet_0_drawer_4_geom_part9.obj" inertia="shell" />
     <mesh name="chair_0_MI_5e13fb1cb1d8ad0001dacb33" file="chair_0_MI_5e13fb1cb1d8ad0001dacb33.obj" inertia="shell" />
     <mesh name="chair_0_MI_627336a9a7755a0001f24681" file="chair_0_MI_627336a9a7755a0001f24681.obj" inertia="shell" />
     <mesh name="chair_0_body_part0" file="chair_0_body_part0.obj" inertia="shell" />
@@ -1183,6 +842,20 @@
     <mesh name="window_9_MI_69a94c449cde3a0ce4db02e1" file="window_9_MI_69a94c449cde3a0ce4db02e1.obj" inertia="shell" />
     <mesh name="window_9_MI_69a94c44a4e99f0260973c5d" file="window_9_MI_69a94c44a4e99f0260973c5d.obj" inertia="shell" />
     <mesh name="window_9_body_hull" file="window_9_body_hull.obj" inertia="shell" />
+    <material name="finish_0" roughness="0.45" metallic="0" specular="0.5" rgba="0.93 0.92 0.89 1" />
+    <material name="finish_1" roughness="0.5" metallic="0" specular="0.5" rgba="0.75 0.75 0.76 1" />
+    <material name="finish_2" roughness="0.55" metallic="1" specular="0.5" rgba="0.8 0.8 0.82 1" />
+    <texture name="oak_staves_sRGB" type="2d" file="oak_staves.png" colorspace="sRGB" />
+    <material name="finish_3" roughness="0.4" metallic="0" specular="0.5" rgba="1 1 1 1">
+      <layer texture="oak_staves_sRGB" role="rgb" />
+    </material>
+    <mesh name="kitchen_27" vertex="-0.68 -0.325 -0.019 -0.68 -0.325 0.019 -0.68 0.325 0.019 -0.68 0.325 -0.019 0.68 -0.325 -0.019 0.68 0.325 -0.019 0.68 0.325 0.019 0.68 -0.325 0.019 -0.68 -0.325 -0.019 0.68 -0.325 -0.019 0.68 -0.325 0.019 -0.68 -0.325 0.019 -0.68 0.325 -0.019 -0.68 0.325 0.019 0.68 0.325 0.019 0.68 0.325 -0.019 -0.68 -0.325 -0.019 -0.68 0.325 -0.019 0.68 0.325 -0.019 0.68 -0.325 -0.019 -0.68 -0.325 0.019 0.68 -0.325 0.019 0.68 0.325 0.019 -0.68 0.325 0.019" texcoord="-0.015 0.872 -0.015 0.91 0.635 0.91 0.635 0.872 -0.015 0.872 0.635 0.872 0.635 0.91 -0.015 0.91 0 0.872 1.36 0.872 1.36 0.91 0 0.91 0 0.872 0 0.91 1.36 0.91 1.36 0.872 0 -0.015 0 0.635 1.36 0.635 1.36 -0.015 0 -0.015 1.36 -0.015 1.36 0.635 0 0.635" face="0 1 2 0 2 3 4 5 6 4 6 7 8 9 10 8 10 11 12 13 14 12 14 15 16 17 18 16 18 19 20 21 22 20 22 23" />
+    <mesh name="kitchen_28" vertex="-0.285 -0.325 -0.019 -0.285 -0.325 0.019 -0.285 0.325 0.019 -0.285 0.325 -0.019 0.285 -0.325 -0.019 0.285 0.325 -0.019 0.285 0.325 0.019 0.285 -0.325 0.019 -0.285 -0.325 -0.019 0.285 -0.325 -0.019 0.285 -0.325 0.019 -0.285 -0.325 0.019 -0.285 0.325 -0.019 -0.285 0.325 0.019 0.285 0.325 0.019 0.285 0.325 -0.019 -0.285 -0.325 -0.019 -0.285 0.325 -0.019 0.285 0.325 -0.019 0.285 -0.325 -0.019 -0.285 -0.325 0.019 0.285 -0.325 0.019 0.285 0.325 0.019 -0.285 0.325 0.019" texcoord="-0.015 0.872 -0.015 0.91 0.635 0.91 0.635 0.872 -0.015 0.872 0.635 0.872 0.635 0.91 -0.015 0.91 1.76 0.872 2.33 0.872 2.33 0.91 1.76 0.91 1.76 0.872 1.76 0.91 2.33 0.91 2.33 0.872 1.76 -0.015 1.76 0.635 2.33 0.635 2.33 -0.015 1.76 -0.015 2.33 -0.015 2.33 0.635 1.76 0.635" face="0 1 2 0 2 3 4 5 6 4 6 7 8 9 10 8 10 11 12 13 14 12 14 15 16 17 18 16 18 19 20 21 22 20 22 23" />
+    <mesh name="kitchen_29" vertex="-0.2 -0.07 -0.019 -0.2 -0.07 0.019 -0.2 0.07 0.019 -0.2 0.07 -0.019 0.2 -0.07 -0.019 0.2 0.07 -0.019 0.2 0.07 0.019 0.2 -0.07 0.019 -0.2 -0.07 -0.019 0.2 -0.07 -0.019 0.2 -0.07 0.019 -0.2 -0.07 0.019 -0.2 0.07 -0.019 -0.2 0.07 0.019 0.2 0.07 0.019 0.2 0.07 -0.019 -0.2 -0.07 -0.019 -0.2 0.07 -0.019 0.2 0.07 -0.019 0.2 -0.07 -0.019 -0.2 -0.07 0.019 0.2 -0.07 0.019 0.2 0.07 0.019 -0.2 0.07 0.019" texcoord="-0.015 0.872 -0.015 0.91 0.125 0.91 0.125 0.872 -0.015 0.872 0.125 0.872 0.125 0.91 -0.015 0.91 1.36 0.872 1.76 0.872 1.76 0.91 1.36 0.91 1.36 0.872 1.36 0.91 1.76 0.91 1.76 0.872 1.36 -0.015 1.36 0.125 1.76 0.125 1.76 -0.015 1.36 -0.015 1.76 -0.015 1.76 0.125 1.36 0.125" face="0 1 2 0 2 3 4 5 6 4 6 7 8 9 10 8 10 11 12 13 14 12 14 15 16 17 18 16 18 19 20 21 22 20 22 23" />
+    <mesh name="kitchen_30" vertex="-0.2 -0.085 -0.019 -0.2 -0.085 0.019 -0.2 0.085 0.019 -0.2 0.085 -0.019 0.2 -0.085 -0.019 0.2 0.085 -0.019 0.2 0.085 0.019 0.2 -0.085 0.019 -0.2 -0.085 -0.019 0.2 -0.085 -0.019 0.2 -0.085 0.019 -0.2 -0.085 0.019 -0.2 0.085 -0.019 -0.2 0.085 0.019 0.2 0.085 0.019 0.2 0.085 -0.019 -0.2 -0.085 -0.019 -0.2 0.085 -0.019 0.2 0.085 -0.019 0.2 -0.085 -0.019 -0.2 -0.085 0.019 0.2 -0.085 0.019 0.2 0.085 0.019 -0.2 0.085 0.019" texcoord="0.465 0.872 0.465 0.91 0.635 0.91 0.635 0.872 0.465 0.872 0.635 0.872 0.635 0.91 0.465 0.91 1.36 0.872 1.76 0.872 1.76 0.91 1.36 0.91 1.36 0.872 1.36 0.91 1.76 0.91 1.76 0.872 1.36 0.465 1.36 0.635 1.76 0.635 1.76 0.465 1.36 0.465 1.76 0.465 1.76 0.635 1.36 0.635" face="0 1 2 0 2 3 4 5 6 4 6 7 8 9 10 8 10 11 12 13 14 12 14 15 16 17 18 16 18 19 20 21 22 20 22 23" />
+    <material name="finish_4" roughness="0.4" metallic="1" specular="0.5" rgba="0.8 0.8 0.8 1" />
+    <material name="finish_5" roughness="0.08" metallic="1" specular="0.5" rgba="0.92 0.92 0.93 1" />
+    <material name="finish_6" roughness="0.45" metallic="0" specular="0.5" rgba="0.05 0.05 0.05 1" />
     <texture name="sky" type="skybox" colorspace="sRGB" fileright="sky_right.png" fileleft="sky_left.png" fileup="sky_up.png" filedown="sky_down.png" filefront="sky_front.png" fileback="sky_back.png" />
   </asset>
   <worldbody>
@@ -1735,543 +1408,6 @@
       <geom class="collision" type="mesh" mesh="basin_0_body_part63" />
       <geom class="visual" type="mesh" mesh="basin_0_MI_5d004ae60e49522efe609fc7" material="MI_5d004ae60e49522efe609fc7" />
       <geom class="visual" type="mesh" mesh="basin_0_MI_5d004ae60e49522efe609fc6" material="MI_5d004ae60e49522efe609fc6" />
-    </body>
-    <body name="cabinet_0_Static" pos="-0.1423 0 0">
-      <geom class="collision" type="box" size="0.009 0.28 0.4" pos="1.2363 7.44207 0.5" />
-      <geom class="collision" type="box" size="0.009 0.28 0.4" pos="1.6683 7.44207 0.5" />
-      <geom class="collision" type="box" size="0.207 0.28 0.009" pos="1.4523 7.44207 0.109" />
-      <geom class="collision" type="box" size="0.202 0.008 0.016" pos="1.4523 7.17107 0.884" />
-      <geom class="collision" type="box" size="0.005 0.009 0.016" pos="1.2478 7.17107 0.884" />
-      <geom class="collision" type="box" size="0.005 0.009 0.016" pos="1.6568 7.17107 0.884" />
-      <geom class="collision" type="box" size="0.207 0.255 0.009" pos="1.4523 7.44207 0.409" />
-      <geom class="collision" type="box" size="0.212 0.005 0.3935" pos="1.4523 7.69957 0.5065" />
-      <geom class="collision" type="box" size="0.207 0.009 0.04" pos="1.4523 7.68807 0.86" />
-      <geom class="collision" type="box" size="0.03 0.036 0.0104" pos="1.2823 7.66107 0.0896" />
-      <geom class="collision" type="box" size="0.014 0.0141 0.0382" pos="1.2823 7.65487 0.0599" />
-      <geom class="collision" type="box" size="0.0229 0.023 0.0269" pos="1.2823 7.65477 0.0269" />
-      <geom class="collision" type="box" size="0.03 0.036 0.0104" pos="1.6223 7.66107 0.0896" />
-      <geom class="collision" type="box" size="0.014 0.0141 0.0382" pos="1.6223 7.65487 0.0599" />
-      <geom class="collision" type="box" size="0.0229 0.023 0.0269" pos="1.6223 7.65477 0.0269" />
-      <geom class="collision" type="box" size="0.03 0.036 0.0104" pos="1.2823 7.24807 0.0896" />
-      <geom class="collision" type="box" size="0.014 0.0141 0.0382" pos="1.2823 7.24187 0.0599" />
-      <geom class="collision" type="box" size="0.0229 0.023 0.0269" pos="1.2823 7.24177 0.0269" />
-      <geom class="collision" type="box" size="0.03 0.036 0.0104" pos="1.6223 7.24807 0.0896" />
-      <geom class="collision" type="box" size="0.014 0.0141 0.0382" pos="1.6223 7.24187 0.0599" />
-      <geom class="collision" type="box" size="0.0229 0.023 0.0269" pos="1.6223 7.24177 0.0269" />
-      <geom class="collision" type="box" size="0.0286 0.0489 0.005" pos="1.0023 7.43617 0.7199" />
-      <geom class="collision" type="box" size="0.0291 0.0498 0.0136" pos="1.0023 7.43617 0.7374" />
-      <geom class="collision" type="box" size="0.2 0.038 0.1" pos="1.0023 7.63377 0.856" />
-      <geom class="collision" type="box" size="0.2 0.013 0.1" pos="1.0023 7.22477 0.856" />
-      <geom class="collision" type="box" size="0.008 0.23 0.1" pos="1.1943 7.44177 0.856" />
-      <geom class="collision" type="box" size="0.008 0.23 0.1" pos="0.8103 7.44177 0.856" />
-      <geom class="collision" type="box" size="0.2 0.23 0.008" pos="1.0023 7.44207 0.76" />
-      <geom class="collision" type="box" size="0.0251 0.0747 0.0708" pos="1.1421 7.58437 1.0278" />
-      <geom class="collision" type="box" size="0.009 0.28 0.4" pos="0.7863 7.44207 0.5" />
-      <geom class="collision" type="box" size="0.009 0.28 0.4" pos="1.2183 7.44207 0.5" />
-      <geom class="collision" type="box" size="0.207 0.28 0.009" pos="1.0023 7.44207 0.109" />
-      <geom class="collision" type="box" size="0.202 0.008 0.016" pos="1.0023 7.17107 0.884" />
-      <geom class="collision" type="box" size="0.005 0.009 0.016" pos="0.7978 7.17107 0.884" />
-      <geom class="collision" type="box" size="0.005 0.009 0.016" pos="1.2068 7.17107 0.884" />
-      <geom class="collision" type="box" size="0.207 0.255 0.009" pos="1.0023 7.44207 0.509" />
-      <geom class="collision" type="box" size="0.212 0.005 0.3935" pos="1.0023 7.69957 0.5065" />
-      <geom class="collision" type="box" size="0.207 0.009 0.04" pos="1.0023 7.68807 0.86" />
-      <geom class="collision" type="box" size="0.03 0.036 0.0104" pos="0.8323 7.66107 0.0896" />
-      <geom class="collision" type="box" size="0.014 0.0141 0.0382" pos="0.8323 7.65487 0.0599" />
-      <geom class="collision" type="box" size="0.0229 0.023 0.0269" pos="0.8323 7.65477 0.0269" />
-      <geom class="collision" type="box" size="0.03 0.036 0.0104" pos="1.1723 7.66107 0.0896" />
-      <geom class="collision" type="box" size="0.014 0.0141 0.0382" pos="1.1723 7.65487 0.0599" />
-      <geom class="collision" type="box" size="0.0229 0.023 0.0269" pos="1.1723 7.65477 0.0269" />
-      <geom class="collision" type="box" size="0.03 0.036 0.0104" pos="0.8323 7.24807 0.0896" />
-      <geom class="collision" type="box" size="0.014 0.0141 0.0382" pos="0.8323 7.24187 0.0599" />
-      <geom class="collision" type="box" size="0.0229 0.023 0.0269" pos="0.8323 7.24177 0.0269" />
-      <geom class="collision" type="box" size="0.03 0.036 0.0104" pos="1.1723 7.24807 0.0896" />
-      <geom class="collision" type="box" size="0.014 0.0141 0.0382" pos="1.1723 7.24187 0.0599" />
-      <geom class="collision" type="box" size="0.0229 0.023 0.0269" pos="1.1723 7.24177 0.0269" />
-      <geom class="collision" type="box" size="0.009 0.28 0.95" pos="1.6863 7.44207 1.05" />
-      <geom class="collision" type="box" size="0.009 0.28 0.95" pos="2.2683 7.44207 1.05" />
-      <geom class="collision" type="box" size="0.282 0.2795 0.009" pos="1.9773 7.44257 1.991" />
-      <geom class="collision" type="box" size="0.282 0.2795 0.009" pos="1.9773 7.44257 0.109" />
-      <geom class="collision" type="box" size="0.282 0.255 0.009" pos="1.9773 7.44207 0.5795" />
-      <geom class="collision" type="box" size="0.282 0.267 0.009" pos="1.9773 7.43007 1.05" />
-      <geom class="collision" type="box" size="0.282 0.255 0.009" pos="1.9773 7.44207 1.2807" />
-      <geom class="collision" type="box" size="0.282 0.255 0.009" pos="1.9773 7.44207 1.5115" />
-      <geom class="collision" type="box" size="0.282 0.255 0.009" pos="1.9773 7.44207 1.7422" />
-      <geom class="collision" type="box" size="0.287 0.005 0.937" pos="1.9773 7.69957 1.05" />
-      <geom class="collision" type="box" size="0.282 0.009 0.04" pos="1.9773 7.71107 0.564" />
-      <geom class="collision" type="box" size="0.282 0.009 0.04" pos="1.9773 7.71107 1.05" />
-      <geom class="collision" type="box" size="0.282 0.009 0.04" pos="1.9773 7.71107 1.536" />
-      <geom class="collision" type="box" size="0.03 0.036 0.0104" pos="1.7323 7.66107 0.0896" />
-      <geom class="collision" type="box" size="0.014 0.0141 0.0382" pos="1.7323 7.65487 0.0599" />
-      <geom class="collision" type="box" size="0.0229 0.023 0.0269" pos="1.7323 7.65477 0.0269" />
-      <geom class="collision" type="box" size="0.03 0.036 0.0104" pos="2.2223 7.66107 0.0896" />
-      <geom class="collision" type="box" size="0.014 0.0141 0.0382" pos="2.2223 7.65487 0.0599" />
-      <geom class="collision" type="box" size="0.0229 0.023 0.0269" pos="2.2223 7.65477 0.0269" />
-      <geom class="collision" type="box" size="0.03 0.036 0.0104" pos="1.7323 7.24807 0.0896" />
-      <geom class="collision" type="box" size="0.014 0.0141 0.0382" pos="1.7323 7.24187 0.0599" />
-      <geom class="collision" type="box" size="0.0229 0.023 0.0269" pos="1.7323 7.24177 0.0269" />
-      <geom class="collision" type="box" size="0.03 0.036 0.0104" pos="2.2223 7.24807 0.0896" />
-      <geom class="collision" type="box" size="0.014 0.0141 0.0382" pos="2.2223 7.24187 0.0599" />
-      <geom class="collision" type="box" size="0.0229 0.023 0.0269" pos="2.2223 7.24177 0.0269" />
-      <geom class="collision" type="box" size="0.009 0.28 0.4" pos="-0.1637 7.44207 0.5" />
-      <geom class="collision" type="box" size="0.009 0.28 0.4" pos="0.2683 7.44207 0.5" />
-      <geom class="collision" type="box" size="0.207 0.28 0.009" pos="0.0523 7.44207 0.109" />
-      <geom class="collision" type="box" size="0.202 0.008 0.016" pos="0.0523 7.17107 0.884" />
-      <geom class="collision" type="box" size="0.005 0.009 0.016" pos="-0.1522 7.17107 0.884" />
-      <geom class="collision" type="box" size="0.005 0.009 0.016" pos="0.2568 7.17107 0.884" />
-      <geom class="collision" type="box" size="0.212 0.005 0.3935" pos="0.0523 7.69957 0.5065" />
-      <geom class="collision" type="box" size="0.207 0.009 0.04" pos="0.0523 7.68807 0.86" />
-      <geom class="collision" type="box" size="0.03 0.036 0.0104" pos="-0.1177 7.66107 0.0896" />
-      <geom class="collision" type="box" size="0.014 0.0141 0.0382" pos="-0.1177 7.65487 0.0599" />
-      <geom class="collision" type="box" size="0.0229 0.023 0.0269" pos="-0.1177 7.65477 0.0269" />
-      <geom class="collision" type="box" size="0.03 0.036 0.0104" pos="0.2223 7.66107 0.0896" />
-      <geom class="collision" type="box" size="0.014 0.0141 0.0382" pos="0.2223 7.65487 0.0599" />
-      <geom class="collision" type="box" size="0.0229 0.023 0.0269" pos="0.2223 7.65477 0.0269" />
-      <geom class="collision" type="box" size="0.03 0.036 0.0104" pos="-0.1177 7.24807 0.0896" />
-      <geom class="collision" type="box" size="0.014 0.0141 0.0382" pos="-0.1177 7.24187 0.0599" />
-      <geom class="collision" type="box" size="0.0229 0.023 0.0269" pos="-0.1177 7.24177 0.0269" />
-      <geom class="collision" type="box" size="0.03 0.036 0.0104" pos="0.2223 7.24807 0.0896" />
-      <geom class="collision" type="box" size="0.014 0.0141 0.0382" pos="0.2223 7.24187 0.0599" />
-      <geom class="collision" type="box" size="0.0229 0.023 0.0269" pos="0.2223 7.24177 0.0269" />
-      <geom class="collision" type="box" size="0.4975 0.31 0.0225" pos="0.3048 7.43177 0.9225" />
-      <geom class="collision" type="box" size="0.2375 0.31 0.0225" pos="1.4398 7.43177 0.9225" />
-      <geom class="collision" type="box" size="0.2 0.045 0.0225" pos="1.0023 7.16677 0.9225" />
-      <geom class="collision" type="box" size="0.2 0.035 0.0225" pos="1.0023 7.70677 0.9225" />
-      <geom class="visual" type="mesh" mesh="cabinet_0_Static_MI_6446510cd7c7aa0001b081b1" material="MI_6446510cd7c7aa0001b081b1" />
-      <geom class="visual" type="mesh" mesh="cabinet_0_Static_MI_64464fcbd7c7aa0001b0787a" material="MI_64464fcbd7c7aa0001b0787a" />
-      <geom class="visual" type="mesh" mesh="cabinet_0_Static_MI_64464f6ad7c7aa0001b075f3" material="MI_64464f6ad7c7aa0001b075f3" />
-      <geom class="visual" type="mesh" mesh="cabinet_0_Static_MI_628d91af1ab3ee0001ed70ac" material="MI_628d91af1ab3ee0001ed70ac" />
-      <geom class="visual" type="mesh" mesh="cabinet_0_Static_MI_5941f12764ba5c3d8f8b4933" material="MI_5941f12764ba5c3d8f8b4933" />
-      <geom class="visual" type="mesh" mesh="cabinet_0_Static_MI_6545ced8a7a1dd0001750c62" material="paint_Assets_cabinet_MI_6545ced8a7a1dd0001750c62" />
-      <body name="cabinet_0_door_2" pos="0.058112 0 0">
-        <inertial pos="1.389976 7.150205 0.404042" quat="0.7043725 -0.0102389 -0.0130835 0.7096361" mass="5" diaginertia="0.24714555 0.16165777 0.08652813" />
-        <joint name="cabinet_0_door_2_door_2_hinge" type="hinge" pos="1.608768 7.15154 0.4" axis="0 0 1" range="0 1.570796" damping="57.2958" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part0" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part1" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part3" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part4" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part5" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part6" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part7" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part8" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part9" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part10" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part11" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part12" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part13" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part0_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part1_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part2_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part3_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part4_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part5_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part6_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part7_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part8_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_2_geom_part9_2" />
-        <geom class="collision" type="box" size="0.157 0.009 0.03" pos="1.394168 7.15104 0.6675" />
-        <geom class="collision" type="box" size="0.157 0.009 0.03" pos="1.394168 7.15104 0.1325" />
-        <geom class="collision" type="box" size="0.0288 0.009 0.298" pos="1.208468 7.15104 0.4" />
-        <geom class="collision" type="box" size="0.0288 0.009 0.298" pos="1.579968 7.15104 0.4" />
-        <geom class="collision" type="box" size="0.1675 0.005 0.249" pos="1.394168 7.15104 0.4" />
-        <geom class="collision" type="box" size="0.005 0.005 0.005" pos="1.587168 7.16054 0.212" />
-        <geom class="collision" type="box" size="0.005 0.005 0.005" pos="1.587168 7.16054 0.588" />
-        <geom class="collision" type="cylinder" size="0.0059 0.092" pos="1.197675 7.105373 0.576" quat="0.7071068 0 0 -0.7071067" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_door_2_MI_6446510cd7c7aa0001b081b1" material="MI_6446510cd7c7aa0001b081b1" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_door_2_MI_64464f6ad7c7aa0001b075f3" material="MI_64464f6ad7c7aa0001b075f3" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_door_2_MI_69ae32f98addd433aebf0490" material="MI_69ae32f98addd433aebf0490" />
-      </body>
-      <body name="cabinet_0_drawer_4" pos="0.058112 0 0">
-        <inertial pos="1.395075 7.345354 0.757864" quat="0.5243113 0.475356 -0.4889943 0.5099205" mass="8" diaginertia="0.42085005 0.29941518 0.15457117" />
-        <joint name="cabinet_0_drawer_4_drawer_4_slide" type="slide" pos="1.394208 7.403045 0.8" axis="0 1 0" range="-0.466209 0" damping="50" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part0" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part1" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part3" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part4" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part5" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part6" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part7" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part8" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part9" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part10" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part11" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part12" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part13" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part14" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part15" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part16" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part17" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part18" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part19" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part20" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part21" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part22" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part23" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part24" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part25" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part26" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part27" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part28" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part29" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part30" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part31" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part32" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part33" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part34" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part35" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part36" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part37" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part38" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part39" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part40" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part41" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part42" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part43" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part0_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part1_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part2_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part3_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part4_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part5_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part6_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part7_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_4_geom_part8_2" />
-        <geom class="collision" type="box" size="0.157 0.009 0.03" pos="1.394188 7.153045 0.868" />
-        <geom class="collision" type="box" size="0.157 0.009 0.03" pos="1.394188 7.153045 0.732" />
-        <geom class="collision" type="box" size="0.0288 0.009 0.0985" pos="1.208488 7.153045 0.8" />
-        <geom class="collision" type="box" size="0.0288 0.009 0.0985" pos="1.579988 7.153045 0.8" />
-        <geom class="collision" type="box" size="0.1675 0.005 0.0495" pos="1.394188 7.153045 0.8" />
-        <geom class="collision" type="box" size="0.0086 0.25 0.06" pos="1.217088 7.412045 0.765" />
-        <geom class="collision" type="box" size="0.0086 0.25 0.06" pos="1.571288 7.412045 0.765" />
-        <geom class="collision" type="box" size="0.1685 0.009 0.06" pos="1.394188 7.653045 0.765" />
-        <geom class="collision" type="box" size="0.1685 0.009 0.06" pos="1.394188 7.171045 0.765" />
-        <geom class="collision" type="box" size="0.1733 0.237 0.005" pos="1.394188 7.412045 0.7195" />
-        <geom class="collision" type="cylinder" size="0.0059 0.092" pos="1.394188 7.107373 0.8" quat="0.7071068 0 -0.7071067 0" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_drawer_4_MI_6446510cd7c7aa0001b081b1" material="MI_6446510cd7c7aa0001b081b1" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_drawer_4_MI_64464f31d7c7aa0001b073db" material="MI_64464f31d7c7aa0001b073db" />
-      </body>
-      <body name="cabinet_0_door_1">
-        <inertial pos="1.000339 7.150538 0.502388" quat="0.7050526 -0.0052675 -0.0071831 0.7090991" mass="5" diaginertia="0.37780434 0.28576681 0.09315829" />
-        <joint name="cabinet_0_door_1_door_1_hinge" type="hinge" pos="1.2258 7.15154 0.5" axis="0 0 1" range="0 1.570796" damping="57.2958" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part0" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part1" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part3" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part4" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part5" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part6" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part7" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part8" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part9" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part10" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part0_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part1_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part2_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part3_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part4_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part5_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part6_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part7_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part8_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part9_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_1_geom_part10_2" />
-        <geom class="collision" type="box" size="0.1635 0.009 0.03" pos="1.0023 7.15104 0.8675" />
-        <geom class="collision" type="box" size="0.1635 0.009 0.03" pos="1.0023 7.15104 0.1325" />
-        <geom class="collision" type="box" size="0.03 0.009 0.398" pos="0.8088 7.15104 0.5" />
-        <geom class="collision" type="box" size="0.03 0.009 0.398" pos="1.1958 7.15104 0.5" />
-        <geom class="collision" type="box" size="0.1745 0.005 0.349" pos="1.0023 7.15104 0.5" />
-        <geom class="collision" type="box" size="0.005 0.005 0.005" pos="1.2033 7.16054 0.212" />
-        <geom class="collision" type="box" size="0.005 0.005 0.005" pos="1.2033 7.16054 0.788" />
-        <geom class="collision" type="cylinder" size="0.0059 0.092" pos="0.814707 7.105373 0.776015" quat="0.7071068 0 0 -0.7071067" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_door_1_MI_6446510cd7c7aa0001b081b1" material="MI_6446510cd7c7aa0001b081b1" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_door_1_MI_64464f6ad7c7aa0001b075f3" material="MI_64464f6ad7c7aa0001b075f3" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_door_1_MI_69ae32f98addd433aebf0490" material="MI_69ae32f98addd433aebf0490" />
-      </body>
-      <body name="cabinet_0_door_4">
-        <inertial pos="1.975212 7.150747 0.579091" quat="0.7060612 -0.0041783 -0.0052695 0.7081188" mass="5" diaginertia="0.56707469 0.40296534 0.16523705" />
-        <joint name="cabinet_0_door_4_door_4_hinge" type="hinge" pos="2.2758 7.15154 0.575" axis="0 0 1" range="0 1.570796" damping="57.2958" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part0" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part1" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part3" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part4" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part5" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part6" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part7" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part8" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part9" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part10" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part0_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part1_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part2_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part3_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part4_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part5_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part6_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part7_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part8_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_4_geom_part9_2" />
-        <geom class="collision" type="box" size="0.2385 0.009 0.03" pos="1.9773 7.15104 1.0175" />
-        <geom class="collision" type="box" size="0.2385 0.009 0.03" pos="1.9773 7.15104 0.1325" />
-        <geom class="collision" type="box" size="0.03 0.009 0.473" pos="1.7088 7.15104 0.575" />
-        <geom class="collision" type="box" size="0.03 0.009 0.473" pos="2.2458 7.15104 0.575" />
-        <geom class="collision" type="box" size="0.2495 0.005 0.424" pos="1.9773 7.15104 0.575" />
-        <geom class="collision" type="box" size="0.005 0.005 0.005" pos="2.2533 7.16054 0.212" />
-        <geom class="collision" type="box" size="0.005 0.005 0.005" pos="2.2533 7.16054 0.938" />
-        <geom class="collision" type="cylinder" size="0.0059 0.092" pos="1.714707 7.105373 0.926015" quat="0.7071068 0 0 -0.7071067" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_door_4_MI_6446510cd7c7aa0001b081b1" material="MI_6446510cd7c7aa0001b081b1" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_door_4_MI_64464f6ad7c7aa0001b075f3" material="MI_64464f6ad7c7aa0001b075f3" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_door_4_MI_69ae32f98addd433aebf0490" material="MI_69ae32f98addd433aebf0490" />
-      </body>
-      <body name="cabinet_0_door_3">
-        <inertial pos="1.975907 7.150759 1.521298" quat="0.7060473 0.0055473 0.0066434 0.7081118" mass="5" diaginertia="0.56875856 0.40442241 0.16545737" />
-        <joint name="cabinet_0_door_3_door_3_hinge" type="hinge" pos="2.2758 7.15154 1.525" axis="0 0 1" range="0 1.570796" damping="57.2958" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part0" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part1" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part3" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part4" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part5" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part6" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part7" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part8" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part9" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part10" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part0_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part1_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part2_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part3_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part4_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part5_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part6_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part7_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part8_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_door_3_geom_part9_2" />
-        <geom class="collision" type="box" size="0.2385 0.009 0.03" pos="1.9773 7.15104 1.9675" />
-        <geom class="collision" type="box" size="0.2385 0.009 0.03" pos="1.9773 7.15104 1.0825" />
-        <geom class="collision" type="box" size="0.03 0.009 0.473" pos="1.7088 7.15104 1.525" />
-        <geom class="collision" type="box" size="0.03 0.009 0.473" pos="2.2458 7.15104 1.525" />
-        <geom class="collision" type="box" size="0.2495 0.005 0.424" pos="1.9773 7.15104 1.525" />
-        <geom class="collision" type="box" size="0.005 0.005 0.005" pos="2.2533 7.16054 1.162" />
-        <geom class="collision" type="box" size="0.005 0.005 0.005" pos="2.2533 7.16054 1.888" />
-        <geom class="collision" type="cylinder" size="0.0059 0.092" pos="1.714707 7.105373 1.173985" quat="0.7071068 0 0 -0.7071067" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_door_3_MI_6446510cd7c7aa0001b081b1" material="MI_6446510cd7c7aa0001b081b1" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_door_3_MI_64464f6ad7c7aa0001b075f3" material="MI_64464f6ad7c7aa0001b075f3" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_door_3_MI_69ae32f98addd433aebf0490" material="MI_69ae32f98addd433aebf0490" />
-      </body>
-      <body name="cabinet_0_drawer_3">
-        <inertial pos="0.063456 7.357447 0.266751" quat="0.5249913 0.4592123 -0.5199831 0.4930779" mass="8" diaginertia="0.47283082 0.4011801 0.27665828" />
-        <joint name="cabinet_0_drawer_3_drawer_3_slide" type="slide" pos="0.0523 7.403045 0.3" axis="0 1 0" range="-0.466209 0" damping="50" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part0" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part1" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part3" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part4" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part5" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part6" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part7" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part8" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part9" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part10" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part11" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part12" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part13" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part14" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part15" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part16" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part17" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part18" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part19" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part20" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part21" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part22" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part23" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part24" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part25" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part26" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part27" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part28" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part29" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part30" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part31" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part32" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part33" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part34" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part35" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part36" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part37" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part38" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part39" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part40" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part41" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part42" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part43" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part44" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part45" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part46" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part47" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part48" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part49" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part50" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part0_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part1_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part2_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part3_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part4_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part5_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part6_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part7_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part8_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_3_geom_part9_2" />
-        <geom class="collision" type="box" size="0.1635 0.009 0.03" pos="0.0523 7.153045 0.468" />
-        <geom class="collision" type="box" size="0.1635 0.009 0.03" pos="0.0523 7.153045 0.132" />
-        <geom class="collision" type="box" size="0.03 0.009 0.1985" pos="-0.1412 7.153045 0.3" />
-        <geom class="collision" type="box" size="0.03 0.009 0.1985" pos="0.2458 7.153045 0.3" />
-        <geom class="collision" type="box" size="0.1745 0.005 0.1495" pos="0.0523 7.153045 0.3" />
-        <geom class="collision" type="box" size="0.009 0.25 0.17" pos="-0.1322 7.412045 0.293" />
-        <geom class="collision" type="box" size="0.009 0.25 0.17" pos="0.2368 7.412045 0.293" />
-        <geom class="collision" type="box" size="0.1755 0.009 0.17" pos="0.0523 7.653045 0.293" />
-        <geom class="collision" type="box" size="0.1755 0.009 0.17" pos="0.0523 7.171045 0.293" />
-        <geom class="collision" type="box" size="0.1805 0.237 0.005" pos="0.0523 7.412045 0.1375" />
-        <geom class="collision" type="cylinder" size="0.0059 0.092" pos="0.0523 7.107373 0.3" quat="0.7071068 0 -0.7071067 0" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_drawer_3_MI_6446510cd7c7aa0001b081b1" material="MI_6446510cd7c7aa0001b081b1" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_drawer_3_MI_69ae32f98addd433aebf0490" material="MI_69ae32f98addd433aebf0490" />
-      </body>
-      <body name="cabinet_0_drawer_2">
-        <inertial pos="0.051 7.339611 0.558503" quat="0.5198673 0.4788412 -0.4833823 0.5165179" mass="8" diaginertia="0.42557562 0.29575788 0.16382072" />
-        <joint name="cabinet_0_drawer_2_drawer_2_slide" type="slide" pos="0.0523 7.403045 0.6" axis="0 1 0" range="-0.466209 0" damping="50" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part0" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part1" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part3" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part4" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part5" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part6" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part7" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part8" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part9" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part10" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part11" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part12" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part13" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part14" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part15" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part16" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part17" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part18" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part19" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part20" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part21" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part22" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part23" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part24" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part25" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part26" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part27" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part28" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part29" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part30" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part31" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part32" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part33" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part34" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part35" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part36" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part37" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part38" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part39" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part40" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part0_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part1_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part2_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part3_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part4_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part5_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part6_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part7_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part8_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_2_geom_part9_2" />
-        <geom class="collision" type="box" size="0.1635 0.009 0.03" pos="0.0523 7.153045 0.668" />
-        <geom class="collision" type="box" size="0.1635 0.009 0.03" pos="0.0523 7.153045 0.532" />
-        <geom class="collision" type="box" size="0.03 0.009 0.0985" pos="-0.1412 7.153045 0.6" />
-        <geom class="collision" type="box" size="0.03 0.009 0.0985" pos="0.2458 7.153045 0.6" />
-        <geom class="collision" type="box" size="0.1745 0.005 0.0495" pos="0.0523 7.153045 0.6" />
-        <geom class="collision" type="box" size="0.009 0.25 0.06" pos="-0.1322 7.412045 0.565" />
-        <geom class="collision" type="box" size="0.009 0.25 0.06" pos="0.2368 7.412045 0.565" />
-        <geom class="collision" type="box" size="0.1755 0.009 0.06" pos="0.0523 7.653045 0.565" />
-        <geom class="collision" type="box" size="0.1755 0.009 0.06" pos="0.0523 7.171045 0.565" />
-        <geom class="collision" type="box" size="0.1805 0.237 0.005" pos="0.0523 7.412045 0.5195" />
-        <geom class="collision" type="cylinder" size="0.0059 0.092" pos="0.0523 7.107373 0.6" quat="0.7071068 0 -0.7071067 0" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_drawer_2_MI_6446510cd7c7aa0001b081b1" material="MI_6446510cd7c7aa0001b081b1" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_drawer_2_MI_69ae32f98addd433aebf0490" material="MI_69ae32f98addd433aebf0490" />
-      </body>
-      <body name="cabinet_0_drawer_1">
-        <inertial pos="0.051321 7.340009 0.758275" quat="0.5181859 0.4796726 -0.4831679 0.5176354" mass="8" diaginertia="0.42541714 0.29555746 0.16361674" />
-        <joint name="cabinet_0_drawer_1_drawer_1_slide" type="slide" pos="0.0523 7.403045 0.8" axis="0 1 0" range="-0.466209 0" damping="50" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part0" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part1" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part3" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part4" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part5" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part6" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part7" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part8" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part9" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part10" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part11" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part12" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part13" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part14" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part15" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part16" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part17" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part18" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part19" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part20" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part21" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part22" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part23" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part24" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part25" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part26" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part27" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part28" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part29" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part30" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part31" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part32" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part33" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part34" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part35" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part36" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part37" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part38" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part39" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part0_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part1_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part2_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part3_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part4_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part5_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part6_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part7_2" />
-        <geom class="collision" type="mesh" mesh="cabinet_0_drawer_1_geom_part8_2" />
-        <geom class="collision" type="box" size="0.1635 0.009 0.03" pos="0.0523 7.153045 0.868" />
-        <geom class="collision" type="box" size="0.1635 0.009 0.03" pos="0.0523 7.153045 0.732" />
-        <geom class="collision" type="box" size="0.03 0.009 0.0985" pos="-0.1412 7.153045 0.8" />
-        <geom class="collision" type="box" size="0.03 0.009 0.0985" pos="0.2458 7.153045 0.8" />
-        <geom class="collision" type="box" size="0.1745 0.005 0.0495" pos="0.0523 7.153045 0.8" />
-        <geom class="collision" type="box" size="0.009 0.25 0.06" pos="-0.1322 7.412045 0.765" />
-        <geom class="collision" type="box" size="0.009 0.25 0.06" pos="0.2368 7.412045 0.765" />
-        <geom class="collision" type="box" size="0.1755 0.009 0.06" pos="0.0523 7.653045 0.765" />
-        <geom class="collision" type="box" size="0.1755 0.009 0.06" pos="0.0523 7.171045 0.765" />
-        <geom class="collision" type="box" size="0.1805 0.237 0.005" pos="0.0523 7.412045 0.7195" />
-        <geom class="collision" type="cylinder" size="0.0059 0.092" pos="0.0523 7.107373 0.8" quat="0.7071068 0 -0.7071067 0" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_drawer_1_MI_6446510cd7c7aa0001b081b1" material="MI_6446510cd7c7aa0001b081b1" />
-        <geom class="visual" type="mesh" mesh="cabinet_0_drawer_1_MI_69ae32f98addd433aebf0490" material="MI_69ae32f98addd433aebf0490" />
-      </body>
     </body>
     <body name="floor_0_A92">
       <geom class="visual" type="mesh" mesh="floor_0_A92_MI_69a97bbbeac1cc195cdac43d" material="paint_Base_Floor_MI_69a97bbbeac1cc195cdac43d" />
@@ -3175,6 +2311,296 @@
       <geom name="waste_bins_0" class="visual" type="box" size="0.2 0.225 0.275" rgba="0.35 0.35 0.33 1" pos="0 0 0.275" />
       <geom name="waste_bins_0_collision" class="collision" type="box" size="0.2 0.225 0.275" pos="0 0 0.275" />
     </body>
+    <body name="kitchen" pos="-0.78 7.165 0" euler="0 0 0">
+      <geom name="kitchen_0" class="visual" material="finish_0" type="box" size="0.009 0.279 0.416" pos="0.009 0.298 0.456" />
+      <geom name="kitchen_0_collision" class="collision" type="box" size="0.009 0.279 0.416" pos="0.009 0.298 0.456" />
+      <geom name="kitchen_1" class="visual" material="finish_0" type="box" size="0.009 0.279 0.416" pos="0.521 0.298 0.456" />
+      <geom name="kitchen_1_collision" class="collision" type="box" size="0.009 0.279 0.416" pos="0.521 0.298 0.456" />
+      <geom name="kitchen_2" class="visual" material="finish_0" type="box" size="0.247 0.009 0.416" pos="0.265 0.568 0.456" />
+      <geom name="kitchen_2_collision" class="collision" type="box" size="0.247 0.009 0.416" pos="0.265 0.568 0.456" />
+      <geom name="kitchen_3" class="visual" material="finish_0" type="box" size="0.247 0.27 0.009" pos="0.265 0.289 0.049" />
+      <geom name="kitchen_3_collision" class="collision" type="box" size="0.247 0.27 0.009" pos="0.265 0.289 0.049" />
+      <geom name="kitchen_4" class="visual" material="finish_1" type="box" size="0.247 0.264 0.416" pos="0.91 0.313 0.456" />
+      <geom name="kitchen_4_collision" class="collision" type="box" size="0.247 0.264 0.416" pos="0.91 0.313 0.456" />
+      <geom name="kitchen_5" class="visual" material="finish_0" type="box" size="0.247 0.0095 0.413" pos="0.91 0.0395 0.456" />
+      <geom name="kitchen_5_collision" class="collision" type="box" size="0.247 0.0095 0.413" pos="0.91 0.0395 0.456" />
+      <geom name="kitchen_6" class="visual" material="finish_2" type="box" size="0.11 0.006 0.006" pos="0.91 0 0.822" />
+      <geom name="kitchen_6_collision" class="collision" type="box" size="0.11 0.006 0.006" pos="0.91 0 0.822" />
+      <geom name="kitchen_7" class="visual" material="finish_2" type="box" size="0.005 0.0105 0.005" pos="0.812 0.0165 0.822" />
+      <geom name="kitchen_7_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="0.812 0.0165 0.822" />
+      <geom name="kitchen_8" class="visual" material="finish_2" type="box" size="0.005 0.0105 0.005" pos="1.008 0.0165 0.822" />
+      <geom name="kitchen_8_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="1.008 0.0165 0.822" />
+      <geom name="kitchen_9" class="visual" material="finish_0" type="box" size="0.009 0.279 0.416" pos="1.339 0.298 0.456" />
+      <geom name="kitchen_9_collision" class="collision" type="box" size="0.009 0.279 0.416" pos="1.339 0.298 0.456" />
+      <geom name="kitchen_10" class="visual" material="finish_0" type="box" size="0.009 0.279 0.416" pos="1.821 0.298 0.456" />
+      <geom name="kitchen_10_collision" class="collision" type="box" size="0.009 0.279 0.416" pos="1.821 0.298 0.456" />
+      <geom name="kitchen_11" class="visual" material="finish_0" type="box" size="0.232 0.009 0.416" pos="1.58 0.568 0.456" />
+      <geom name="kitchen_11_collision" class="collision" type="box" size="0.232 0.009 0.416" pos="1.58 0.568 0.456" />
+      <geom name="kitchen_12" class="visual" material="finish_0" type="box" size="0.232 0.27 0.009" pos="1.58 0.289 0.049" />
+      <geom name="kitchen_12_collision" class="collision" type="box" size="0.232 0.27 0.009" pos="1.58 0.289 0.049" />
+      <geom name="kitchen_13" class="visual" material="finish_0" type="box" size="0.232 0.27 0.009" pos="1.58 0.289 0.456" />
+      <geom name="kitchen_13_collision" class="collision" type="box" size="0.232 0.27 0.009" pos="1.58 0.289 0.456" />
+      <geom name="kitchen_14" class="visual" material="finish_0" type="box" size="0.009 0.279 0.416" pos="1.839 0.298 0.456" />
+      <geom name="kitchen_14_collision" class="collision" type="box" size="0.009 0.279 0.416" pos="1.839 0.298 0.456" />
+      <geom name="kitchen_15" class="visual" material="finish_0" type="box" size="0.009 0.279 0.416" pos="2.321 0.298 0.456" />
+      <geom name="kitchen_15_collision" class="collision" type="box" size="0.009 0.279 0.416" pos="2.321 0.298 0.456" />
+      <geom name="kitchen_16" class="visual" material="finish_0" type="box" size="0.232 0.009 0.416" pos="2.08 0.568 0.456" />
+      <geom name="kitchen_16_collision" class="collision" type="box" size="0.232 0.009 0.416" pos="2.08 0.568 0.456" />
+      <geom name="kitchen_17" class="visual" material="finish_0" type="box" size="0.232 0.27 0.009" pos="2.08 0.289 0.049" />
+      <geom name="kitchen_17_collision" class="collision" type="box" size="0.232 0.27 0.009" pos="2.08 0.289 0.049" />
+      <geom name="kitchen_18" class="visual" material="finish_0" type="box" size="0.009 0.279 1.12" pos="2.339 0.298 1.16" />
+      <geom name="kitchen_18_collision" class="collision" type="box" size="0.009 0.279 1.12" pos="2.339 0.298 1.16" />
+      <geom name="kitchen_19" class="visual" material="finish_0" type="box" size="0.009 0.279 1.12" pos="3.051 0.298 1.16" />
+      <geom name="kitchen_19_collision" class="collision" type="box" size="0.009 0.279 1.12" pos="3.051 0.298 1.16" />
+      <geom name="kitchen_20" class="visual" material="finish_0" type="box" size="0.347 0.009 1.12" pos="2.695 0.568 1.16" />
+      <geom name="kitchen_20_collision" class="collision" type="box" size="0.347 0.009 1.12" pos="2.695 0.568 1.16" />
+      <geom name="kitchen_21" class="visual" material="finish_0" type="box" size="0.347 0.27 0.009" pos="2.695 0.289 0.049" />
+      <geom name="kitchen_21_collision" class="collision" type="box" size="0.347 0.27 0.009" pos="2.695 0.289 0.049" />
+      <geom name="kitchen_22" class="visual" material="finish_0" type="box" size="0.347 0.27 0.009" pos="2.695 0.289 0.6" />
+      <geom name="kitchen_22_collision" class="collision" type="box" size="0.347 0.27 0.009" pos="2.695 0.289 0.6" />
+      <geom name="kitchen_23" class="visual" material="finish_0" type="box" size="0.347 0.27 0.009" pos="2.695 0.289 1.048" />
+      <geom name="kitchen_23_collision" class="collision" type="box" size="0.347 0.27 0.009" pos="2.695 0.289 1.048" />
+      <geom name="kitchen_24" class="visual" material="finish_0" type="box" size="0.347 0.27 0.009" pos="2.695 0.289 1.496" />
+      <geom name="kitchen_24_collision" class="collision" type="box" size="0.347 0.27 0.009" pos="2.695 0.289 1.496" />
+      <geom name="kitchen_25" class="visual" material="finish_0" type="box" size="0.347 0.27 0.009" pos="2.695 0.289 1.944" />
+      <geom name="kitchen_25_collision" class="collision" type="box" size="0.347 0.27 0.009" pos="2.695 0.289 1.944" />
+      <geom name="kitchen_26" class="visual" material="finish_0" type="box" size="0.365 0.279 0.009" pos="2.695 0.298 2.271" />
+      <geom name="kitchen_26_collision" class="collision" type="box" size="0.365 0.279 0.009" pos="2.695 0.298 2.271" />
+      <geom name="kitchen_27" class="visual" material="finish_3" type="mesh" mesh="kitchen_27" pos="0.68 0.31 0.891" />
+      <geom name="kitchen_27_collision" class="collision" type="box" size="0.68 0.325 0.019" pos="0.68 0.31 0.891" />
+      <geom name="kitchen_28" class="visual" material="finish_3" type="mesh" mesh="kitchen_28" pos="2.045 0.31 0.891" />
+      <geom name="kitchen_28_collision" class="collision" type="box" size="0.285 0.325 0.019" pos="2.045 0.31 0.891" />
+      <geom name="kitchen_29" class="visual" material="finish_3" type="mesh" mesh="kitchen_29" pos="1.56 0.055 0.891" />
+      <geom name="kitchen_29_collision" class="collision" type="box" size="0.2 0.07 0.019" pos="1.56 0.055 0.891" />
+      <geom name="kitchen_30" class="visual" material="finish_3" type="mesh" mesh="kitchen_30" pos="1.56 0.55 0.891" />
+      <geom name="kitchen_30_collision" class="collision" type="box" size="0.2 0.085 0.019" pos="1.56 0.55 0.891" />
+      <geom name="kitchen_31" class="visual" material="finish_4" type="box" size="0.22 0.015 0.001" pos="1.56 0.12 0.911" />
+      <geom name="kitchen_31_collision" class="collision" type="box" size="0.22 0.015 0.001" pos="1.56 0.12 0.911" />
+      <geom name="kitchen_32" class="visual" material="finish_4" type="box" size="0.22 0.015 0.001" pos="1.56 0.47 0.911" />
+      <geom name="kitchen_32_collision" class="collision" type="box" size="0.22 0.015 0.001" pos="1.56 0.47 0.911" />
+      <geom name="kitchen_33" class="visual" material="finish_4" type="box" size="0.015 0.16 0.001" pos="1.355 0.295 0.911" />
+      <geom name="kitchen_33_collision" class="collision" type="box" size="0.015 0.16 0.001" pos="1.355 0.295 0.911" />
+      <geom name="kitchen_34" class="visual" material="finish_4" type="box" size="0.015 0.16 0.001" pos="1.765 0.295 0.911" />
+      <geom name="kitchen_34_collision" class="collision" type="box" size="0.015 0.16 0.001" pos="1.765 0.295 0.911" />
+      <geom name="kitchen_35" class="visual" material="finish_4" type="box" size="0.2 0.17 0.001" pos="1.56 0.295 0.761" />
+      <geom name="kitchen_35_collision" class="collision" type="box" size="0.2 0.17 0.001" pos="1.56 0.295 0.761" />
+      <geom name="kitchen_36" class="visual" material="finish_4" type="box" size="0.001 0.17 0.075" pos="1.361 0.295 0.835" />
+      <geom name="kitchen_36_collision" class="collision" type="box" size="0.001 0.17 0.075" pos="1.361 0.295 0.835" />
+      <geom name="kitchen_37" class="visual" material="finish_4" type="box" size="0.2 0.001 0.075" pos="1.56 0.126 0.835" />
+      <geom name="kitchen_37_collision" class="collision" type="box" size="0.2 0.001 0.075" pos="1.56 0.126 0.835" />
+      <geom name="kitchen_38" class="visual" material="finish_4" type="box" size="0.001 0.17 0.075" pos="1.759 0.295 0.835" />
+      <geom name="kitchen_38_collision" class="collision" type="box" size="0.001 0.17 0.075" pos="1.759 0.295 0.835" />
+      <geom name="kitchen_39" class="visual" material="finish_4" type="box" size="0.2 0.001 0.075" pos="1.56 0.464 0.835" />
+      <geom name="kitchen_39_collision" class="collision" type="box" size="0.2 0.001 0.075" pos="1.56 0.464 0.835" />
+      <geom name="kitchen_40" class="visual" material="finish_5" type="box" size="0.022 0.022 0.045" pos="1.56 0.515 0.955" />
+      <geom name="kitchen_40_collision" class="collision" type="box" size="0.022 0.022 0.045" pos="1.56 0.515 0.955" />
+      <geom name="kitchen_41" class="visual" material="finish_5" type="box" size="0.01 0.08 0.01" pos="1.56 0.415 0.975" />
+      <geom name="kitchen_41_collision" class="collision" type="box" size="0.01 0.08 0.01" pos="1.56 0.415 0.975" />
+      <geom name="kitchen_42" class="visual" material="finish_5" type="box" size="0.008 0.035 0.006" pos="1.56 0.53 1.01" />
+      <geom name="kitchen_42_collision" class="collision" type="box" size="0.008 0.035 0.006" pos="1.56 0.53 1.01" />
+      <body name="kitchen_drawer_1">
+        <inertial pos="0.265 0.217148 0.165372" quat="0.5186663 0.4806093 -0.4806093 0.5186663" mass="6" diaginertia="0.38329059 0.25726114 0.23175082" />
+        <joint name="kitchen_drawer_1_slide" type="slide" pos="0.265 0.019 0.205" axis="0 1 0" range="-0.42 0" damping="20" />
+        <geom name="kitchen_drawer_1_0" class="visual" material="finish_0" type="box" size="0.202 0.007 0.102" pos="0.265 0.012 0.205" />
+        <geom name="kitchen_drawer_1_0_collision" class="collision" type="box" size="0.202 0.007 0.102" pos="0.265 0.012 0.205" />
+        <geom name="kitchen_drawer_1_1" class="visual" material="finish_0" type="box" size="0.262 0.0095 0.03" pos="0.265 0.0095 0.073" />
+        <geom name="kitchen_drawer_1_1_collision" class="collision" type="box" size="0.262 0.0095 0.03" pos="0.265 0.0095 0.073" />
+        <geom name="kitchen_drawer_1_2" class="visual" material="finish_0" type="box" size="0.262 0.0095 0.03" pos="0.265 0.0095 0.337" />
+        <geom name="kitchen_drawer_1_2_collision" class="collision" type="box" size="0.262 0.0095 0.03" pos="0.265 0.0095 0.337" />
+        <geom name="kitchen_drawer_1_3" class="visual" material="finish_0" type="box" size="0.03 0.0095 0.102" pos="0.033 0.0095 0.205" />
+        <geom name="kitchen_drawer_1_3_collision" class="collision" type="box" size="0.03 0.0095 0.102" pos="0.033 0.0095 0.205" />
+        <geom name="kitchen_drawer_1_4" class="visual" material="finish_0" type="box" size="0.03 0.0095 0.102" pos="0.497 0.0095 0.205" />
+        <geom name="kitchen_drawer_1_4_collision" class="collision" type="box" size="0.03 0.0095 0.102" pos="0.497 0.0095 0.205" />
+        <geom name="kitchen_drawer_1_5" class="visual" material="finish_6" type="box" size="0.095 0.006 0.006" pos="0.265 -0.03 0.337" />
+        <geom name="kitchen_drawer_1_5_collision" class="collision" type="box" size="0.095 0.006 0.006" pos="0.265 -0.03 0.337" />
+        <geom name="kitchen_drawer_1_6" class="visual" material="finish_6" type="box" size="0.005 0.0105 0.005" pos="0.182 -0.0135 0.337" />
+        <geom name="kitchen_drawer_1_6_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="0.182 -0.0135 0.337" />
+        <geom name="kitchen_drawer_1_7" class="visual" material="finish_6" type="box" size="0.005 0.0105 0.005" pos="0.348 -0.0135 0.337" />
+        <geom name="kitchen_drawer_1_7_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="0.348 -0.0135 0.337" />
+        <geom name="kitchen_drawer_1_8" class="visual" material="finish_0" type="box" size="0.006 0.235 0.135" pos="0.036 0.254 0.195" />
+        <geom name="kitchen_drawer_1_8_collision" class="collision" type="box" size="0.006 0.235 0.135" pos="0.036 0.254 0.195" />
+        <geom name="kitchen_drawer_1_9" class="visual" material="finish_0" type="box" size="0.006 0.235 0.135" pos="0.494 0.254 0.195" />
+        <geom name="kitchen_drawer_1_9_collision" class="collision" type="box" size="0.006 0.235 0.135" pos="0.494 0.254 0.195" />
+        <geom name="kitchen_drawer_1_10" class="visual" material="finish_0" type="box" size="0.223 0.006 0.135" pos="0.265 0.483 0.195" />
+        <geom name="kitchen_drawer_1_10_collision" class="collision" type="box" size="0.223 0.006 0.135" pos="0.265 0.483 0.195" />
+        <geom name="kitchen_drawer_1_11" class="visual" material="finish_0" type="box" size="0.223 0.235 0.006" pos="0.265 0.254 0.066" />
+        <geom name="kitchen_drawer_1_11_collision" class="collision" type="box" size="0.223 0.235 0.006" pos="0.265 0.254 0.066" />
+      </body>
+      <body name="kitchen_drawer_2">
+        <inertial pos="0.265 0.217271 0.498111" quat="0.5189688 0.4802826 -0.4802826 0.5189688" mass="6" diaginertia="0.38421849 0.25987127 0.2345004" />
+        <joint name="kitchen_drawer_2_slide" type="slide" pos="0.265 0.019 0.538" axis="0 1 0" range="-0.42 0" damping="20" />
+        <geom name="kitchen_drawer_2_0" class="visual" material="finish_0" type="box" size="0.202 0.007 0.105" pos="0.265 0.012 0.538" />
+        <geom name="kitchen_drawer_2_0_collision" class="collision" type="box" size="0.202 0.007 0.105" pos="0.265 0.012 0.538" />
+        <geom name="kitchen_drawer_2_1" class="visual" material="finish_0" type="box" size="0.262 0.0095 0.03" pos="0.265 0.0095 0.403" />
+        <geom name="kitchen_drawer_2_1_collision" class="collision" type="box" size="0.262 0.0095 0.03" pos="0.265 0.0095 0.403" />
+        <geom name="kitchen_drawer_2_2" class="visual" material="finish_0" type="box" size="0.262 0.0095 0.03" pos="0.265 0.0095 0.673" />
+        <geom name="kitchen_drawer_2_2_collision" class="collision" type="box" size="0.262 0.0095 0.03" pos="0.265 0.0095 0.673" />
+        <geom name="kitchen_drawer_2_3" class="visual" material="finish_0" type="box" size="0.03 0.0095 0.105" pos="0.033 0.0095 0.538" />
+        <geom name="kitchen_drawer_2_3_collision" class="collision" type="box" size="0.03 0.0095 0.105" pos="0.033 0.0095 0.538" />
+        <geom name="kitchen_drawer_2_4" class="visual" material="finish_0" type="box" size="0.03 0.0095 0.105" pos="0.497 0.0095 0.538" />
+        <geom name="kitchen_drawer_2_4_collision" class="collision" type="box" size="0.03 0.0095 0.105" pos="0.497 0.0095 0.538" />
+        <geom name="kitchen_drawer_2_5" class="visual" material="finish_6" type="box" size="0.095 0.006 0.006" pos="0.265 -0.03 0.673" />
+        <geom name="kitchen_drawer_2_5_collision" class="collision" type="box" size="0.095 0.006 0.006" pos="0.265 -0.03 0.673" />
+        <geom name="kitchen_drawer_2_6" class="visual" material="finish_6" type="box" size="0.005 0.0105 0.005" pos="0.182 -0.0135 0.673" />
+        <geom name="kitchen_drawer_2_6_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="0.182 -0.0135 0.673" />
+        <geom name="kitchen_drawer_2_7" class="visual" material="finish_6" type="box" size="0.005 0.0105 0.005" pos="0.348 -0.0135 0.673" />
+        <geom name="kitchen_drawer_2_7_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="0.348 -0.0135 0.673" />
+        <geom name="kitchen_drawer_2_8" class="visual" material="finish_0" type="box" size="0.006 0.235 0.138" pos="0.036 0.254 0.528" />
+        <geom name="kitchen_drawer_2_8_collision" class="collision" type="box" size="0.006 0.235 0.138" pos="0.036 0.254 0.528" />
+        <geom name="kitchen_drawer_2_9" class="visual" material="finish_0" type="box" size="0.006 0.235 0.138" pos="0.494 0.254 0.528" />
+        <geom name="kitchen_drawer_2_9_collision" class="collision" type="box" size="0.006 0.235 0.138" pos="0.494 0.254 0.528" />
+        <geom name="kitchen_drawer_2_10" class="visual" material="finish_0" type="box" size="0.223 0.006 0.138" pos="0.265 0.483 0.528" />
+        <geom name="kitchen_drawer_2_10_collision" class="collision" type="box" size="0.223 0.006 0.138" pos="0.265 0.483 0.528" />
+        <geom name="kitchen_drawer_2_11" class="visual" material="finish_0" type="box" size="0.223 0.235 0.006" pos="0.265 0.254 0.396" />
+        <geom name="kitchen_drawer_2_11_collision" class="collision" type="box" size="0.223 0.235 0.006" pos="0.265 0.254 0.396" />
+      </body>
+      <body name="kitchen_drawer_3">
+        <inertial pos="0.265 0.208521 0.761724" quat="0.5121516 0.4875456 -0.4875456 0.5121516" mass="6" diaginertia="0.33994817 0.19585156 0.16160411" />
+        <joint name="kitchen_drawer_3_slide" type="slide" pos="0.265 0.019 0.789" axis="0 1 0" range="-0.42 0" damping="20" />
+        <geom name="kitchen_drawer_3_0" class="visual" material="finish_0" type="box" size="0.262 0.0095 0.08" pos="0.265 0.0095 0.789" />
+        <geom name="kitchen_drawer_3_0_collision" class="collision" type="box" size="0.262 0.0095 0.08" pos="0.265 0.0095 0.789" />
+        <geom name="kitchen_drawer_3_1" class="visual" material="finish_6" type="box" size="0.095 0.006 0.006" pos="0.265 -0.03 0.789" />
+        <geom name="kitchen_drawer_3_1_collision" class="collision" type="box" size="0.095 0.006 0.006" pos="0.265 -0.03 0.789" />
+        <geom name="kitchen_drawer_3_2" class="visual" material="finish_6" type="box" size="0.005 0.0105 0.005" pos="0.182 -0.0135 0.789" />
+        <geom name="kitchen_drawer_3_2_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="0.182 -0.0135 0.789" />
+        <geom name="kitchen_drawer_3_3" class="visual" material="finish_6" type="box" size="0.005 0.0105 0.005" pos="0.348 -0.0135 0.789" />
+        <geom name="kitchen_drawer_3_3_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="0.348 -0.0135 0.789" />
+        <geom name="kitchen_drawer_3_4" class="visual" material="finish_0" type="box" size="0.006 0.235 0.053" pos="0.036 0.254 0.779" />
+        <geom name="kitchen_drawer_3_4_collision" class="collision" type="box" size="0.006 0.235 0.053" pos="0.036 0.254 0.779" />
+        <geom name="kitchen_drawer_3_5" class="visual" material="finish_0" type="box" size="0.006 0.235 0.053" pos="0.494 0.254 0.779" />
+        <geom name="kitchen_drawer_3_5_collision" class="collision" type="box" size="0.006 0.235 0.053" pos="0.494 0.254 0.779" />
+        <geom name="kitchen_drawer_3_6" class="visual" material="finish_0" type="box" size="0.223 0.006 0.053" pos="0.265 0.483 0.779" />
+        <geom name="kitchen_drawer_3_6_collision" class="collision" type="box" size="0.223 0.006 0.053" pos="0.265 0.483 0.779" />
+        <geom name="kitchen_drawer_3_7" class="visual" material="finish_0" type="box" size="0.223 0.235 0.006" pos="0.265 0.254 0.732" />
+        <geom name="kitchen_drawer_3_7_collision" class="collision" type="box" size="0.223 0.235 0.006" pos="0.265 0.254 0.732" />
+      </body>
+      <body name="kitchen_door_1">
+        <inertial pos="1.579136 0.010775 0.457248" quat="0.7065797 -0.0020954 -0.0026559 0.7076254" mass="4" diaginertia="0.32930893 0.24063111 0.08891726" />
+        <joint name="kitchen_door_1_hinge" type="hinge" pos="1.827 0 0.456" axis="0 0 1" range="0 1.570796" damping="1.7189" />
+        <geom name="kitchen_door_1_0" class="visual" material="finish_0" type="box" size="0.187 0.007 0.353" pos="1.58 0.012 0.456" />
+        <geom name="kitchen_door_1_0_collision" class="collision" type="box" size="0.187 0.007 0.353" pos="1.58 0.012 0.456" />
+        <geom name="kitchen_door_1_1" class="visual" material="finish_0" type="box" size="0.247 0.0095 0.03" pos="1.58 0.0095 0.073" />
+        <geom name="kitchen_door_1_1_collision" class="collision" type="box" size="0.247 0.0095 0.03" pos="1.58 0.0095 0.073" />
+        <geom name="kitchen_door_1_2" class="visual" material="finish_0" type="box" size="0.247 0.0095 0.03" pos="1.58 0.0095 0.839" />
+        <geom name="kitchen_door_1_2_collision" class="collision" type="box" size="0.247 0.0095 0.03" pos="1.58 0.0095 0.839" />
+        <geom name="kitchen_door_1_3" class="visual" material="finish_0" type="box" size="0.03 0.0095 0.353" pos="1.363 0.0095 0.456" />
+        <geom name="kitchen_door_1_3_collision" class="collision" type="box" size="0.03 0.0095 0.353" pos="1.363 0.0095 0.456" />
+        <geom name="kitchen_door_1_4" class="visual" material="finish_0" type="box" size="0.03 0.0095 0.353" pos="1.797 0.0095 0.456" />
+        <geom name="kitchen_door_1_4_collision" class="collision" type="box" size="0.03 0.0095 0.353" pos="1.797 0.0095 0.456" />
+        <geom name="kitchen_door_1_5" class="visual" material="finish_6" type="box" size="0.006 0.006 0.08" pos="1.375 -0.03 0.752" />
+        <geom name="kitchen_door_1_5_collision" class="collision" type="box" size="0.006 0.006 0.08" pos="1.375 -0.03 0.752" />
+        <geom name="kitchen_door_1_6" class="visual" material="finish_6" type="box" size="0.005 0.0105 0.005" pos="1.375 -0.0135 0.684" />
+        <geom name="kitchen_door_1_6_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="1.375 -0.0135 0.684" />
+        <geom name="kitchen_door_1_7" class="visual" material="finish_6" type="box" size="0.005 0.0105 0.005" pos="1.375 -0.0135 0.82" />
+        <geom name="kitchen_door_1_7_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="1.375 -0.0135 0.82" />
+      </body>
+      <body name="kitchen_drawer_4">
+        <inertial pos="2.08 0.208313 0.076721" quat="0.5085604 0.4912904 -0.4912904 0.5085604" mass="6" diaginertia="0.29115126 0.17362351 0.1221347" />
+        <joint name="kitchen_drawer_4_slide" type="slide" pos="2.08 0.019 0.095" axis="0 1 0" range="-0.42 0" damping="20" />
+        <geom name="kitchen_drawer_4_0" class="visual" material="finish_0" type="box" size="0.247 0.0095 0.052" pos="2.08 0.0095 0.095" />
+        <geom name="kitchen_drawer_4_0_collision" class="collision" type="box" size="0.247 0.0095 0.052" pos="2.08 0.0095 0.095" />
+        <geom name="kitchen_drawer_4_1" class="visual" material="finish_6" type="box" size="0.095 0.006 0.006" pos="2.08 -0.03 0.095" />
+        <geom name="kitchen_drawer_4_1_collision" class="collision" type="box" size="0.095 0.006 0.006" pos="2.08 -0.03 0.095" />
+        <geom name="kitchen_drawer_4_2" class="visual" material="finish_6" type="box" size="0.005 0.0105 0.005" pos="1.997 -0.0135 0.095" />
+        <geom name="kitchen_drawer_4_2_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="1.997 -0.0135 0.095" />
+        <geom name="kitchen_drawer_4_3" class="visual" material="finish_6" type="box" size="0.005 0.0105 0.005" pos="2.163 -0.0135 0.095" />
+        <geom name="kitchen_drawer_4_3_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="2.163 -0.0135 0.095" />
+        <geom name="kitchen_drawer_4_4" class="visual" material="finish_0" type="box" size="0.006 0.235 0.025" pos="1.866 0.254 0.085" />
+        <geom name="kitchen_drawer_4_4_collision" class="collision" type="box" size="0.006 0.235 0.025" pos="1.866 0.254 0.085" />
+        <geom name="kitchen_drawer_4_5" class="visual" material="finish_0" type="box" size="0.006 0.235 0.025" pos="2.294 0.254 0.085" />
+        <geom name="kitchen_drawer_4_5_collision" class="collision" type="box" size="0.006 0.235 0.025" pos="2.294 0.254 0.085" />
+        <geom name="kitchen_drawer_4_6" class="visual" material="finish_0" type="box" size="0.208 0.006 0.025" pos="2.08 0.483 0.085" />
+        <geom name="kitchen_drawer_4_6_collision" class="collision" type="box" size="0.208 0.006 0.025" pos="2.08 0.483 0.085" />
+        <geom name="kitchen_drawer_4_7" class="visual" material="finish_0" type="box" size="0.208 0.235 0.006" pos="2.08 0.254 0.066" />
+        <geom name="kitchen_drawer_4_7_collision" class="collision" type="box" size="0.208 0.235 0.006" pos="2.08 0.254 0.066" />
+      </body>
+      <body name="kitchen_drawer_5">
+        <inertial pos="2.08 0.221213 0.463902" quat="0.9958196 0.0913413 0 0" mass="6" diaginertia="0.49313071 0.45693571 0.38639014" />
+        <joint name="kitchen_drawer_5_slide" type="slide" pos="2.08 0.019 0.511" axis="0 1 0" range="-0.42 0" damping="20" />
+        <geom name="kitchen_drawer_5_0" class="visual" material="finish_0" type="box" size="0.187 0.007 0.298" pos="2.08 0.012 0.511" />
+        <geom name="kitchen_drawer_5_0_collision" class="collision" type="box" size="0.187 0.007 0.298" pos="2.08 0.012 0.511" />
+        <geom name="kitchen_drawer_5_1" class="visual" material="finish_0" type="box" size="0.247 0.0095 0.03" pos="2.08 0.0095 0.183" />
+        <geom name="kitchen_drawer_5_1_collision" class="collision" type="box" size="0.247 0.0095 0.03" pos="2.08 0.0095 0.183" />
+        <geom name="kitchen_drawer_5_2" class="visual" material="finish_0" type="box" size="0.247 0.0095 0.03" pos="2.08 0.0095 0.839" />
+        <geom name="kitchen_drawer_5_2_collision" class="collision" type="box" size="0.247 0.0095 0.03" pos="2.08 0.0095 0.839" />
+        <geom name="kitchen_drawer_5_3" class="visual" material="finish_0" type="box" size="0.03 0.0095 0.298" pos="1.863 0.0095 0.511" />
+        <geom name="kitchen_drawer_5_3_collision" class="collision" type="box" size="0.03 0.0095 0.298" pos="1.863 0.0095 0.511" />
+        <geom name="kitchen_drawer_5_4" class="visual" material="finish_0" type="box" size="0.03 0.0095 0.298" pos="2.297 0.0095 0.511" />
+        <geom name="kitchen_drawer_5_4_collision" class="collision" type="box" size="0.03 0.0095 0.298" pos="2.297 0.0095 0.511" />
+        <geom name="kitchen_drawer_5_5" class="visual" material="finish_6" type="box" size="0.095 0.006 0.006" pos="2.08 -0.03 0.839" />
+        <geom name="kitchen_drawer_5_5_collision" class="collision" type="box" size="0.095 0.006 0.006" pos="2.08 -0.03 0.839" />
+        <geom name="kitchen_drawer_5_6" class="visual" material="finish_6" type="box" size="0.005 0.0105 0.005" pos="1.997 -0.0135 0.839" />
+        <geom name="kitchen_drawer_5_6_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="1.997 -0.0135 0.839" />
+        <geom name="kitchen_drawer_5_7" class="visual" material="finish_6" type="box" size="0.005 0.0105 0.005" pos="2.163 -0.0135 0.839" />
+        <geom name="kitchen_drawer_5_7_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="2.163 -0.0135 0.839" />
+        <geom name="kitchen_drawer_5_8" class="visual" material="finish_0" type="box" size="0.006 0.235 0.331" pos="1.866 0.254 0.501" />
+        <geom name="kitchen_drawer_5_8_collision" class="collision" type="box" size="0.006 0.235 0.331" pos="1.866 0.254 0.501" />
+        <geom name="kitchen_drawer_5_9" class="visual" material="finish_0" type="box" size="0.006 0.235 0.331" pos="2.294 0.254 0.501" />
+        <geom name="kitchen_drawer_5_9_collision" class="collision" type="box" size="0.006 0.235 0.331" pos="2.294 0.254 0.501" />
+        <geom name="kitchen_drawer_5_10" class="visual" material="finish_0" type="box" size="0.208 0.006 0.331" pos="2.08 0.483 0.501" />
+        <geom name="kitchen_drawer_5_10_collision" class="collision" type="box" size="0.208 0.006 0.331" pos="2.08 0.483 0.501" />
+        <geom name="kitchen_drawer_5_11" class="visual" material="finish_0" type="box" size="0.208 0.235 0.006" pos="2.08 0.254 0.176" />
+        <geom name="kitchen_drawer_5_11_collision" class="collision" type="box" size="0.208 0.235 0.006" pos="2.08 0.254 0.176" />
+      </body>
+      <body name="kitchen_door_2">
+        <inertial pos="2.694264 0.011178 0.781403" quat="0.7068899 -0.0010163 -0.0012228 0.7073218" mass="4" diaginertia="0.94318333 0.75463849 0.18874668" />
+        <joint name="kitchen_door_2_hinge" type="hinge" pos="3.057 0 0.78" axis="0 0 1" range="0 1.570796" damping="1.7189" />
+        <geom name="kitchen_door_2_0" class="visual" material="finish_0" type="box" size="0.302 0.007 0.677" pos="2.695 0.012 0.78" />
+        <geom name="kitchen_door_2_0_collision" class="collision" type="box" size="0.302 0.007 0.677" pos="2.695 0.012 0.78" />
+        <geom name="kitchen_door_2_1" class="visual" material="finish_0" type="box" size="0.362 0.0095 0.03" pos="2.695 0.0095 0.073" />
+        <geom name="kitchen_door_2_1_collision" class="collision" type="box" size="0.362 0.0095 0.03" pos="2.695 0.0095 0.073" />
+        <geom name="kitchen_door_2_2" class="visual" material="finish_0" type="box" size="0.362 0.0095 0.03" pos="2.695 0.0095 1.487" />
+        <geom name="kitchen_door_2_2_collision" class="collision" type="box" size="0.362 0.0095 0.03" pos="2.695 0.0095 1.487" />
+        <geom name="kitchen_door_2_3" class="visual" material="finish_0" type="box" size="0.03 0.0095 0.677" pos="2.363 0.0095 0.78" />
+        <geom name="kitchen_door_2_3_collision" class="collision" type="box" size="0.03 0.0095 0.677" pos="2.363 0.0095 0.78" />
+        <geom name="kitchen_door_2_4" class="visual" material="finish_0" type="box" size="0.03 0.0095 0.677" pos="3.027 0.0095 0.78" />
+        <geom name="kitchen_door_2_4_collision" class="collision" type="box" size="0.03 0.0095 0.677" pos="3.027 0.0095 0.78" />
+        <geom name="kitchen_door_2_5" class="visual" material="finish_6" type="box" size="0.006 0.006 0.115" pos="2.375 -0.03 1.39" />
+        <geom name="kitchen_door_2_5_collision" class="collision" type="box" size="0.006 0.006 0.115" pos="2.375 -0.03 1.39" />
+        <geom name="kitchen_door_2_6" class="visual" material="finish_6" type="box" size="0.005 0.0105 0.005" pos="2.375 -0.0135 1.287" />
+        <geom name="kitchen_door_2_6_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="2.375 -0.0135 1.287" />
+        <geom name="kitchen_door_2_7" class="visual" material="finish_6" type="box" size="0.005 0.0105 0.005" pos="2.375 -0.0135 1.493" />
+        <geom name="kitchen_door_2_7_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="2.375 -0.0135 1.493" />
+      </body>
+      <body name="kitchen_door_3">
+        <inertial pos="2.693594 0.010912 1.898902" quat="0.7059213 0.0330587 0.0336911 0.7067157" mass="4" diaginertia="0.39009318 0.20262099 0.18770845" />
+        <joint name="kitchen_door_3_hinge" type="hinge" pos="3.057 0 1.9" axis="0 0 1" range="0 1.570796" damping="1.7189" />
+        <geom name="kitchen_door_3_0" class="visual" material="finish_0" type="box" size="0.302 0.007 0.317" pos="2.695 0.012 1.9" />
+        <geom name="kitchen_door_3_0_collision" class="collision" type="box" size="0.302 0.007 0.317" pos="2.695 0.012 1.9" />
+        <geom name="kitchen_door_3_1" class="visual" material="finish_0" type="box" size="0.362 0.0095 0.03" pos="2.695 0.0095 1.553" />
+        <geom name="kitchen_door_3_1_collision" class="collision" type="box" size="0.362 0.0095 0.03" pos="2.695 0.0095 1.553" />
+        <geom name="kitchen_door_3_2" class="visual" material="finish_0" type="box" size="0.362 0.0095 0.03" pos="2.695 0.0095 2.247" />
+        <geom name="kitchen_door_3_2_collision" class="collision" type="box" size="0.362 0.0095 0.03" pos="2.695 0.0095 2.247" />
+        <geom name="kitchen_door_3_3" class="visual" material="finish_0" type="box" size="0.03 0.0095 0.317" pos="2.363 0.0095 1.9" />
+        <geom name="kitchen_door_3_3_collision" class="collision" type="box" size="0.03 0.0095 0.317" pos="2.363 0.0095 1.9" />
+        <geom name="kitchen_door_3_4" class="visual" material="finish_0" type="box" size="0.03 0.0095 0.317" pos="3.027 0.0095 1.9" />
+        <geom name="kitchen_door_3_4_collision" class="collision" type="box" size="0.03 0.0095 0.317" pos="3.027 0.0095 1.9" />
+        <geom name="kitchen_door_3_5" class="visual" material="finish_6" type="box" size="0.006 0.006 0.115" pos="2.375 -0.03 1.65" />
+        <geom name="kitchen_door_3_5_collision" class="collision" type="box" size="0.006 0.006 0.115" pos="2.375 -0.03 1.65" />
+        <geom name="kitchen_door_3_6" class="visual" material="finish_6" type="box" size="0.005 0.0105 0.005" pos="2.375 -0.0135 1.547" />
+        <geom name="kitchen_door_3_6_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="2.375 -0.0135 1.547" />
+        <geom name="kitchen_door_3_7" class="visual" material="finish_6" type="box" size="0.005 0.0105 0.005" pos="2.375 -0.0135 1.753" />
+        <geom name="kitchen_door_3_7_collision" class="collision" type="box" size="0.005 0.0105 0.005" pos="2.375 -0.0135 1.753" />
+      </body>
+    </body>
+    <body name="worktop_cube" pos="1.33 7.55 0.91" euler="0 0 1.570796">
+      <inertial pos="0 0 0.2065" quat="0.7071068 0 0 0.7071068" mass="6" diaginertia="0.282794 0.217447 0.217447" />
+      <freejoint name="worktop_cube_free" />
+      <geom name="worktop_cube_0" class="visual" type="box" size="0.0195 0.195 0.2065" rgba="0.93 0.93 0.91 1" pos="-0.187 0 0.2065" />
+      <geom name="worktop_cube_0_collision" class="collision" type="box" size="0.0195 0.195 0.2065" pos="-0.187 0 0.2065" />
+      <geom name="worktop_cube_1" class="visual" type="box" size="0.0195 0.195 0.2065" rgba="0.93 0.93 0.91 1" pos="0.187 0 0.2065" />
+      <geom name="worktop_cube_1_collision" class="collision" type="box" size="0.0195 0.195 0.2065" pos="0.187 0 0.2065" />
+      <geom name="worktop_cube_2" class="visual" type="box" size="0.1675 0.195 0.0195" rgba="0.93 0.93 0.91 1" pos="0 0 0.0195" />
+      <geom name="worktop_cube_2_collision" class="collision" type="box" size="0.1675 0.195 0.0195" pos="0 0 0.0195" />
+      <geom name="worktop_cube_3" class="visual" type="box" size="0.1675 0.195 0.0195" rgba="0.93 0.93 0.91 1" pos="0 0 0.3935" />
+      <geom name="worktop_cube_3_collision" class="collision" type="box" size="0.1675 0.195 0.0195" pos="0 0 0.3935" />
+    </body>
+    <body name="red_box" pos="1.33 7.55 0.949" euler="0 0 0">
+      <inertial pos="0 0 0.125" quat="1 0 0 0" mass="1" diaginertia="0.01321667 0.01270833 0.01550833" />
+      <freejoint name="red_box_free" />
+      <geom name="red_box_0" class="visual" type="box" size="0.15 0.155 0.125" rgba="0.72 0.1 0.1 1" pos="0 0 0.125" />
+      <geom name="red_box_0_collision" class="collision" type="box" size="0.15 0.155 0.125" pos="0 0 0.125" />
+    </body>
     <body name="standing_desk" pos="-2.22 2.85 0" euler="0 0 1.570796">
       <inertial pos="0 0 0.603895" quat="0.5 0.5 0.5 0.5" mass="35" diaginertia="9.57239967 8.55990093 3.24187607" />
       <freejoint name="standing_desk_free" />
@@ -3211,42 +2637,42 @@
     <exclude body1="door_0_Frame" body2="door_0_Leaf" />
     <exclude body1="door_1_Frame" body2="door_1_Leaf" />
     <exclude body1="door_2_Frame" body2="door_2_Leaf" />
-    <exclude body1="cabinet_0_Static" body2="cabinet_0_door_2" />
-    <exclude body1="cabinet_0_Static" body2="cabinet_0_drawer_4" />
-    <exclude body1="cabinet_0_Static" body2="cabinet_0_door_1" />
-    <exclude body1="cabinet_0_Static" body2="cabinet_0_door_4" />
-    <exclude body1="cabinet_0_Static" body2="cabinet_0_door_3" />
-    <exclude body1="cabinet_0_Static" body2="cabinet_0_drawer_3" />
-    <exclude body1="cabinet_0_Static" body2="cabinet_0_drawer_2" />
-    <exclude body1="cabinet_0_Static" body2="cabinet_0_drawer_1" />
-    <exclude body1="cabinet_0_door_2" body2="cabinet_0_drawer_4" />
-    <exclude body1="cabinet_0_door_2" body2="cabinet_0_door_1" />
-    <exclude body1="cabinet_0_door_2" body2="cabinet_0_door_4" />
-    <exclude body1="cabinet_0_door_2" body2="cabinet_0_door_3" />
-    <exclude body1="cabinet_0_door_2" body2="cabinet_0_drawer_3" />
-    <exclude body1="cabinet_0_door_2" body2="cabinet_0_drawer_2" />
-    <exclude body1="cabinet_0_door_2" body2="cabinet_0_drawer_1" />
-    <exclude body1="cabinet_0_drawer_4" body2="cabinet_0_door_1" />
-    <exclude body1="cabinet_0_drawer_4" body2="cabinet_0_door_4" />
-    <exclude body1="cabinet_0_drawer_4" body2="cabinet_0_door_3" />
-    <exclude body1="cabinet_0_drawer_4" body2="cabinet_0_drawer_3" />
-    <exclude body1="cabinet_0_drawer_4" body2="cabinet_0_drawer_2" />
-    <exclude body1="cabinet_0_drawer_4" body2="cabinet_0_drawer_1" />
-    <exclude body1="cabinet_0_door_1" body2="cabinet_0_door_4" />
-    <exclude body1="cabinet_0_door_1" body2="cabinet_0_door_3" />
-    <exclude body1="cabinet_0_door_1" body2="cabinet_0_drawer_3" />
-    <exclude body1="cabinet_0_door_1" body2="cabinet_0_drawer_2" />
-    <exclude body1="cabinet_0_door_1" body2="cabinet_0_drawer_1" />
-    <exclude body1="cabinet_0_door_4" body2="cabinet_0_door_3" />
-    <exclude body1="cabinet_0_door_4" body2="cabinet_0_drawer_3" />
-    <exclude body1="cabinet_0_door_4" body2="cabinet_0_drawer_2" />
-    <exclude body1="cabinet_0_door_4" body2="cabinet_0_drawer_1" />
-    <exclude body1="cabinet_0_door_3" body2="cabinet_0_drawer_3" />
-    <exclude body1="cabinet_0_door_3" body2="cabinet_0_drawer_2" />
-    <exclude body1="cabinet_0_door_3" body2="cabinet_0_drawer_1" />
-    <exclude body1="cabinet_0_drawer_3" body2="cabinet_0_drawer_2" />
-    <exclude body1="cabinet_0_drawer_3" body2="cabinet_0_drawer_1" />
-    <exclude body1="cabinet_0_drawer_2" body2="cabinet_0_drawer_1" />
+    <exclude body1="kitchen" body2="kitchen_drawer_1" />
+    <exclude body1="kitchen" body2="kitchen_drawer_2" />
+    <exclude body1="kitchen" body2="kitchen_drawer_3" />
+    <exclude body1="kitchen" body2="kitchen_door_1" />
+    <exclude body1="kitchen" body2="kitchen_drawer_4" />
+    <exclude body1="kitchen" body2="kitchen_drawer_5" />
+    <exclude body1="kitchen" body2="kitchen_door_2" />
+    <exclude body1="kitchen" body2="kitchen_door_3" />
+    <exclude body1="kitchen_drawer_1" body2="kitchen_drawer_2" />
+    <exclude body1="kitchen_drawer_1" body2="kitchen_drawer_3" />
+    <exclude body1="kitchen_drawer_1" body2="kitchen_door_1" />
+    <exclude body1="kitchen_drawer_1" body2="kitchen_drawer_4" />
+    <exclude body1="kitchen_drawer_1" body2="kitchen_drawer_5" />
+    <exclude body1="kitchen_drawer_1" body2="kitchen_door_2" />
+    <exclude body1="kitchen_drawer_1" body2="kitchen_door_3" />
+    <exclude body1="kitchen_drawer_2" body2="kitchen_drawer_3" />
+    <exclude body1="kitchen_drawer_2" body2="kitchen_door_1" />
+    <exclude body1="kitchen_drawer_2" body2="kitchen_drawer_4" />
+    <exclude body1="kitchen_drawer_2" body2="kitchen_drawer_5" />
+    <exclude body1="kitchen_drawer_2" body2="kitchen_door_2" />
+    <exclude body1="kitchen_drawer_2" body2="kitchen_door_3" />
+    <exclude body1="kitchen_drawer_3" body2="kitchen_door_1" />
+    <exclude body1="kitchen_drawer_3" body2="kitchen_drawer_4" />
+    <exclude body1="kitchen_drawer_3" body2="kitchen_drawer_5" />
+    <exclude body1="kitchen_drawer_3" body2="kitchen_door_2" />
+    <exclude body1="kitchen_drawer_3" body2="kitchen_door_3" />
+    <exclude body1="kitchen_door_1" body2="kitchen_drawer_4" />
+    <exclude body1="kitchen_door_1" body2="kitchen_drawer_5" />
+    <exclude body1="kitchen_door_1" body2="kitchen_door_2" />
+    <exclude body1="kitchen_door_1" body2="kitchen_door_3" />
+    <exclude body1="kitchen_drawer_4" body2="kitchen_drawer_5" />
+    <exclude body1="kitchen_drawer_4" body2="kitchen_door_2" />
+    <exclude body1="kitchen_drawer_4" body2="kitchen_door_3" />
+    <exclude body1="kitchen_drawer_5" body2="kitchen_door_2" />
+    <exclude body1="kitchen_drawer_5" body2="kitchen_door_3" />
+    <exclude body1="kitchen_door_2" body2="kitchen_door_3" />
     <exclude body1="world" body2="door_0_Leaf" />
     <exclude body1="world" body2="door_1_Leaf" />
     <exclude body1="world" body2="door_2_Leaf" />

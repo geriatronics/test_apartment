@@ -57,15 +57,16 @@ living:
     what: kitchen run under the outside window — drawer unit, sink unit, tall cabinet; white
       shaker fronts, black bar handles, oak-look worktop, steel sink, small cube shelf on top
     class: fixed
-    model: cabinet/Actor_0000
-    status: stock
+    model: placeholder kitchen
+    status: placeholder
     photos: [163820, 163827, 163841, 164011, 164043]
-    notes: articulated (4 doors, 4 drawers); element widths and positions differ from the real ones
+    notes: boxes from the scans and photos, articulated (3 doors, 5 drawers); depths and the tall
+      cabinet's height unmeasured
   - id: dishwasher
     what: under-counter dishwasher, white front with a horizontal handle at the top
     class: fixed
-    model: none
-    status: missing
+    model: placeholder kitchen (static front)
+    status: placeholder
     photos: [163827, 163841]
     notes: between the drawer unit and the sink unit (scan x -0.12..0.38); needed articulated for
       future tasks (door, racks)
