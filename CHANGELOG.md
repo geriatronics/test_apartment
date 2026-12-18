@@ -7,6 +7,14 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 ### Changed
+- **A sharper photoreal background, up to the roof** — the Gaussian splat is retrained from a
+  walk-through video of 2026-12-16 (4K, ultra-wide, the table and the robot moved out): 1,602
+  stills instead of 539 frames, 27.9 dB on its test views instead of 22.8, with the roof, the
+  kitchen and most of the bedroom now in it and no robot in the living room. The stills are
+  placed in the model frame by the RGB frames of the same day's LiDAR scans and white-balanced
+  from the walls; the splat ships as four partitions under GitHub's file limit.
+  `usd/background/apartment_daylight/` replaces `living_daylight.usdz`; `splat/` holds the new
+  pipeline.
 - **The kitchen, rebuilt from the scans and photos** — Coohom's stock kitchen gave way to a run
   of boxes with the real units: drawer unit, dishwasher between two open gaps, sink unit, a
   pull-out with a low drawer and the tall cabinet, at the widths both iPhone scans show, under an

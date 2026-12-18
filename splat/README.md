@@ -1,33 +1,44 @@
 # Gaussian-splat background
 
-A photoreal, static background of the apartment for Isaac Sim, trained from the frames of the
-iPhone scan (daylight, 2026-11-27) with NVIDIA 3DGRUT and exported as a USD
-`ParticleField3DGaussianSplat` in the model frame (metres, Z up) — it drops into
-`usd/apartment.usda` without a transform. Visual only: collisions come from the model.
+A photoreal, static background of the apartment for Isaac Sim, trained with NVIDIA 3DGRUT from a
+walk-through video of 2026-12-16 (daylight; table and robot moved out) and exported as USD
+`ParticleField3DGaussianSplat`s in the model frame (metres, Z up) — `usd/apartment_splat.usda`
+drops it in without a transform. Visual only: collisions come from the model.
+
+Inputs, under `.cache/scan_2026-12-16/room_scan_2026-12-16/` (not in the repository): the clips
+`splat/*.mov` (iPhone 16 Pro, 0.5x ultra-wide, 4K ProRes, fixed exposure and white balance) and
+the LiDAR room scans `lidar/*/*_alldata_*.zip`, whose ARKit->model transforms are in
+`.cache/scan_2026-12-16/pointcloud_to_model.json`. Run from the repository root; the shell scripts
+run COLMAP and 3DGRUT in docker (`HOST` is the repository's path on the docker host).
 
 | Step | Script | Result (under `.cache/`) |
 | --- | --- | --- |
-| Camera poses: GPU SIFT, every frame matched with every other, incremental mapping | `sfm.sh` (COLMAP image) | `sfm_gpu/sparse/1` — the largest model |
-| Into the model frame: up from the cameras (phone held upright), outdoors cropped, floor-plan search over scale and yaw against the registered iPhone scan, then ICP | `register.py` | `sfm_gpu/sfm_to_model.json` |
-| Dataset in the model frame | (see `register.py`'s transform, written with `pycolmap`) | `splat_data/` |
-| Undistort, train 3DGUT (MCMC, 30k iterations, at most 750k Gaussians), export with half-precision colour | `train.sh` | `splat_pinhole/<run>.usdz` |
+| Stills: the sharpest of every 10 frames, 1920x1080, per clip (prefixes `p1`, `p2`, `t`) | `frames.py` | `splat_video/images/` |
+| Camera poses: one shared OPENCV camera, sequential matching with loop closure, incremental mapping | `sfm.sh` | `splat_video/sparse/0` |
+| Anchors: RGB stills of the LiDAR room scans with their camera centres in the model frame | `anchors.py`, `anchor.sh` | `splat_video/sparse_anchor` |
+| Into the model frame: similarity from the anchors' centres (RANSAC) | `fit.py` | `splat_video/sfm_to_model.json` |
+| Dataset: moved into the model frame, anchors dropped, white-balanced from the walls | `dataset.py` | `splat_data/` |
+| Undistort, train 3DGUT (MCMC, 30k iterations, at most 1.5M Gaussians), export in 4 partitions | `train.sh` | `splat_pinhole/apartment.usdz` |
+| Into the repository: the partitions under a root layer | `publish.py` | `usd/background/apartment_daylight/` |
 
-Two export choices matter. `--no-transform` and `--up-axis z` keep the splat in the model frame
-(the training's own export normalises the scene and declares Y up). And only the colours go to
-half precision: half-precision geometry leaves dark blotches on large plain walls, while full
-geometry with half-precision colour looks like the full-precision export at 99 MiB for 750k
-Gaussians — under GitHub's 100 MiB file limit, so the repository needs no LFS. A larger splat
-would be split into several files (`--max-particles-per-field`).
+Choices that matter:
+
+- COLMAP's global mapper scatters these stills (white walls give few features); the incremental
+  mapper holds them together.
+- The model frame comes from the LiDAR scans, not from the reconstruction's geometry: most of its
+  sparse points lie in the lab hall seen through the apartment's glass walls, so matching them to
+  the floor plan fails.
+- Only the colours go to half precision: half-precision geometry leaves dark blotches on large
+  plain walls. A partition of 375k Gaussians is 49 MiB, under GitHub's 100 MiB file limit, so the
+  repository needs no LFS; the exporter's single `.usdz` (207 MB) is not committed.
 
 Image: `docker build -t test-apartment-splat splat` (CUDA 12.8, RTX 50 series included; ~30 GB).
 
-## State of `usd/background/living_daylight.usdz`
+## State of `usd/background/apartment_daylight/`
 
-- 539 of 706 frames registered, mainly the living room; the bedroom is barely covered, the
-  bathroom not at all.
-- Test views: PSNR 22.8 dB, SSIM 0.84. Static surfaces (walls, floor, lamp, doors, the hall's
-  roof) are sharp; Garmi, which moved during the capture, is partly ghosted; the view through the
-  windows is soft.
-- It shows the furniture of the scan day, and Garmi. For a background behind a simulated table
-  and robot, both have to be masked out of the frames before training (3DGRUT takes image
-  masks).
+- 1,602 of 1,661 stills registered; placed in the model frame to 6.6 cm (median over the anchors;
+  12–16 cm at the bedroom and bathroom ends).
+- Test views: PSNR 27.9 dB, SSIM 0.94.
+- Sharp in the living room, kitchen and dining area and on the roof (beams, trusses, lamps).
+- Soft where the camera did not go: the bedroom's outer corner and the bathroom — the toilet
+  clip was filmed from the door, and only 36 of its stills registered.

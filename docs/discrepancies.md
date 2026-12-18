@@ -100,9 +100,12 @@ added furniture to match the scan.
 
 ## Photoreal background (Gaussian splat)
 
-`usd/background/living_daylight.usdz` shows the apartment as scanned on 2026-11-27, in daylight:
+`usd/background/apartment_daylight/` shows the apartment as filmed on 2026-12-16, in daylight,
+with the table and the robot moved out:
 
-- Garmi stood in the living room and is part of the splat (blurred where it moved), as are the
-  dining table on the east wall and the other furniture of that day.
-- Mainly the living room: most bedroom frames did not register; the bathroom is not covered.
-- Baked light; the view through the windows is soft. Visual only — collisions come from the model.
+- It shows that day's furniture; the model's movable furniture may stand elsewhere.
+- Sharp in the living room, kitchen and dining area and on the roof. Soft in the bedroom's outer
+  corner, which the camera saw only from a distance, and in the bathroom, filmed from the door.
+- Placed in the model frame to 6.6 cm (median), 12–16 cm at the bedroom and bathroom ends: its
+  walls can stand a few centimetres off the model's.
+- Baked light. Visual only — collisions come from the model.

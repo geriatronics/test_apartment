@@ -24,7 +24,7 @@ Needs an NVIDIA RTX GPU (driver 570 or newer), Docker with the NVIDIA Container 
 display. From this directory:
 
 ```bash
-docker compose up isaac         # with the photoreal background (Gaussian splat of the scan)
+docker compose up isaac         # with the photoreal background (Gaussian splat of a video)
 docker compose up isaac-model   # the apartment model alone
 docker compose run --rm isaac-check   # headless: is the stage physically stable?
 docker compose run --rm isaac-survey  # headless: render the survey's figures
@@ -69,9 +69,9 @@ Reference or sublayer one of the entry stages (Z up, metres, kilograms):
 Movable furniture (dining table, side table, chair, floor lamp, nightstand, desk, bins) consists
 of free rigid bodies; the room doors and the kitchen's 3 doors and 5 drawers are joints.
 
-The background is the Gaussian-splat reconstruction of the scan of 2026-11-27 in daylight: it
-shows that day's furniture (and GARMI, who stood in the living room) and covers mainly the
-living room. It renders with Isaac Sim's RTX renderer (`omni.rtx.spg`, enabled by the compose
+The background is the Gaussian-splat reconstruction of a walk-through video of 2026-12-16 in
+daylight, with the table and the robot moved out: sharp in the living room, kitchen and dining
+area and up to the roof, soft in the bedroom's outer corner and the bathroom. It renders with Isaac Sim's RTX renderer (`omni.rtx.spg`, enabled by the compose
 services).
 
 ### MuJoCo
@@ -112,8 +112,8 @@ the same coordinates as the USD version.
   `survey_status.py` reports the survey's progress; `survey_sheet.py` builds the printable survey.
 - [`isaac/`](isaac/): scripts for the Isaac Sim container — open a stage in the GUI, check
   physical stability, render views and fly-through videos.
-- [`splat/`](splat/): how the background was made (structure-from-motion of the scan frames,
-  NVIDIA 3DGRUT), for retraining it.
+- [`splat/`](splat/): how the background was made (structure-from-motion of the video stills,
+  placed by the LiDAR scans, NVIDIA 3DGRUT), for retraining it.
 
 ## Changing the furnishing
 

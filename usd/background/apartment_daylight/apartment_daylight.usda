@@ -1,0 +1,39 @@
+#usda 1.0
+(
+    "Gaussian splat of the apartment (NVIDIA 3DGRUT), model frame: metres, Z up; see splat/README.md."
+    customLayerData = {
+        dictionary renderSettings = {
+            int "rtx:post:tonemap:op" = 2
+        }
+    }
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    over "gaussians_000" (
+        prepend references = @gaussians_000.usdc@
+    )
+    {
+    }
+
+    over "gaussians_001" (
+        prepend references = @gaussians_001.usdc@
+    )
+    {
+    }
+
+    over "gaussians_002" (
+        prepend references = @gaussians_002.usdc@
+    )
+    {
+    }
+
+    over "gaussians_003" (
+        prepend references = @gaussians_003.usdc@
+    )
+    {
+    }
+}
